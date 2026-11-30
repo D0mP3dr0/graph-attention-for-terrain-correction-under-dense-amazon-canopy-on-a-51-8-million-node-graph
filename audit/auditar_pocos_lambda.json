@@ -1,0 +1,203 @@
+{
+  "_proveniencia": {
+    "script": "auditar_pocos_lambda.py",
+    "sha256_script": "4f2866364315ca8551ec756cbfb51ec8c9ec5c8066ba4a9282831a7b64da4d43",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-10-10T14:04",
+    "versoes": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.post1",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "poco_suavidade_fina_ba4.json",
+      "sha256": "f9a0ffb058a5080a2a4b680daff4e3070a36c938ba66cce529c8e9ae0124ccc5",
+      "bytes": 236780,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "poco_ponto_s035.json",
+      "sha256": "0fba1562e16296894ebc62a471142a91d6f7bc3cbb8a1b15fb8bd5a26cca1e7c",
+      "bytes": 119059,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "comparar_ponto_s035.json",
+      "sha256": "8b86c87ada3738d85ce5f369e5dfb74f5bfc0c21626d58a5f9722efb2432fba2",
+      "bytes": 1586,
+      "mtime": "2026-09-03 18:23"
+    },
+    {
+      "caminho": "comparar_suavidade_fina_ba4.json",
+      "sha256": "dd860227c347f4b73ae227aef9aaf2348dd875ea7f3bfeb1450fa8e2996d7378",
+      "bytes": 1426,
+      "mtime": "2026-08-10 08:47"
+    },
+    {
+      "caminho": "comparar_ofat_suavidade.py",
+      "sha256": "b33d626e6ca23d6afa05877bf6b14e48514d2f2322526e5c594ef0a79dadd43e",
+      "bytes": 5597,
+      "mtime": "2026-08-10 00:10"
+    },
+    {
+      "caminho": "results/ofat_boost_ba4.json",
+      "sha256": "2b16594822059650225e63e6551a3c26039dbcddd8b1bb1986dc7f466e6ec68f",
+      "bytes": 3712075,
+      "mtime": "2026-08-09 19:09"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s025.json",
+      "sha256": "1a6fd30f06651f5cf557cb96ba89810719a93baa5a6c7a202c062d99a9d4445b",
+      "bytes": 3712145,
+      "mtime": "2026-08-09 22:37"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s05.json",
+      "sha256": "07b60dd10a590910b5095782e49144223a5fb61cdceca16026ecbe120b0765a3",
+      "bytes": 3711144,
+      "mtime": "2026-08-09 23:39"
+    }
+  ],
+  "pergunta": "How many D8 sinks > 2 m does the correction create at each smoothness weight (graph, x1), and what does the declared rule choose?",
+  "unidade": "single-cell D8 sinks created by the correction, depth (min of the 8 neighbours - z) > 2 m, sum over the 4 quadrants; mean of the 5 seeds",
+  "por_peso": {
+    "0.0": {
+      "sumidouros_2m_media_sementes": 55982.29253399999,
+      "sumidouros_2m_produto_das_medias": 55968.2147132,
+      "sumidouros_2m_por_semente": {
+        "7": 55928.73822000001,
+        "31": 55373.80012,
+        "42": 56982.11265,
+        "123": 57415.08378,
+        "2024": 54211.7279
+      },
+      "corte_vs_lambda0_media_sementes": 0.0,
+      "corte_vs_lambda0_produto_das_medias": 0.0,
+      "corte_por_semente": {
+        "7": 0.0,
+        "31": 0.0,
+        "42": 0.0,
+        "123": 0.0,
+        "2024": 0.0
+      },
+      "n_sementes_corte_ge_50pct": 0,
+      "skill_media": 0.27488865102393545,
+      "queda_skill_vs_lambda0_media": 0.0,
+      "queda_skill_vs_lambda0_ic95_pareado": [
+        0.0,
+        0.0
+      ],
+      "dentro_do_guarda_corpo_skill": true
+    },
+    "0.25": {
+      "sumidouros_2m_media_sementes": 33434.113218000006,
+      "sumidouros_2m_produto_das_medias": 33415.8495952,
+      "sumidouros_2m_por_semente": {
+        "7": 33417.61352,
+        "31": 32102.205060000004,
+        "42": 33512.15114,
+        "123": 36113.48882,
+        "2024": 32025.10755
+      },
+      "corte_vs_lambda0_media_sementes": 0.4029824564867998,
+      "corte_vs_lambda0_produto_das_medias": 0.40294951757110575,
+      "corte_por_semente": {
+        "7": 0.4024965593082176,
+        "31": 0.42026364471227107,
+        "42": 0.4118829649956828,
+        "123": 0.37101043066700545,
+        "2024": 0.4092586827508222
+      },
+      "n_sementes_corte_ge_50pct": 0,
+      "skill_media": 0.2673916820037013,
+      "queda_skill_vs_lambda0_media": 0.007496969020234212,
+      "queda_skill_vs_lambda0_ic95_pareado": [
+        0.005000013614970022,
+        0.009993924425498402
+      ],
+      "dentro_do_guarda_corpo_skill": true
+    },
+    "0.35": {
+      "sumidouros_2m_media_sementes": 27843.592884,
+      "sumidouros_2m_produto_das_medias": 27820.738340799995,
+      "sumidouros_2m_por_semente": {
+        "7": 27224.24001,
+        "31": 25976.165889999997,
+        "42": 28400.90543,
+        "123": 30651.431580000004,
+        "2024": 26965.221510000003
+      },
+      "corte_vs_lambda0_media_sementes": 0.5028894702959278,
+      "corte_vs_lambda0_produto_das_medias": 0.5029189606393051,
+      "corte_por_semente": {
+        "7": 0.5132334310330522,
+        "31": 0.5308942887483374,
+        "42": 0.5015820911301365,
+        "123": 0.466143222964744,
+        "2024": 0.5025943176033685
+      },
+      "n_sementes_corte_ge_50pct": 4,
+      "skill_media": 0.2637525543241753,
+      "queda_skill_vs_lambda0_media": 0.011136096699760156,
+      "queda_skill_vs_lambda0_ic95_pareado": [
+        0.00901705462455255,
+        0.013255138774967761
+      ],
+      "dentro_do_guarda_corpo_skill": false
+    },
+    "0.5": {
+      "sumidouros_2m_media_sementes": 19500.811987999998,
+      "sumidouros_2m_produto_das_medias": 19475.6342912,
+      "sumidouros_2m_por_semente": {
+        "7": 19565.52906,
+        "31": 18082.43933,
+        "42": 19060.95501,
+        "123": 22509.3737,
+        "2024": 18285.76284
+      },
+      "corte_vs_lambda0_media_sementes": 0.6519522758052471,
+      "corte_vs_lambda0_produto_das_medias": 0.6520233066035837,
+      "corte_por_semente": {
+        "7": 0.6501703831930289,
+        "31": 0.6734477444059513,
+        "42": 0.6654923076110271,
+        "123": 0.6079536557631755,
+        "2024": 0.6626972880530524
+      },
+      "n_sementes_corte_ge_50pct": 5,
+      "skill_media": 0.2579520719871786,
+      "queda_skill_vs_lambda0_media": 0.016936579036756848,
+      "queda_skill_vs_lambda0_ic95_pareado": [
+        0.013528679288949755,
+        0.02034447878456394
+      ],
+      "dentro_do_guarda_corpo_skill": false
+    }
+  },
+  "regra_declarada": {
+    "texto": "smallest weight that halves the created sinks > 2 m with a reserve skill loss <= 0.01",
+    "fonte": "comparar_ofat_suavidade.py:116-128 (09/08/2026)",
+    "peso_escolhido": null,
+    "veredito": "sem solucao"
+  },
+  "decisao_adotada": {
+    "peso": 0.35,
+    "como": "interpolated after seeing 0.25 and 0.5; smallest tested weight that halves the sinks, accepting a skill loss above the guard rail",
+    "fonte": "lancar_ponto_s035.cmd; comparar_ponto_s035.json (recomendacao.peso = null)"
+  }
+}

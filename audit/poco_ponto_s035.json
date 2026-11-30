@@ -1,0 +1,3980 @@
+{
+  "bioma": "amazonia",
+  "area_km2": 12392.1,
+  "agua_min_occurrence": 5.0,
+  "dispositivo": "cuda",
+  "cru": {
+    "Q1": {
+      "pocos": 557173,
+      "pocos_por_km2": 44.9618,
+      "frac_agua_na_caixa": 0.007007088977843523,
+      "frac_sem_observacao_agua": 0.9922010030864198,
+      "frac_pocos_do_cru_sobre_agua": 0.145294189453125
+    },
+    "Q2": {
+      "pocos": 1530198,
+      "pocos_por_km2": 123.4813,
+      "frac_agua_na_caixa": 0.08728530257940292,
+      "frac_sem_observacao_agua": 0.9081467592592593,
+      "frac_pocos_do_cru_sobre_agua": 0.6911621689796448
+    },
+    "Q3": {
+      "pocos": 2594398,
+      "pocos_por_km2": 209.3583,
+      "frac_agua_na_caixa": 0.1993652731180191,
+      "frac_sem_observacao_agua": 0.7736903549382717,
+      "frac_pocos_do_cru_sobre_agua": 0.7732892036437988
+    },
+    "Q4": {
+      "pocos": 2953996,
+      "pocos_por_km2": 238.3765,
+      "frac_agua_na_caixa": 0.1934831291437149,
+      "frac_sem_observacao_agua": 0.7902324074074074,
+      "frac_pocos_do_cru_sobre_agua": 0.773050844669342
+    }
+  },
+  "corridas": {
+    "ampliacao_ba4_seed42": {
+      "Q1": {
+        "pocos_total": 507967,
+        "pocos_por_km2": 40.9911,
+        "removidos": 297320,
+        "mantidos": 259853,
+        "criados": 248114,
+        "frac_do_cru_removida": 0.53362,
+        "frac_dos_finais_que_e_criada": 0.48845,
+        "frac_criados_sobre_agua": 0.00013,
+        "enriq_criados_em_agua": 0.019,
+        "frac_mantidos_sobre_agua": 0.09461,
+        "enriq_mantidos_em_agua": 13.502,
+        "frac_removidos_sobre_agua": 0.18959,
+        "enriq_removidos_em_agua": 27.057,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 297320,
+            "mediana_m": 0.2508,
+            "p90_m": 1.4413,
+            "p99_m": 3.2277,
+            "frac_acima_0m5": 0.34375,
+            "frac_acima_2m": 0.04989
+          },
+          "em_agua": {
+            "n": 56370,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00021,
+            "frac_acima_2m": 2e-05
+          },
+          "fora_de_agua": {
+            "n": 240950,
+            "mediana_m": 0.3875,
+            "p90_m": 1.6154,
+            "p99_m": 3.3674,
+            "frac_acima_0m5": 0.42412,
+            "frac_acima_2m": 0.06155
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 259853,
+            "mediana_m": 0.6184,
+            "p90_m": 1.9226,
+            "p99_m": 3.6644,
+            "frac_acima_0m5": 0.56647,
+            "frac_acima_2m": 0.09051
+          },
+          "em_agua": {
+            "n": 24584,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.2932,
+            "frac_acima_0m5": 0.00549,
+            "frac_acima_2m": 0.0002
+          },
+          "fora_de_agua": {
+            "n": 235269,
+            "mediana_m": 0.7085,
+            "p90_m": 1.9997,
+            "p99_m": 3.7376,
+            "frac_acima_0m5": 0.62509,
+            "frac_acima_2m": 0.09994
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 248114,
+            "mediana_m": 0.4916,
+            "p90_m": 2.0628,
+            "p99_m": 4.4718,
+            "frac_acima_0m5": 0.49462,
+            "frac_acima_2m": 0.10614
+          },
+          "em_agua": {
+            "n": 33,
+            "mediana_m": 0.0884,
+            "p90_m": 1.0998,
+            "p99_m": 3.2805,
+            "frac_acima_0m5": 0.21212,
+            "frac_acima_2m": 0.0303
+          },
+          "fora_de_agua": {
+            "n": 248081,
+            "mediana_m": 0.4917,
+            "p90_m": 2.0629,
+            "p99_m": 4.4719,
+            "frac_acima_0m5": 0.49465,
+            "frac_acima_2m": 0.10615
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1019517,
+        "pocos_por_km2": 82.2712,
+        "removidos": 727627,
+        "mantidos": 802571,
+        "criados": 216946,
+        "frac_do_cru_removida": 0.47551,
+        "frac_dos_finais_que_e_criada": 0.21279,
+        "frac_criados_sobre_agua": 0.00164,
+        "enriq_criados_em_agua": 0.019,
+        "frac_mantidos_sobre_agua": 0.67909,
+        "enriq_mantidos_em_agua": 7.78,
+        "frac_removidos_sobre_agua": 0.70448,
+        "enriq_removidos_em_agua": 8.071,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 727627,
+            "mediana_m": 0.0,
+            "p90_m": 0.4515,
+            "p99_m": 2.0149,
+            "frac_acima_0m5": 0.09192,
+            "frac_acima_2m": 0.01022
+          },
+          "em_agua": {
+            "n": 512600,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 6e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 215027,
+            "mediana_m": 0.2344,
+            "p90_m": 1.2377,
+            "p99_m": 2.8835,
+            "frac_acima_0m5": 0.31091,
+            "frac_acima_2m": 0.03458
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 802571,
+            "mediana_m": 0.0,
+            "p90_m": 1.0334,
+            "p99_m": 2.7696,
+            "frac_acima_0m5": 0.18732,
+            "frac_acima_2m": 0.02859
+          },
+          "em_agua": {
+            "n": 545015,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00103,
+            "frac_acima_2m": 6e-05
+          },
+          "fora_de_agua": {
+            "n": 257556,
+            "mediana_m": 0.6359,
+            "p90_m": 1.9129,
+            "p99_m": 3.5928,
+            "frac_acima_0m5": 0.58152,
+            "frac_acima_2m": 0.08895
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 216946,
+            "mediana_m": 0.3898,
+            "p90_m": 1.6178,
+            "p99_m": 3.7965,
+            "frac_acima_0m5": 0.41823,
+            "frac_acima_2m": 0.0662
+          },
+          "em_agua": {
+            "n": 356,
+            "mediana_m": 0.1471,
+            "p90_m": 0.9544,
+            "p99_m": 2.8854,
+            "frac_acima_0m5": 0.1882,
+            "frac_acima_2m": 0.02528
+          },
+          "fora_de_agua": {
+            "n": 216590,
+            "mediana_m": 0.3903,
+            "p90_m": 1.619,
+            "p99_m": 3.7966,
+            "frac_acima_0m5": 0.41861,
+            "frac_acima_2m": 0.06627
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 1462809,
+        "pocos_por_km2": 118.0433,
+        "removidos": 1393908,
+        "mantidos": 1200490,
+        "criados": 262319,
+        "frac_do_cru_removida": 0.53728,
+        "frac_dos_finais_que_e_criada": 0.17933,
+        "frac_criados_sobre_agua": 0.00366,
+        "enriq_criados_em_agua": 0.018,
+        "frac_mantidos_sobre_agua": 0.73256,
+        "enriq_mantidos_em_agua": 3.674,
+        "frac_removidos_sobre_agua": 0.80837,
+        "enriq_removidos_em_agua": 4.055,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1393908,
+            "mediana_m": 0.0,
+            "p90_m": 0.0869,
+            "p99_m": 1.1478,
+            "frac_acima_0m5": 0.03746,
+            "frac_acima_2m": 0.00234
+          },
+          "em_agua": {
+            "n": 1126792,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0001,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 267116,
+            "mediana_m": 0.1015,
+            "p90_m": 0.8115,
+            "p99_m": 2.1195,
+            "frac_acima_0m5": 0.19507,
+            "frac_acima_2m": 0.01217
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1200490,
+            "mediana_m": 0.0,
+            "p90_m": 0.6722,
+            "p99_m": 2.1978,
+            "frac_acima_0m5": 0.12778,
+            "frac_acima_2m": 0.01362
+          },
+          "em_agua": {
+            "n": 879428,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.3281,
+            "frac_acima_0m5": 0.00557,
+            "frac_acima_2m": 0.00018
+          },
+          "fora_de_agua": {
+            "n": 321062,
+            "mediana_m": 0.4432,
+            "p90_m": 1.5549,
+            "p99_m": 3.0567,
+            "frac_acima_0m5": 0.46253,
+            "frac_acima_2m": 0.05041
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 262319,
+            "mediana_m": 0.3415,
+            "p90_m": 1.2265,
+            "p99_m": 2.7814,
+            "frac_acima_0m5": 0.36739,
+            "frac_acima_2m": 0.03077
+          },
+          "em_agua": {
+            "n": 959,
+            "mediana_m": 0.1403,
+            "p90_m": 0.8862,
+            "p99_m": 2.7708,
+            "frac_acima_0m5": 0.21376,
+            "frac_acima_2m": 0.0219
+          },
+          "fora_de_agua": {
+            "n": 261360,
+            "mediana_m": 0.3423,
+            "p90_m": 1.2273,
+            "p99_m": 2.7815,
+            "frac_acima_0m5": 0.36795,
+            "frac_acima_2m": 0.0308
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 1579627,
+        "pocos_por_km2": 127.47,
+        "removidos": 1654803,
+        "mantidos": 1299193,
+        "criados": 280434,
+        "frac_do_cru_removida": 0.56019,
+        "frac_dos_finais_que_e_criada": 0.17753,
+        "frac_criados_sobre_agua": 0.00445,
+        "enriq_criados_em_agua": 0.023,
+        "frac_mantidos_sobre_agua": 0.72628,
+        "enriq_mantidos_em_agua": 3.754,
+        "frac_removidos_sobre_agua": 0.80977,
+        "enriq_removidos_em_agua": 4.185,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1654803,
+            "mediana_m": 0.0,
+            "p90_m": 0.0388,
+            "p99_m": 1.079,
+            "frac_acima_0m5": 0.03243,
+            "frac_acima_2m": 0.00212
+          },
+          "em_agua": {
+            "n": 1340012,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 8e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 314791,
+            "mediana_m": 0.0544,
+            "p90_m": 0.7491,
+            "p99_m": 2.0779,
+            "frac_acima_0m5": 0.17015,
+            "frac_acima_2m": 0.01112
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1299193,
+            "mediana_m": 0.0,
+            "p90_m": 0.7473,
+            "p99_m": 2.3441,
+            "frac_acima_0m5": 0.13709,
+            "frac_acima_2m": 0.01674
+          },
+          "em_agua": {
+            "n": 943577,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00137,
+            "frac_acima_2m": 5e-05
+          },
+          "fora_de_agua": {
+            "n": 355616,
+            "mediana_m": 0.4954,
+            "p90_m": 1.6673,
+            "p99_m": 3.1916,
+            "frac_acima_0m5": 0.49718,
+            "frac_acima_2m": 0.06102
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 280434,
+            "mediana_m": 0.3259,
+            "p90_m": 1.1847,
+            "p99_m": 2.792,
+            "frac_acima_0m5": 0.35196,
+            "frac_acima_2m": 0.02929
+          },
+          "em_agua": {
+            "n": 1248,
+            "mediana_m": 0.1163,
+            "p90_m": 0.6739,
+            "p99_m": 2.0505,
+            "frac_acima_0m5": 0.14343,
+            "frac_acima_2m": 0.01042
+          },
+          "fora_de_agua": {
+            "n": 279186,
+            "mediana_m": 0.327,
+            "p90_m": 1.1863,
+            "p99_m": 2.7927,
+            "frac_acima_0m5": 0.35289,
+            "frac_acima_2m": 0.02937
+          }
+        }
+      }
+    },
+    "ampliacao_ba4_seed123": {
+      "Q1": {
+        "pocos_total": 544993,
+        "pocos_por_km2": 43.9789,
+        "removidos": 256294,
+        "mantidos": 300879,
+        "criados": 244114,
+        "frac_do_cru_removida": 0.45999,
+        "frac_dos_finais_que_e_criada": 0.44792,
+        "frac_criados_sobre_agua": 0.00023,
+        "enriq_criados_em_agua": 0.032,
+        "frac_mantidos_sobre_agua": 0.1908,
+        "enriq_mantidos_em_agua": 27.23,
+        "frac_removidos_sobre_agua": 0.09187,
+        "enriq_removidos_em_agua": 13.111,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 256294,
+            "mediana_m": 0.3337,
+            "p90_m": 1.5565,
+            "p99_m": 3.3349,
+            "frac_acima_0m5": 0.39125,
+            "frac_acima_2m": 0.05743
+          },
+          "em_agua": {
+            "n": 23546,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00059,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 232748,
+            "mediana_m": 0.3981,
+            "p90_m": 1.6348,
+            "p99_m": 3.4023,
+            "frac_acima_0m5": 0.43077,
+            "frac_acima_2m": 0.06324
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 300879,
+            "mediana_m": 0.4918,
+            "p90_m": 1.8164,
+            "p99_m": 3.5535,
+            "frac_acima_0m5": 0.49565,
+            "frac_acima_2m": 0.07854
+          },
+          "em_agua": {
+            "n": 57408,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00232,
+            "frac_acima_2m": 9e-05
+          },
+          "fora_de_agua": {
+            "n": 243471,
+            "mediana_m": 0.6878,
+            "p90_m": 1.976,
+            "p99_m": 3.7089,
+            "frac_acima_0m5": 0.61197,
+            "frac_acima_2m": 0.09703
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 244114,
+            "mediana_m": 0.4939,
+            "p90_m": 2.1083,
+            "p99_m": 4.5157,
+            "frac_acima_0m5": 0.49609,
+            "frac_acima_2m": 0.11037
+          },
+          "em_agua": {
+            "n": 55,
+            "mediana_m": 0.1118,
+            "p90_m": 1.1239,
+            "p99_m": 2.4758,
+            "frac_acima_0m5": 0.2,
+            "frac_acima_2m": 0.05455
+          },
+          "fora_de_agua": {
+            "n": 244059,
+            "mediana_m": 0.494,
+            "p90_m": 2.1085,
+            "p99_m": 4.5158,
+            "frac_acima_0m5": 0.49616,
+            "frac_acima_2m": 0.11038
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1382171,
+        "pocos_por_km2": 111.5361,
+        "removidos": 359615,
+        "mantidos": 1170583,
+        "criados": 211588,
+        "frac_do_cru_removida": 0.23501,
+        "frac_dos_finais_que_e_criada": 0.15308,
+        "frac_criados_sobre_agua": 0.00234,
+        "enriq_criados_em_agua": 0.027,
+        "frac_mantidos_sobre_agua": 0.76782,
+        "enriq_mantidos_em_agua": 8.797,
+        "frac_removidos_sobre_agua": 0.44164,
+        "enriq_removidos_em_agua": 5.06,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 359615,
+            "mediana_m": 0.0,
+            "p90_m": 0.8393,
+            "p99_m": 2.444,
+            "frac_acima_0m5": 0.17564,
+            "frac_acima_2m": 0.01878
+          },
+          "em_agua": {
+            "n": 158821,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00026,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 200794,
+            "mediana_m": 0.2498,
+            "p90_m": 1.2226,
+            "p99_m": 2.8562,
+            "frac_acima_0m5": 0.31435,
+            "frac_acima_2m": 0.03364
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1170583,
+            "mediana_m": 0.0,
+            "p90_m": 0.7432,
+            "p99_m": 2.5184,
+            "frac_acima_0m5": 0.13161,
+            "frac_acima_2m": 0.02018
+          },
+          "em_agua": {
+            "n": 898794,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00061,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 271789,
+            "mediana_m": 0.6114,
+            "p90_m": 1.8959,
+            "p99_m": 3.5729,
+            "frac_acima_0m5": 0.56481,
+            "frac_acima_2m": 0.0868
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 211588,
+            "mediana_m": 0.3796,
+            "p90_m": 1.5493,
+            "p99_m": 3.6508,
+            "frac_acima_0m5": 0.40856,
+            "frac_acima_2m": 0.06032
+          },
+          "em_agua": {
+            "n": 495,
+            "mediana_m": 0.1611,
+            "p90_m": 0.8808,
+            "p99_m": 3.91,
+            "frac_acima_0m5": 0.21414,
+            "frac_acima_2m": 0.03232
+          },
+          "fora_de_agua": {
+            "n": 211093,
+            "mediana_m": 0.3801,
+            "p90_m": 1.5503,
+            "p99_m": 3.6504,
+            "frac_acima_0m5": 0.40902,
+            "frac_acima_2m": 0.06039
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2234764,
+        "pocos_por_km2": 180.3372,
+        "removidos": 635461,
+        "mantidos": 1958937,
+        "criados": 275827,
+        "frac_do_cru_removida": 0.24494,
+        "frac_dos_finais_que_e_criada": 0.12343,
+        "frac_criados_sobre_agua": 0.00354,
+        "enriq_criados_em_agua": 0.018,
+        "frac_mantidos_sobre_agua": 0.81509,
+        "enriq_mantidos_em_agua": 4.088,
+        "frac_removidos_sobre_agua": 0.64444,
+        "enriq_removidos_em_agua": 3.232,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 635461,
+            "mediana_m": 0.0,
+            "p90_m": 0.4185,
+            "p99_m": 1.5883,
+            "frac_acima_0m5": 0.08315,
+            "frac_acima_2m": 0.00517
+          },
+          "em_agua": {
+            "n": 409517,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00025,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 225944,
+            "mediana_m": 0.1759,
+            "p90_m": 0.8982,
+            "p99_m": 2.2358,
+            "frac_acima_0m5": 0.23341,
+            "frac_acima_2m": 0.01451
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1958937,
+            "mediana_m": 0.0,
+            "p90_m": 0.3256,
+            "p99_m": 1.8771,
+            "frac_acima_0m5": 0.07799,
+            "frac_acima_2m": 0.00833
+          },
+          "em_agua": {
+            "n": 1596703,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1664,
+            "frac_acima_0m5": 0.00307,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 362234,
+            "mediana_m": 0.3494,
+            "p90_m": 1.4732,
+            "p99_m": 2.9622,
+            "frac_acima_0m5": 0.40822,
+            "frac_acima_2m": 0.04461
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 275827,
+            "mediana_m": 0.3427,
+            "p90_m": 1.233,
+            "p99_m": 2.8359,
+            "frac_acima_0m5": 0.36836,
+            "frac_acima_2m": 0.03142
+          },
+          "em_agua": {
+            "n": 977,
+            "mediana_m": 0.151,
+            "p90_m": 0.8661,
+            "p99_m": 2.0858,
+            "frac_acima_0m5": 0.18936,
+            "frac_acima_2m": 0.01331
+          },
+          "fora_de_agua": {
+            "n": 274850,
+            "mediana_m": 0.3435,
+            "p90_m": 1.2343,
+            "p99_m": 2.8382,
+            "frac_acima_0m5": 0.369,
+            "frac_acima_2m": 0.03149
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2422857,
+        "pocos_por_km2": 195.5156,
+        "removidos": 824069,
+        "mantidos": 2129927,
+        "criados": 292930,
+        "frac_do_cru_removida": 0.27897,
+        "frac_dos_finais_que_e_criada": 0.1209,
+        "frac_criados_sobre_agua": 0.00472,
+        "enriq_criados_em_agua": 0.024,
+        "frac_mantidos_sobre_agua": 0.8193,
+        "enriq_mantidos_em_agua": 4.234,
+        "frac_removidos_sobre_agua": 0.65351,
+        "enriq_removidos_em_agua": 3.378,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 824069,
+            "mediana_m": 0.0,
+            "p90_m": 0.3351,
+            "p99_m": 1.5273,
+            "frac_acima_0m5": 0.06869,
+            "frac_acima_2m": 0.00477
+          },
+          "em_agua": {
+            "n": 538537,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00018,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 285532,
+            "mediana_m": 0.1071,
+            "p90_m": 0.8256,
+            "p99_m": 2.2242,
+            "frac_acima_0m5": 0.19789,
+            "frac_acima_2m": 0.01377
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2129927,
+            "mediana_m": 0.0,
+            "p90_m": 0.3375,
+            "p99_m": 2.0004,
+            "frac_acima_0m5": 0.08224,
+            "frac_acima_2m": 0.01001
+          },
+          "em_agua": {
+            "n": 1745052,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00074,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 384875,
+            "mediana_m": 0.4142,
+            "p90_m": 1.6031,
+            "p99_m": 3.1049,
+            "frac_acima_0m5": 0.45174,
+            "frac_acima_2m": 0.05526
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 292930,
+            "mediana_m": 0.3322,
+            "p90_m": 1.211,
+            "p99_m": 2.8591,
+            "frac_acima_0m5": 0.3587,
+            "frac_acima_2m": 0.03087
+          },
+          "em_agua": {
+            "n": 1384,
+            "mediana_m": 0.1113,
+            "p90_m": 0.6215,
+            "p99_m": 2.0202,
+            "frac_acima_0m5": 0.12789,
+            "frac_acima_2m": 0.01084
+          },
+          "fora_de_agua": {
+            "n": 291546,
+            "mediana_m": 0.3335,
+            "p90_m": 1.2128,
+            "p99_m": 2.8617,
+            "frac_acima_0m5": 0.3598,
+            "frac_acima_2m": 0.03096
+          }
+        }
+      }
+    },
+    "ampliacao_ba4_seed7": {
+      "Q1": {
+        "pocos_total": 545789,
+        "pocos_por_km2": 44.0432,
+        "removidos": 255296,
+        "mantidos": 301877,
+        "criados": 243912,
+        "frac_do_cru_removida": 0.4582,
+        "frac_dos_finais_que_e_criada": 0.4469,
+        "frac_criados_sobre_agua": 0.0002,
+        "enriq_criados_em_agua": 0.029,
+        "frac_mantidos_sobre_agua": 0.20205,
+        "enriq_mantidos_em_agua": 28.834,
+        "frac_removidos_sobre_agua": 0.07819,
+        "enriq_removidos_em_agua": 11.158,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 255296,
+            "mediana_m": 0.3493,
+            "p90_m": 1.5691,
+            "p99_m": 3.3377,
+            "frac_acima_0m5": 0.40122,
+            "frac_acima_2m": 0.05824
+          },
+          "em_agua": {
+            "n": 19961,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0005,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 235335,
+            "mediana_m": 0.4044,
+            "p90_m": 1.6357,
+            "p99_m": 3.3951,
+            "frac_acima_0m5": 0.43521,
+            "frac_acima_2m": 0.06317
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 301877,
+            "mediana_m": 0.4744,
+            "p90_m": 1.8081,
+            "p99_m": 3.5499,
+            "frac_acima_0m5": 0.48686,
+            "frac_acima_2m": 0.07779
+          },
+          "em_agua": {
+            "n": 60993,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00225,
+            "frac_acima_2m": 7e-05
+          },
+          "fora_de_agua": {
+            "n": 240884,
+            "mediana_m": 0.6848,
+            "p90_m": 1.9795,
+            "p99_m": 3.714,
+            "frac_acima_0m5": 0.60957,
+            "frac_acima_2m": 0.09747
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 243912,
+            "mediana_m": 0.4884,
+            "p90_m": 2.0123,
+            "p99_m": 4.3622,
+            "frac_acima_0m5": 0.49253,
+            "frac_acima_2m": 0.10118
+          },
+          "em_agua": {
+            "n": 49,
+            "mediana_m": 0.1232,
+            "p90_m": 1.2698,
+            "p99_m": 2.6883,
+            "frac_acima_0m5": 0.18367,
+            "frac_acima_2m": 0.06122
+          },
+          "fora_de_agua": {
+            "n": 243863,
+            "mediana_m": 0.4885,
+            "p90_m": 2.0123,
+            "p99_m": 4.3625,
+            "frac_acima_0m5": 0.49259,
+            "frac_acima_2m": 0.10119
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1388313,
+        "pocos_por_km2": 112.0317,
+        "removidos": 357351,
+        "mantidos": 1172847,
+        "criados": 215466,
+        "frac_do_cru_removida": 0.23353,
+        "frac_dos_finais_que_e_criada": 0.1552,
+        "frac_criados_sobre_agua": 0.00213,
+        "enriq_criados_em_agua": 0.024,
+        "frac_mantidos_sobre_agua": 0.77126,
+        "enriq_mantidos_em_agua": 8.836,
+        "frac_removidos_sobre_agua": 0.42828,
+        "enriq_removidos_em_agua": 4.907,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 357351,
+            "mediana_m": 0.0,
+            "p90_m": 0.8998,
+            "p99_m": 2.5485,
+            "frac_acima_0m5": 0.18886,
+            "frac_acima_2m": 0.02129
+          },
+          "em_agua": {
+            "n": 153046,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00022,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 204305,
+            "mediana_m": 0.266,
+            "p90_m": 1.2852,
+            "p99_m": 2.9501,
+            "frac_acima_0m5": 0.33018,
+            "frac_acima_2m": 0.03723
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1172847,
+            "mediana_m": 0.0,
+            "p90_m": 0.7159,
+            "p99_m": 2.4848,
+            "frac_acima_0m5": 0.12766,
+            "frac_acima_2m": 0.01942
+          },
+          "em_agua": {
+            "n": 904569,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00062,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 268278,
+            "mediana_m": 0.5959,
+            "p90_m": 1.878,
+            "p99_m": 3.5501,
+            "frac_acima_0m5": 0.55603,
+            "frac_acima_2m": 0.08476
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 215466,
+            "mediana_m": 0.3892,
+            "p90_m": 1.6084,
+            "p99_m": 3.7485,
+            "frac_acima_0m5": 0.41929,
+            "frac_acima_2m": 0.06486
+          },
+          "em_agua": {
+            "n": 458,
+            "mediana_m": 0.1216,
+            "p90_m": 0.8754,
+            "p99_m": 2.4045,
+            "frac_acima_0m5": 0.18122,
+            "frac_acima_2m": 0.01965
+          },
+          "fora_de_agua": {
+            "n": 215008,
+            "mediana_m": 0.3898,
+            "p90_m": 1.6095,
+            "p99_m": 3.7529,
+            "frac_acima_0m5": 0.4198,
+            "frac_acima_2m": 0.06496
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2293276,
+        "pocos_por_km2": 185.0589,
+        "removidos": 564632,
+        "mantidos": 2029766,
+        "criados": 263510,
+        "frac_do_cru_removida": 0.21764,
+        "frac_dos_finais_que_e_criada": 0.11491,
+        "frac_criados_sobre_agua": 0.0044,
+        "enriq_criados_em_agua": 0.022,
+        "frac_mantidos_sobre_agua": 0.82463,
+        "enriq_mantidos_em_agua": 4.136,
+        "frac_removidos_sobre_agua": 0.58873,
+        "enriq_removidos_em_agua": 2.953,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 564632,
+            "mediana_m": 0.0,
+            "p90_m": 0.4785,
+            "p99_m": 1.682,
+            "frac_acima_0m5": 0.09518,
+            "frac_acima_2m": 0.00598
+          },
+          "em_agua": {
+            "n": 332414,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00042,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 232218,
+            "mediana_m": 0.1702,
+            "p90_m": 0.8993,
+            "p99_m": 2.2304,
+            "frac_acima_0m5": 0.23083,
+            "frac_acima_2m": 0.01453
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2029766,
+            "mediana_m": 0.0,
+            "p90_m": 0.296,
+            "p99_m": 1.8515,
+            "frac_acima_0m5": 0.07482,
+            "frac_acima_2m": 0.00799
+          },
+          "em_agua": {
+            "n": 1673806,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1524,
+            "frac_acima_0m5": 0.00291,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 355960,
+            "mediana_m": 0.3584,
+            "p90_m": 1.4789,
+            "p99_m": 2.9786,
+            "frac_acima_0m5": 0.41298,
+            "frac_acima_2m": 0.04512
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 263510,
+            "mediana_m": 0.3439,
+            "p90_m": 1.2491,
+            "p99_m": 2.8426,
+            "frac_acima_0m5": 0.37169,
+            "frac_acima_2m": 0.03267
+          },
+          "em_agua": {
+            "n": 1159,
+            "mediana_m": 0.1565,
+            "p90_m": 0.8185,
+            "p99_m": 2.375,
+            "frac_acima_0m5": 0.21053,
+            "frac_acima_2m": 0.01898
+          },
+          "fora_de_agua": {
+            "n": 262351,
+            "mediana_m": 0.3448,
+            "p90_m": 1.2503,
+            "p99_m": 2.8437,
+            "frac_acima_0m5": 0.3724,
+            "frac_acima_2m": 0.03273
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2442152,
+        "pocos_por_km2": 197.0726,
+        "removidos": 798409,
+        "mantidos": 2155587,
+        "criados": 286565,
+        "frac_do_cru_removida": 0.27028,
+        "frac_dos_finais_que_e_criada": 0.11734,
+        "frac_criados_sobre_agua": 0.00471,
+        "enriq_criados_em_agua": 0.024,
+        "frac_mantidos_sobre_agua": 0.82159,
+        "enriq_mantidos_em_agua": 4.246,
+        "frac_removidos_sobre_agua": 0.64201,
+        "enriq_removidos_em_agua": 3.318,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 798409,
+            "mediana_m": 0.0,
+            "p90_m": 0.3437,
+            "p99_m": 1.5435,
+            "frac_acima_0m5": 0.07006,
+            "frac_acima_2m": 0.0049
+          },
+          "em_agua": {
+            "n": 512588,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00022,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 285821,
+            "mediana_m": 0.1043,
+            "p90_m": 0.8198,
+            "p99_m": 2.2155,
+            "frac_acima_0m5": 0.1953,
+            "frac_acima_2m": 0.01367
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2155587,
+            "mediana_m": 0.0,
+            "p90_m": 0.3312,
+            "p99_m": 1.994,
+            "frac_acima_0m5": 0.08157,
+            "frac_acima_2m": 0.0099
+          },
+          "em_agua": {
+            "n": 1771001,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00073,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 384586,
+            "mediana_m": 0.4188,
+            "p90_m": 1.6047,
+            "p99_m": 3.1103,
+            "frac_acima_0m5": 0.45386,
+            "frac_acima_2m": 0.05536
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 286565,
+            "mediana_m": 0.3326,
+            "p90_m": 1.2066,
+            "p99_m": 2.8108,
+            "frac_acima_0m5": 0.36027,
+            "frac_acima_2m": 0.03024
+          },
+          "em_agua": {
+            "n": 1350,
+            "mediana_m": 0.1149,
+            "p90_m": 0.5966,
+            "p99_m": 1.6388,
+            "frac_acima_0m5": 0.13259,
+            "frac_acima_2m": 0.00444
+          },
+          "fora_de_agua": {
+            "n": 285215,
+            "mediana_m": 0.334,
+            "p90_m": 1.2088,
+            "p99_m": 2.814,
+            "frac_acima_0m5": 0.36135,
+            "frac_acima_2m": 0.03037
+          }
+        }
+      }
+    },
+    "ampliacao_ba4_seed2024": {
+      "Q1": {
+        "pocos_total": 514631,
+        "pocos_por_km2": 41.5288,
+        "removidos": 279251,
+        "mantidos": 277922,
+        "criados": 236709,
+        "frac_do_cru_removida": 0.50119,
+        "frac_dos_finais_que_e_criada": 0.45996,
+        "frac_criados_sobre_agua": 0.00022,
+        "enriq_criados_em_agua": 0.031,
+        "frac_mantidos_sobre_agua": 0.10346,
+        "enriq_mantidos_em_agua": 14.765,
+        "frac_removidos_sobre_agua": 0.18693,
+        "enriq_removidos_em_agua": 26.678,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 279251,
+            "mediana_m": 0.2481,
+            "p90_m": 1.4199,
+            "p99_m": 3.2064,
+            "frac_acima_0m5": 0.33934,
+            "frac_acima_2m": 0.0485
+          },
+          "em_agua": {
+            "n": 52201,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00025,
+            "frac_acima_2m": 2e-05
+          },
+          "fora_de_agua": {
+            "n": 227050,
+            "mediana_m": 0.3791,
+            "p90_m": 1.5905,
+            "p99_m": 3.3445,
+            "frac_acima_0m5": 0.4173,
+            "frac_acima_2m": 0.05965
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 277922,
+            "mediana_m": 0.6018,
+            "p90_m": 1.9127,
+            "p99_m": 3.6573,
+            "frac_acima_0m5": 0.55643,
+            "frac_acima_2m": 0.08925
+          },
+          "em_agua": {
+            "n": 28753,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.2282,
+            "frac_acima_0m5": 0.00466,
+            "frac_acima_2m": 0.00017
+          },
+          "fora_de_agua": {
+            "n": 249169,
+            "mediana_m": 0.7014,
+            "p90_m": 1.9959,
+            "p99_m": 3.7363,
+            "frac_acima_0m5": 0.6201,
+            "frac_acima_2m": 0.09953
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 236709,
+            "mediana_m": 0.4686,
+            "p90_m": 1.9834,
+            "p99_m": 4.3425,
+            "frac_acima_0m5": 0.47933,
+            "frac_acima_2m": 0.09854
+          },
+          "em_agua": {
+            "n": 52,
+            "mediana_m": 0.1291,
+            "p90_m": 0.6281,
+            "p99_m": 2.1609,
+            "frac_acima_0m5": 0.17308,
+            "frac_acima_2m": 0.03846
+          },
+          "fora_de_agua": {
+            "n": 236657,
+            "mediana_m": 0.4687,
+            "p90_m": 1.9835,
+            "p99_m": 4.3427,
+            "frac_acima_0m5": 0.4794,
+            "frac_acima_2m": 0.09855
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 981281,
+        "pocos_por_km2": 79.1857,
+        "removidos": 758873,
+        "mantidos": 771325,
+        "criados": 209956,
+        "frac_do_cru_removida": 0.49593,
+        "frac_dos_finais_que_e_criada": 0.21396,
+        "frac_criados_sobre_agua": 0.00264,
+        "enriq_criados_em_agua": 0.03,
+        "frac_mantidos_sobre_agua": 0.65407,
+        "enriq_mantidos_em_agua": 7.493,
+        "frac_removidos_sobre_agua": 0.72887,
+        "enriq_removidos_em_agua": 8.35,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 758873,
+            "mediana_m": 0.0,
+            "p90_m": 0.3915,
+            "p99_m": 1.9101,
+            "frac_acima_0m5": 0.0821,
+            "frac_acima_2m": 0.00885
+          },
+          "em_agua": {
+            "n": 553116,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 7e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 205757,
+            "mediana_m": 0.2308,
+            "p90_m": 1.1989,
+            "p99_m": 2.8617,
+            "frac_acima_0m5": 0.30263,
+            "frac_acima_2m": 0.03264
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 771325,
+            "mediana_m": 0.0,
+            "p90_m": 1.0914,
+            "p99_m": 2.8164,
+            "frac_acima_0m5": 0.20084,
+            "frac_acima_2m": 0.03068
+          },
+          "em_agua": {
+            "n": 504499,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0011,
+            "frac_acima_2m": 7e-05
+          },
+          "fora_de_agua": {
+            "n": 266826,
+            "mediana_m": 0.632,
+            "p90_m": 1.9104,
+            "p99_m": 3.5779,
+            "frac_acima_0m5": 0.5785,
+            "frac_acima_2m": 0.08856
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 209956,
+            "mediana_m": 0.3803,
+            "p90_m": 1.5817,
+            "p99_m": 3.8855,
+            "frac_acima_0m5": 0.40933,
+            "frac_acima_2m": 0.06382
+          },
+          "em_agua": {
+            "n": 554,
+            "mediana_m": 0.1665,
+            "p90_m": 1.0269,
+            "p99_m": 2.9752,
+            "frac_acima_0m5": 0.23827,
+            "frac_acima_2m": 0.0361
+          },
+          "fora_de_agua": {
+            "n": 209402,
+            "mediana_m": 0.3809,
+            "p90_m": 1.5826,
+            "p99_m": 3.8861,
+            "frac_acima_0m5": 0.40979,
+            "frac_acima_2m": 0.06389
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 1493302,
+        "pocos_por_km2": 120.5039,
+        "removidos": 1366612,
+        "mantidos": 1227786,
+        "criados": 265516,
+        "frac_do_cru_removida": 0.52675,
+        "frac_dos_finais_que_e_criada": 0.1778,
+        "frac_criados_sobre_agua": 0.00435,
+        "enriq_criados_em_agua": 0.022,
+        "frac_mantidos_sobre_agua": 0.72342,
+        "enriq_mantidos_em_agua": 3.629,
+        "frac_removidos_sobre_agua": 0.81809,
+        "enriq_removidos_em_agua": 4.103,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1366612,
+            "mediana_m": 0.0,
+            "p90_m": 0.0801,
+            "p99_m": 1.0935,
+            "frac_acima_0m5": 0.03509,
+            "frac_acima_2m": 0.00208
+          },
+          "em_agua": {
+            "n": 1118016,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00012,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 248596,
+            "mediana_m": 0.1133,
+            "p90_m": 0.7923,
+            "p99_m": 2.0851,
+            "frac_acima_0m5": 0.19235,
+            "frac_acima_2m": 0.01143
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1227786,
+            "mediana_m": 0.0,
+            "p90_m": 0.6762,
+            "p99_m": 2.1983,
+            "frac_acima_0m5": 0.12841,
+            "frac_acima_2m": 0.01364
+          },
+          "em_agua": {
+            "n": 888204,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.3231,
+            "frac_acima_0m5": 0.00549,
+            "frac_acima_2m": 0.00018
+          },
+          "fora_de_agua": {
+            "n": 339582,
+            "mediana_m": 0.4225,
+            "p90_m": 1.5349,
+            "p99_m": 3.0291,
+            "frac_acima_0m5": 0.44994,
+            "frac_acima_2m": 0.04887
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 265516,
+            "mediana_m": 0.3339,
+            "p90_m": 1.2248,
+            "p99_m": 2.8698,
+            "frac_acima_0m5": 0.35998,
+            "frac_acima_2m": 0.03157
+          },
+          "em_agua": {
+            "n": 1154,
+            "mediana_m": 0.1356,
+            "p90_m": 0.7777,
+            "p99_m": 3.03,
+            "frac_acima_0m5": 0.18198,
+            "frac_acima_2m": 0.02166
+          },
+          "fora_de_agua": {
+            "n": 264362,
+            "mediana_m": 0.3349,
+            "p90_m": 1.2262,
+            "p99_m": 2.8695,
+            "frac_acima_0m5": 0.36076,
+            "frac_acima_2m": 0.03162
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 1591391,
+        "pocos_por_km2": 128.4194,
+        "removidos": 1644921,
+        "mantidos": 1309075,
+        "criados": 282316,
+        "frac_do_cru_removida": 0.55685,
+        "frac_dos_finais_que_e_criada": 0.1774,
+        "frac_criados_sobre_agua": 0.00577,
+        "enriq_criados_em_agua": 0.03,
+        "frac_mantidos_sobre_agua": 0.7179,
+        "enriq_mantidos_em_agua": 3.71,
+        "frac_removidos_sobre_agua": 0.81694,
+        "enriq_removidos_em_agua": 4.222,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1644921,
+            "mediana_m": 0.0,
+            "p90_m": 0.0355,
+            "p99_m": 1.0492,
+            "frac_acima_0m5": 0.031,
+            "frac_acima_2m": 0.00212
+          },
+          "em_agua": {
+            "n": 1343803,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 9e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 301118,
+            "mediana_m": 0.0638,
+            "p90_m": 0.7405,
+            "p99_m": 2.108,
+            "frac_acima_0m5": 0.16892,
+            "frac_acima_2m": 0.01156
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1309075,
+            "mediana_m": 0.0,
+            "p90_m": 0.7526,
+            "p99_m": 2.3378,
+            "frac_acima_0m5": 0.1381,
+            "frac_acima_2m": 0.01663
+          },
+          "em_agua": {
+            "n": 939786,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00135,
+            "frac_acima_2m": 5e-05
+          },
+          "fora_de_agua": {
+            "n": 369289,
+            "mediana_m": 0.4762,
+            "p90_m": 1.6441,
+            "p99_m": 3.1478,
+            "frac_acima_0m5": 0.48608,
+            "frac_acima_2m": 0.05881
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 282316,
+            "mediana_m": 0.325,
+            "p90_m": 1.2043,
+            "p99_m": 2.978,
+            "frac_acima_0m5": 0.35081,
+            "frac_acima_2m": 0.03225
+          },
+          "em_agua": {
+            "n": 1628,
+            "mediana_m": 0.1243,
+            "p90_m": 0.6422,
+            "p99_m": 2.2485,
+            "frac_acima_0m5": 0.15049,
+            "frac_acima_2m": 0.01167
+          },
+          "fora_de_agua": {
+            "n": 280688,
+            "mediana_m": 0.3264,
+            "p90_m": 1.2068,
+            "p99_m": 2.9804,
+            "frac_acima_0m5": 0.35197,
+            "frac_acima_2m": 0.03237
+          }
+        }
+      }
+    },
+    "ampliacao_ba4_seed31": {
+      "Q1": {
+        "pocos_total": 541096,
+        "pocos_por_km2": 43.6644,
+        "removidos": 261466,
+        "mantidos": 295707,
+        "criados": 245389,
+        "frac_do_cru_removida": 0.46927,
+        "frac_dos_finais_que_e_criada": 0.4535,
+        "frac_criados_sobre_agua": 0.00027,
+        "enriq_criados_em_agua": 0.038,
+        "frac_mantidos_sobre_agua": 0.19059,
+        "enriq_mantidos_em_agua": 27.2,
+        "frac_removidos_sobre_agua": 0.09407,
+        "enriq_removidos_em_agua": 13.424,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 261466,
+            "mediana_m": 0.3333,
+            "p90_m": 1.5328,
+            "p99_m": 3.3046,
+            "frac_acima_0m5": 0.3902,
+            "frac_acima_2m": 0.05557
+          },
+          "em_agua": {
+            "n": 24595,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00061,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 236871,
+            "mediana_m": 0.3987,
+            "p90_m": 1.6134,
+            "p99_m": 3.366,
+            "frac_acima_0m5": 0.43066,
+            "frac_acima_2m": 0.06134
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 295707,
+            "mediana_m": 0.4971,
+            "p90_m": 1.8357,
+            "p99_m": 3.5806,
+            "frac_acima_0m5": 0.4984,
+            "frac_acima_2m": 0.08055
+          },
+          "em_agua": {
+            "n": 56359,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00234,
+            "frac_acima_2m": 9e-05
+          },
+          "fora_de_agua": {
+            "n": 239348,
+            "mediana_m": 0.696,
+            "p90_m": 1.9958,
+            "p99_m": 3.7349,
+            "frac_acima_0m5": 0.6152,
+            "frac_acima_2m": 0.0995
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 245389,
+            "mediana_m": 0.4889,
+            "p90_m": 2.0644,
+            "p99_m": 4.5403,
+            "frac_acima_0m5": 0.49293,
+            "frac_acima_2m": 0.10577
+          },
+          "em_agua": {
+            "n": 66,
+            "mediana_m": 0.154,
+            "p90_m": 1.1218,
+            "p99_m": 3.0873,
+            "frac_acima_0m5": 0.21212,
+            "frac_acima_2m": 0.0303
+          },
+          "fora_de_agua": {
+            "n": 245323,
+            "mediana_m": 0.489,
+            "p90_m": 2.0645,
+            "p99_m": 4.5404,
+            "frac_acima_0m5": 0.493,
+            "frac_acima_2m": 0.10579
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1382436,
+        "pocos_por_km2": 111.5575,
+        "removidos": 360978,
+        "mantidos": 1169220,
+        "criados": 213216,
+        "frac_do_cru_removida": 0.2359,
+        "frac_dos_finais_que_e_criada": 0.15423,
+        "frac_criados_sobre_agua": 0.00212,
+        "enriq_criados_em_agua": 0.024,
+        "frac_mantidos_sobre_agua": 0.76863,
+        "enriq_mantidos_em_agua": 8.806,
+        "frac_removidos_sobre_agua": 0.44023,
+        "enriq_removidos_em_agua": 5.044,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 360978,
+            "mediana_m": 0.0,
+            "p90_m": 0.8495,
+            "p99_m": 2.4714,
+            "frac_acima_0m5": 0.17802,
+            "frac_acima_2m": 0.0192
+          },
+          "em_agua": {
+            "n": 158915,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00028,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 202063,
+            "mediana_m": 0.2532,
+            "p90_m": 1.2351,
+            "p99_m": 2.8892,
+            "frac_acima_0m5": 0.3178,
+            "frac_acima_2m": 0.03429
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1169220,
+            "mediana_m": 0.0,
+            "p90_m": 0.7386,
+            "p99_m": 2.5109,
+            "frac_acima_0m5": 0.13082,
+            "frac_acima_2m": 0.02006
+          },
+          "em_agua": {
+            "n": 898700,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00061,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 270520,
+            "mediana_m": 0.6088,
+            "p90_m": 1.8945,
+            "p99_m": 3.5635,
+            "frac_acima_0m5": 0.5634,
+            "frac_acima_2m": 0.08656
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 213216,
+            "mediana_m": 0.3822,
+            "p90_m": 1.5555,
+            "p99_m": 3.715,
+            "frac_acima_0m5": 0.41085,
+            "frac_acima_2m": 0.06084
+          },
+          "em_agua": {
+            "n": 453,
+            "mediana_m": 0.127,
+            "p90_m": 0.9039,
+            "p99_m": 2.3732,
+            "frac_acima_0m5": 0.18543,
+            "frac_acima_2m": 0.01545
+          },
+          "fora_de_agua": {
+            "n": 212763,
+            "mediana_m": 0.3829,
+            "p90_m": 1.5566,
+            "p99_m": 3.7174,
+            "frac_acima_0m5": 0.41133,
+            "frac_acima_2m": 0.06094
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2422771,
+        "pocos_por_km2": 195.5086,
+        "removidos": 438568,
+        "mantidos": 2155830,
+        "criados": 266941,
+        "frac_do_cru_removida": 0.16904,
+        "frac_dos_finais_que_e_criada": 0.11018,
+        "frac_criados_sobre_agua": 0.00421,
+        "enriq_criados_em_agua": 0.021,
+        "frac_mantidos_sobre_agua": 0.83456,
+        "enriq_mantidos_em_agua": 4.186,
+        "frac_removidos_sobre_agua": 0.4721,
+        "enriq_removidos_em_agua": 2.368,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 438568,
+            "mediana_m": 0.0,
+            "p90_m": 0.5797,
+            "p99_m": 1.8019,
+            "frac_acima_0m5": 0.11929,
+            "frac_acima_2m": 0.00721
+          },
+          "em_agua": {
+            "n": 207048,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00067,
+            "frac_acima_2m": 2e-05
+          },
+          "fora_de_agua": {
+            "n": 231520,
+            "mediana_m": 0.1641,
+            "p90_m": 0.8821,
+            "p99_m": 2.1867,
+            "frac_acima_0m5": 0.22538,
+            "frac_acima_2m": 0.01364
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2155830,
+            "mediana_m": 0.0,
+            "p90_m": 0.2601,
+            "p99_m": 1.8214,
+            "frac_acima_0m5": 0.07111,
+            "frac_acima_2m": 0.00762
+          },
+          "em_agua": {
+            "n": 1799172,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1342,
+            "frac_acima_0m5": 0.00271,
+            "frac_acima_2m": 9e-05
+          },
+          "fora_de_agua": {
+            "n": 356658,
+            "mediana_m": 0.3641,
+            "p90_m": 1.4865,
+            "p99_m": 2.9902,
+            "frac_acima_0m5": 0.41616,
+            "frac_acima_2m": 0.04564
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 266941,
+            "mediana_m": 0.3446,
+            "p90_m": 1.2469,
+            "p99_m": 2.8403,
+            "frac_acima_0m5": 0.3702,
+            "frac_acima_2m": 0.03143
+          },
+          "em_agua": {
+            "n": 1125,
+            "mediana_m": 0.1555,
+            "p90_m": 0.9056,
+            "p99_m": 2.6943,
+            "frac_acima_0m5": 0.21156,
+            "frac_acima_2m": 0.02311
+          },
+          "fora_de_agua": {
+            "n": 265816,
+            "mediana_m": 0.3454,
+            "p90_m": 1.248,
+            "p99_m": 2.8404,
+            "frac_acima_0m5": 0.37087,
+            "frac_acima_2m": 0.03147
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2572397,
+        "pocos_por_km2": 207.5829,
+        "removidos": 667917,
+        "mantidos": 2286079,
+        "criados": 286318,
+        "frac_do_cru_removida": 0.22611,
+        "frac_dos_finais_que_e_criada": 0.1113,
+        "frac_criados_sobre_agua": 0.00521,
+        "enriq_criados_em_agua": 0.027,
+        "frac_mantidos_sobre_agua": 0.83169,
+        "enriq_mantidos_em_agua": 4.299,
+        "frac_removidos_sobre_agua": 0.57234,
+        "enriq_removidos_em_agua": 2.958,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 667917,
+            "mediana_m": 0.0,
+            "p90_m": 0.4038,
+            "p99_m": 1.5903,
+            "frac_acima_0m5": 0.08017,
+            "frac_acima_2m": 0.00527
+          },
+          "em_agua": {
+            "n": 382278,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0003,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 285639,
+            "mediana_m": 0.096,
+            "p90_m": 0.7907,
+            "p99_m": 2.1454,
+            "frac_acima_0m5": 0.18705,
+            "frac_acima_2m": 0.01233
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2286079,
+            "mediana_m": 0.0,
+            "p90_m": 0.2917,
+            "p99_m": 1.9699,
+            "frac_acima_0m5": 0.07796,
+            "frac_acima_2m": 0.00951
+          },
+          "em_agua": {
+            "n": 1901311,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00067,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 384768,
+            "mediana_m": 0.4298,
+            "p90_m": 1.6159,
+            "p99_m": 3.1265,
+            "frac_acima_0m5": 0.45986,
+            "frac_acima_2m": 0.05634
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 286318,
+            "mediana_m": 0.3285,
+            "p90_m": 1.1814,
+            "p99_m": 2.7612,
+            "frac_acima_0m5": 0.35276,
+            "frac_acima_2m": 0.02814
+          },
+          "em_agua": {
+            "n": 1492,
+            "mediana_m": 0.1173,
+            "p90_m": 0.6374,
+            "p99_m": 2.2728,
+            "frac_acima_0m5": 0.14142,
+            "frac_acima_2m": 0.01676
+          },
+          "fora_de_agua": {
+            "n": 284826,
+            "mediana_m": 0.3298,
+            "p90_m": 1.1836,
+            "p99_m": 2.7631,
+            "frac_acima_0m5": 0.35387,
+            "frac_acima_2m": 0.0282
+          }
+        }
+      }
+    },
+    "ampliacao_b4s035_seed42": {
+      "Q1": {
+        "pocos_total": 510492,
+        "pocos_por_km2": 41.1948,
+        "removidos": 221718,
+        "mantidos": 335455,
+        "criados": 175037,
+        "frac_do_cru_removida": 0.39793,
+        "frac_dos_finais_que_e_criada": 0.34288,
+        "frac_criados_sobre_agua": 0.00025,
+        "enriq_criados_em_agua": 0.036,
+        "frac_mantidos_sobre_agua": 0.08505,
+        "enriq_mantidos_em_agua": 12.138,
+        "frac_removidos_sobre_agua": 0.23644,
+        "enriq_removidos_em_agua": 33.744,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 221718,
+            "mediana_m": 0.154,
+            "p90_m": 1.1955,
+            "p99_m": 2.9126,
+            "frac_acima_0m5": 0.26933,
+            "frac_acima_2m": 0.03467
+          },
+          "em_agua": {
+            "n": 52424,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00027,
+            "frac_acima_2m": 2e-05
+          },
+          "fora_de_agua": {
+            "n": 169294,
+            "mediana_m": 0.295,
+            "p90_m": 1.3966,
+            "p99_m": 3.109,
+            "frac_acima_0m5": 0.35265,
+            "frac_acima_2m": 0.04541
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 335455,
+            "mediana_m": 0.6121,
+            "p90_m": 1.9296,
+            "p99_m": 3.682,
+            "frac_acima_0m5": 0.56547,
+            "frac_acima_2m": 0.0914
+          },
+          "em_agua": {
+            "n": 28530,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.2331,
+            "frac_acima_0m5": 0.00466,
+            "frac_acima_2m": 0.00018
+          },
+          "fora_de_agua": {
+            "n": 306925,
+            "mediana_m": 0.6909,
+            "p90_m": 1.9993,
+            "p99_m": 3.748,
+            "frac_acima_0m5": 0.6176,
+            "frac_acima_2m": 0.09988
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 175037,
+            "mediana_m": 0.3755,
+            "p90_m": 1.7022,
+            "p99_m": 4.0441,
+            "frac_acima_0m5": 0.41095,
+            "frac_acima_2m": 0.07385
+          },
+          "em_agua": {
+            "n": 44,
+            "mediana_m": 0.0953,
+            "p90_m": 0.9692,
+            "p99_m": 2.6572,
+            "frac_acima_0m5": 0.13636,
+            "frac_acima_2m": 0.02273
+          },
+          "fora_de_agua": {
+            "n": 174993,
+            "mediana_m": 0.3756,
+            "p90_m": 1.7023,
+            "p99_m": 4.0443,
+            "frac_acima_0m5": 0.41102,
+            "frac_acima_2m": 0.07387
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1032540,
+        "pocos_por_km2": 83.3222,
+        "removidos": 658465,
+        "mantidos": 871733,
+        "criados": 160807,
+        "frac_do_cru_removida": 0.43031,
+        "frac_dos_finais_que_e_criada": 0.15574,
+        "frac_criados_sobre_agua": 0.00234,
+        "enriq_criados_em_agua": 0.027,
+        "frac_mantidos_sobre_agua": 0.6393,
+        "enriq_mantidos_em_agua": 7.324,
+        "frac_removidos_sobre_agua": 0.75983,
+        "enriq_removidos_em_agua": 8.705,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 658465,
+            "mediana_m": 0.0,
+            "p90_m": 0.2372,
+            "p99_m": 1.6157,
+            "frac_acima_0m5": 0.05773,
+            "frac_acima_2m": 0.00577
+          },
+          "em_agua": {
+            "n": 500320,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 5e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 158145,
+            "mediana_m": 0.1589,
+            "p90_m": 1.0221,
+            "p99_m": 2.6168,
+            "frac_acima_0m5": 0.24019,
+            "frac_acima_2m": 0.02403
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 871733,
+            "mediana_m": 0.0,
+            "p90_m": 1.0899,
+            "p99_m": 2.8145,
+            "frac_acima_0m5": 0.20558,
+            "frac_acima_2m": 0.03049
+          },
+          "em_agua": {
+            "n": 557295,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00101,
+            "frac_acima_2m": 6e-05
+          },
+          "fora_de_agua": {
+            "n": 314438,
+            "mediana_m": 0.6099,
+            "p90_m": 1.8734,
+            "p99_m": 3.5456,
+            "frac_acima_0m5": 0.56813,
+            "frac_acima_2m": 0.08442
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 160807,
+            "mediana_m": 0.3025,
+            "p90_m": 1.3244,
+            "p99_m": 3.4635,
+            "frac_acima_0m5": 0.33885,
+            "frac_acima_2m": 0.04561
+          },
+          "em_agua": {
+            "n": 376,
+            "mediana_m": 0.121,
+            "p90_m": 0.7726,
+            "p99_m": 2.3011,
+            "frac_acima_0m5": 0.14628,
+            "frac_acima_2m": 0.01862
+          },
+          "fora_de_agua": {
+            "n": 160431,
+            "mediana_m": 0.3031,
+            "p90_m": 1.3252,
+            "p99_m": 3.4658,
+            "frac_acima_0m5": 0.3393,
+            "frac_acima_2m": 0.04568
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 1535766,
+        "pocos_por_km2": 123.9306,
+        "removidos": 1261487,
+        "mantidos": 1332911,
+        "criados": 202855,
+        "frac_do_cru_removida": 0.48623,
+        "frac_dos_finais_que_e_criada": 0.13209,
+        "frac_criados_sobre_agua": 0.00522,
+        "enriq_criados_em_agua": 0.026,
+        "frac_mantidos_sobre_agua": 0.71578,
+        "enriq_mantidos_em_agua": 3.59,
+        "frac_removidos_sobre_agua": 0.83405,
+        "enriq_removidos_em_agua": 4.184,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1261487,
+            "mediana_m": 0.0,
+            "p90_m": 0.0151,
+            "p99_m": 0.8627,
+            "frac_acima_0m5": 0.0239,
+            "frac_acima_2m": 0.00114
+          },
+          "em_agua": {
+            "n": 1052146,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 9e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 209341,
+            "mediana_m": 0.0695,
+            "p90_m": 0.6425,
+            "p99_m": 1.7761,
+            "frac_acima_0m5": 0.14355,
+            "frac_acima_2m": 0.00687
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1332911,
+            "mediana_m": 0.0,
+            "p90_m": 0.6876,
+            "p99_m": 2.1984,
+            "frac_acima_0m5": 0.13164,
+            "frac_acima_2m": 0.01362
+          },
+          "em_agua": {
+            "n": 954074,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.3029,
+            "frac_acima_0m5": 0.00515,
+            "frac_acima_2m": 0.00017
+          },
+          "fora_de_agua": {
+            "n": 378837,
+            "mediana_m": 0.4255,
+            "p90_m": 1.5159,
+            "p99_m": 3.0129,
+            "frac_acima_0m5": 0.45021,
+            "frac_acima_2m": 0.04751
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 202855,
+            "mediana_m": 0.2764,
+            "p90_m": 1.0361,
+            "p99_m": 2.4253,
+            "frac_acima_0m5": 0.29822,
+            "frac_acima_2m": 0.01917
+          },
+          "em_agua": {
+            "n": 1059,
+            "mediana_m": 0.114,
+            "p90_m": 0.7531,
+            "p99_m": 2.5002,
+            "frac_acima_0m5": 0.16903,
+            "frac_acima_2m": 0.01511
+          },
+          "fora_de_agua": {
+            "n": 201796,
+            "mediana_m": 0.2775,
+            "p90_m": 1.0375,
+            "p99_m": 2.4251,
+            "frac_acima_0m5": 0.2989,
+            "frac_acima_2m": 0.01919
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 1641250,
+        "pocos_por_km2": 132.4428,
+        "removidos": 1528110,
+        "mantidos": 1425886,
+        "criados": 215364,
+        "frac_do_cru_removida": 0.5173,
+        "frac_dos_finais_que_e_criada": 0.13122,
+        "frac_criados_sobre_agua": 0.00635,
+        "enriq_criados_em_agua": 0.033,
+        "frac_mantidos_sobre_agua": 0.70876,
+        "enriq_mantidos_em_agua": 3.663,
+        "frac_removidos_sobre_agua": 0.83304,
+        "enriq_removidos_em_agua": 4.306,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1528110,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.7827,
+            "frac_acima_0m5": 0.01966,
+            "frac_acima_2m": 0.00112
+          },
+          "em_agua": {
+            "n": 1272981,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 6e-05,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 255129,
+            "mediana_m": 0.0198,
+            "p90_m": 0.5637,
+            "p99_m": 1.7474,
+            "frac_acima_0m5": 0.11742,
+            "frac_acima_2m": 0.00667
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1425886,
+            "mediana_m": 0.0,
+            "p90_m": 0.7599,
+            "p99_m": 2.3364,
+            "frac_acima_0m5": 0.14147,
+            "frac_acima_2m": 0.01652
+          },
+          "em_agua": {
+            "n": 1010608,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0013,
+            "frac_acima_2m": 5e-05
+          },
+          "fora_de_agua": {
+            "n": 415278,
+            "mediana_m": 0.4716,
+            "p90_m": 1.6186,
+            "p99_m": 3.1429,
+            "frac_acima_0m5": 0.48259,
+            "frac_acima_2m": 0.05658
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 215364,
+            "mediana_m": 0.2614,
+            "p90_m": 0.9911,
+            "p99_m": 2.5045,
+            "frac_acima_0m5": 0.27884,
+            "frac_acima_2m": 0.01974
+          },
+          "em_agua": {
+            "n": 1368,
+            "mediana_m": 0.0975,
+            "p90_m": 0.5186,
+            "p99_m": 1.8901,
+            "frac_acima_0m5": 0.10673,
+            "frac_acima_2m": 0.00804
+          },
+          "fora_de_agua": {
+            "n": 213996,
+            "mediana_m": 0.2627,
+            "p90_m": 0.9935,
+            "p99_m": 2.5079,
+            "frac_acima_0m5": 0.27994,
+            "frac_acima_2m": 0.01981
+          }
+        }
+      }
+    },
+    "ampliacao_b4s035_seed123": {
+      "Q1": {
+        "pocos_total": 529307,
+        "pocos_por_km2": 42.7131,
+        "removidos": 201089,
+        "mantidos": 356084,
+        "criados": 173223,
+        "frac_do_cru_removida": 0.36091,
+        "frac_dos_finais_que_e_criada": 0.32726,
+        "frac_criados_sobre_agua": 0.00034,
+        "enriq_criados_em_agua": 0.049,
+        "frac_mantidos_sobre_agua": 0.13522,
+        "enriq_mantidos_em_agua": 19.298,
+        "frac_removidos_sobre_agua": 0.16313,
+        "enriq_removidos_em_agua": 23.28,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 201089,
+            "mediana_m": 0.2029,
+            "p90_m": 1.2734,
+            "p99_m": 3.0101,
+            "frac_acima_0m5": 0.29761,
+            "frac_acima_2m": 0.03887
+          },
+          "em_agua": {
+            "n": 32803,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00034,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 168286,
+            "mediana_m": 0.298,
+            "p90_m": 1.4088,
+            "p99_m": 3.1409,
+            "frac_acima_0m5": 0.35556,
+            "frac_acima_2m": 0.04644
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 356084,
+            "mediana_m": 0.5581,
+            "p90_m": 1.8797,
+            "p99_m": 3.6349,
+            "frac_acima_0m5": 0.53234,
+            "frac_acima_2m": 0.08575
+          },
+          "em_agua": {
+            "n": 48151,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0305,
+            "frac_acima_0m5": 0.00282,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 307933,
+            "mediana_m": 0.687,
+            "p90_m": 1.9935,
+            "p99_m": 3.744,
+            "frac_acima_0m5": 0.61514,
+            "frac_acima_2m": 0.09914
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 173223,
+            "mediana_m": 0.3753,
+            "p90_m": 1.7205,
+            "p99_m": 4.0638,
+            "frac_acima_0m5": 0.41274,
+            "frac_acima_2m": 0.07489
+          },
+          "em_agua": {
+            "n": 59,
+            "mediana_m": 0.0888,
+            "p90_m": 0.6506,
+            "p99_m": 2.8671,
+            "frac_acima_0m5": 0.13559,
+            "frac_acima_2m": 0.0678
+          },
+          "fora_de_agua": {
+            "n": 173164,
+            "mediana_m": 0.3754,
+            "p90_m": 1.7207,
+            "p99_m": 4.0639,
+            "frac_acima_0m5": 0.41283,
+            "frac_acima_2m": 0.07489
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1279612,
+        "pocos_por_km2": 103.2599,
+        "removidos": 408309,
+        "mantidos": 1121889,
+        "criados": 157723,
+        "frac_do_cru_removida": 0.26683,
+        "frac_dos_finais_que_e_criada": 0.12326,
+        "frac_criados_sobre_agua": 0.00297,
+        "enriq_criados_em_agua": 0.034,
+        "frac_mantidos_sobre_agua": 0.7169,
+        "enriq_mantidos_em_agua": 8.213,
+        "frac_removidos_sobre_agua": 0.62043,
+        "enriq_removidos_em_agua": 7.108,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 408309,
+            "mediana_m": 0.0,
+            "p90_m": 0.4376,
+            "p99_m": 1.8977,
+            "frac_acima_0m5": 0.08849,
+            "frac_acima_2m": 0.00864
+          },
+          "em_agua": {
+            "n": 253329,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00014,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 154980,
+            "mediana_m": 0.1501,
+            "p90_m": 0.9959,
+            "p99_m": 2.5741,
+            "frac_acima_0m5": 0.23292,
+            "frac_acima_2m": 0.02275
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1121889,
+            "mediana_m": 0.0,
+            "p90_m": 0.8973,
+            "p99_m": 2.6394,
+            "frac_acima_0m5": 0.16141,
+            "frac_acima_2m": 0.02394
+          },
+          "em_agua": {
+            "n": 804286,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00069,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 317603,
+            "mediana_m": 0.6102,
+            "p90_m": 1.8734,
+            "p99_m": 3.5449,
+            "frac_acima_0m5": 0.56841,
+            "frac_acima_2m": 0.08444
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 157723,
+            "mediana_m": 0.2954,
+            "p90_m": 1.3086,
+            "p99_m": 3.4118,
+            "frac_acima_0m5": 0.33256,
+            "frac_acima_2m": 0.04431
+          },
+          "em_agua": {
+            "n": 468,
+            "mediana_m": 0.1476,
+            "p90_m": 0.9296,
+            "p99_m": 3.7126,
+            "frac_acima_0m5": 0.21368,
+            "frac_acima_2m": 0.0235
+          },
+          "fora_de_agua": {
+            "n": 157255,
+            "mediana_m": 0.2958,
+            "p90_m": 1.3096,
+            "p99_m": 3.4114,
+            "frac_acima_0m5": 0.33291,
+            "frac_acima_2m": 0.04437
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2134943,
+        "pocos_por_km2": 172.282,
+        "removidos": 669047,
+        "mantidos": 1925351,
+        "criados": 209592,
+        "frac_do_cru_removida": 0.25788,
+        "frac_dos_finais_que_e_criada": 0.09817,
+        "frac_criados_sobre_agua": 0.00499,
+        "enriq_criados_em_agua": 0.025,
+        "frac_mantidos_sobre_agua": 0.80175,
+        "enriq_mantidos_em_agua": 4.022,
+        "frac_removidos_sobre_agua": 0.69139,
+        "enriq_removidos_em_agua": 3.468,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 669047,
+            "mediana_m": 0.0,
+            "p90_m": 0.2341,
+            "p99_m": 1.2311,
+            "frac_acima_0m5": 0.04853,
+            "frac_acima_2m": 0.00265
+          },
+          "em_agua": {
+            "n": 462570,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0002,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 206477,
+            "mediana_m": 0.0881,
+            "p90_m": 0.6863,
+            "p99_m": 1.9082,
+            "frac_acima_0m5": 0.15681,
+            "frac_acima_2m": 0.00857
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1925351,
+            "mediana_m": 0.0,
+            "p90_m": 0.4281,
+            "p99_m": 1.9464,
+            "frac_acima_0m5": 0.08993,
+            "frac_acima_2m": 0.00926
+          },
+          "em_agua": {
+            "n": 1543650,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1751,
+            "frac_acima_0m5": 0.00318,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 381701,
+            "mediana_m": 0.4103,
+            "p90_m": 1.4995,
+            "p99_m": 2.9923,
+            "frac_acima_0m5": 0.44074,
+            "frac_acima_2m": 0.04629
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 209592,
+            "mediana_m": 0.2849,
+            "p90_m": 1.0869,
+            "p99_m": 2.6698,
+            "frac_acima_0m5": 0.30957,
+            "frac_acima_2m": 0.02458
+          },
+          "em_agua": {
+            "n": 1045,
+            "mediana_m": 0.1327,
+            "p90_m": 0.7865,
+            "p99_m": 2.1378,
+            "frac_acima_0m5": 0.17703,
+            "frac_acima_2m": 0.01435
+          },
+          "fora_de_agua": {
+            "n": 208547,
+            "mediana_m": 0.2856,
+            "p90_m": 1.0878,
+            "p99_m": 2.6729,
+            "frac_acima_0m5": 0.31023,
+            "frac_acima_2m": 0.02463
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2289626,
+        "pocos_por_km2": 184.7643,
+        "removidos": 889412,
+        "mantidos": 2064584,
+        "criados": 225042,
+        "frac_do_cru_removida": 0.30109,
+        "frac_dos_finais_que_e_criada": 0.09829,
+        "frac_criados_sobre_agua": 0.00611,
+        "enriq_criados_em_agua": 0.032,
+        "frac_mantidos_sobre_agua": 0.79824,
+        "enriq_mantidos_em_agua": 4.126,
+        "frac_removidos_sobre_agua": 0.71459,
+        "enriq_removidos_em_agua": 3.693,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 889412,
+            "mediana_m": 0.0,
+            "p90_m": 0.1416,
+            "p99_m": 1.1179,
+            "frac_acima_0m5": 0.03643,
+            "frac_acima_2m": 0.0025
+          },
+          "em_agua": {
+            "n": 635564,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00012,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 253848,
+            "mediana_m": 0.0299,
+            "p90_m": 0.6012,
+            "p99_m": 1.9113,
+            "frac_acima_0m5": 0.12733,
+            "frac_acima_2m": 0.00875
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2064584,
+            "mediana_m": 0.0,
+            "p90_m": 0.4722,
+            "p99_m": 2.0752,
+            "frac_acima_0m5": 0.09656,
+            "frac_acima_2m": 0.01116
+          },
+          "em_agua": {
+            "n": 1648025,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.0008,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 416559,
+            "mediana_m": 0.4596,
+            "p90_m": 1.6041,
+            "p99_m": 3.1157,
+            "frac_acima_0m5": 0.47543,
+            "frac_acima_2m": 0.05516
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 225042,
+            "mediana_m": 0.2681,
+            "p90_m": 1.0407,
+            "p99_m": 2.7678,
+            "frac_acima_0m5": 0.29069,
+            "frac_acima_2m": 0.02461
+          },
+          "em_agua": {
+            "n": 1376,
+            "mediana_m": 0.1094,
+            "p90_m": 0.5801,
+            "p99_m": 2.1151,
+            "frac_acima_0m5": 0.12645,
+            "frac_acima_2m": 0.01235
+          },
+          "fora_de_agua": {
+            "n": 223666,
+            "mediana_m": 0.2694,
+            "p90_m": 1.043,
+            "p99_m": 2.7712,
+            "frac_acima_0m5": 0.2917,
+            "frac_acima_2m": 0.02469
+          }
+        }
+      }
+    },
+    "ampliacao_b4s035_seed7": {
+      "Q1": {
+        "pocos_total": 544893,
+        "pocos_por_km2": 43.9708,
+        "removidos": 183318,
+        "mantidos": 373855,
+        "criados": 171038,
+        "frac_do_cru_removida": 0.32901,
+        "frac_dos_finais_que_e_criada": 0.31389,
+        "frac_criados_sobre_agua": 0.00036,
+        "enriq_criados_em_agua": 0.051,
+        "frac_mantidos_sobre_agua": 0.16456,
+        "enriq_mantidos_em_agua": 23.485,
+        "frac_removidos_sobre_agua": 0.10601,
+        "enriq_removidos_em_agua": 15.129,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 183318,
+            "mediana_m": 0.2427,
+            "p90_m": 1.3194,
+            "p99_m": 3.0191,
+            "frac_acima_0m5": 0.31963,
+            "frac_acima_2m": 0.04067
+          },
+          "em_agua": {
+            "n": 19433,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00051,
+            "frac_acima_2m": 5e-05
+          },
+          "fora_de_agua": {
+            "n": 163885,
+            "mediana_m": 0.3027,
+            "p90_m": 1.4026,
+            "p99_m": 3.1034,
+            "frac_acima_0m5": 0.35747,
+            "frac_acima_2m": 0.04549
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 373855,
+            "mediana_m": 0.5194,
+            "p90_m": 1.8513,
+            "p99_m": 3.6127,
+            "frac_acima_0m5": 0.51039,
+            "frac_acima_2m": 0.08264
+          },
+          "em_agua": {
+            "n": 61521,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00223,
+            "frac_acima_2m": 8e-05
+          },
+          "fora_de_agua": {
+            "n": 312334,
+            "mediana_m": 0.6805,
+            "p90_m": 1.9914,
+            "p99_m": 3.7426,
+            "frac_acima_0m5": 0.61048,
+            "frac_acima_2m": 0.0989
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 171038,
+            "mediana_m": 0.3669,
+            "p90_m": 1.644,
+            "p99_m": 3.8263,
+            "frac_acima_0m5": 0.40535,
+            "frac_acima_2m": 0.06786
+          },
+          "em_agua": {
+            "n": 61,
+            "mediana_m": 0.133,
+            "p90_m": 0.7344,
+            "p99_m": 2.0737,
+            "frac_acima_0m5": 0.14754,
+            "frac_acima_2m": 0.01639
+          },
+          "fora_de_agua": {
+            "n": 170977,
+            "mediana_m": 0.367,
+            "p90_m": 1.6442,
+            "p99_m": 3.8265,
+            "frac_acima_0m5": 0.40544,
+            "frac_acima_2m": 0.06787
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1331395,
+        "pocos_por_km2": 107.4386,
+        "removidos": 357546,
+        "mantidos": 1172652,
+        "criados": 158743,
+        "frac_do_cru_removida": 0.23366,
+        "frac_dos_finais_que_e_criada": 0.11923,
+        "frac_criados_sobre_agua": 0.00311,
+        "enriq_criados_em_agua": 0.036,
+        "frac_mantidos_sobre_agua": 0.72575,
+        "enriq_mantidos_em_agua": 8.315,
+        "frac_removidos_sobre_agua": 0.57772,
+        "enriq_removidos_em_agua": 6.619,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 357546,
+            "mediana_m": 0.0,
+            "p90_m": 0.5181,
+            "p99_m": 1.9727,
+            "frac_acima_0m5": 0.10353,
+            "frac_acima_2m": 0.00962
+          },
+          "em_agua": {
+            "n": 206561,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00015,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 150985,
+            "mediana_m": 0.1716,
+            "p90_m": 1.0203,
+            "p99_m": 2.5603,
+            "frac_acima_0m5": 0.24496,
+            "frac_acima_2m": 0.02278
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1172652,
+            "mediana_m": 0.0,
+            "p90_m": 0.8584,
+            "p99_m": 2.6116,
+            "frac_acima_0m5": 0.15367,
+            "frac_acima_2m": 0.02297
+          },
+          "em_agua": {
+            "n": 851054,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00066,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 321598,
+            "mediana_m": 0.5956,
+            "p90_m": 1.8663,
+            "p99_m": 3.5437,
+            "frac_acima_0m5": 0.55859,
+            "frac_acima_2m": 0.08366
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 158743,
+            "mediana_m": 0.2949,
+            "p90_m": 1.2636,
+            "p99_m": 3.1796,
+            "frac_acima_0m5": 0.33011,
+            "frac_acima_2m": 0.03977
+          },
+          "em_agua": {
+            "n": 494,
+            "mediana_m": 0.1212,
+            "p90_m": 0.6327,
+            "p99_m": 1.5884,
+            "frac_acima_0m5": 0.14575,
+            "frac_acima_2m": 0.00405
+          },
+          "fora_de_agua": {
+            "n": 158249,
+            "mediana_m": 0.2955,
+            "p90_m": 1.2651,
+            "p99_m": 3.1808,
+            "frac_acima_0m5": 0.33068,
+            "frac_acima_2m": 0.03989
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2182678,
+        "pocos_por_km2": 176.134,
+        "removidos": 618344,
+        "mantidos": 1976054,
+        "criados": 206624,
+        "frac_do_cru_removida": 0.23834,
+        "frac_dos_finais_que_e_criada": 0.09467,
+        "frac_criados_sobre_agua": 0.00628,
+        "enriq_criados_em_agua": 0.031,
+        "frac_mantidos_sobre_agua": 0.80132,
+        "enriq_mantidos_em_agua": 4.019,
+        "frac_removidos_sobre_agua": 0.68371,
+        "enriq_removidos_em_agua": 3.429,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 618344,
+            "mediana_m": 0.0,
+            "p90_m": 0.2625,
+            "p99_m": 1.2676,
+            "frac_acima_0m5": 0.05261,
+            "frac_acima_2m": 0.00273
+          },
+          "em_agua": {
+            "n": 422768,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00034,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 195576,
+            "mediana_m": 0.1077,
+            "p90_m": 0.7106,
+            "p99_m": 1.9137,
+            "frac_acima_0m5": 0.16562,
+            "frac_acima_2m": 0.00862
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1976054,
+            "mediana_m": 0.0,
+            "p90_m": 0.4093,
+            "p99_m": 1.9327,
+            "frac_acima_0m5": 0.08759,
+            "frac_acima_2m": 0.00906
+          },
+          "em_agua": {
+            "n": 1583452,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1653,
+            "frac_acima_0m5": 0.00307,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 392602,
+            "mediana_m": 0.3897,
+            "p90_m": 1.4815,
+            "p99_m": 2.9832,
+            "frac_acima_0m5": 0.42846,
+            "frac_acima_2m": 0.04521
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 206624,
+            "mediana_m": 0.2828,
+            "p90_m": 1.0797,
+            "p99_m": 2.5639,
+            "frac_acima_0m5": 0.30854,
+            "frac_acima_2m": 0.02249
+          },
+          "em_agua": {
+            "n": 1297,
+            "mediana_m": 0.1539,
+            "p90_m": 0.8038,
+            "p99_m": 2.7483,
+            "frac_acima_0m5": 0.19275,
+            "frac_acima_2m": 0.01696
+          },
+          "fora_de_agua": {
+            "n": 205327,
+            "mediana_m": 0.2838,
+            "p90_m": 1.0811,
+            "p99_m": 2.5632,
+            "frac_acima_0m5": 0.30927,
+            "frac_acima_2m": 0.02253
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2337285,
+        "pocos_por_km2": 188.6102,
+        "removidos": 836608,
+        "mantidos": 2117388,
+        "criados": 219897,
+        "frac_do_cru_removida": 0.28321,
+        "frac_dos_finais_que_e_criada": 0.09408,
+        "frac_criados_sobre_agua": 0.00659,
+        "enriq_criados_em_agua": 0.034,
+        "frac_mantidos_sobre_agua": 0.79722,
+        "enriq_mantidos_em_agua": 4.12,
+        "frac_removidos_sobre_agua": 0.71188,
+        "enriq_removidos_em_agua": 3.679,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 836608,
+            "mediana_m": 0.0,
+            "p90_m": 0.1608,
+            "p99_m": 1.118,
+            "frac_acima_0m5": 0.03799,
+            "frac_acima_2m": 0.00234
+          },
+          "em_agua": {
+            "n": 595566,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00015,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 241042,
+            "mediana_m": 0.0462,
+            "p90_m": 0.6096,
+            "p99_m": 1.8587,
+            "frac_acima_0m5": 0.1315,
+            "frac_acima_2m": 0.00811
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2117388,
+            "mediana_m": 0.0,
+            "p90_m": 0.4545,
+            "p99_m": 2.0656,
+            "frac_acima_0m5": 0.09445,
+            "frac_acima_2m": 0.011
+          },
+          "em_agua": {
+            "n": 1688023,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00078,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 429365,
+            "mediana_m": 0.438,
+            "p90_m": 1.5901,
+            "p99_m": 3.1075,
+            "frac_acima_0m5": 0.46271,
+            "frac_acima_2m": 0.05414
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 219897,
+            "mediana_m": 0.2667,
+            "p90_m": 1.0124,
+            "p99_m": 2.5639,
+            "frac_acima_0m5": 0.28698,
+            "frac_acima_2m": 0.02118
+          },
+          "em_agua": {
+            "n": 1449,
+            "mediana_m": 0.1102,
+            "p90_m": 0.5575,
+            "p99_m": 1.6464,
+            "frac_acima_0m5": 0.12284,
+            "frac_acima_2m": 0.00759
+          },
+          "fora_de_agua": {
+            "n": 218448,
+            "mediana_m": 0.2682,
+            "p90_m": 1.0153,
+            "p99_m": 2.567,
+            "frac_acima_0m5": 0.28807,
+            "frac_acima_2m": 0.02127
+          }
+        }
+      }
+    },
+    "ampliacao_b4s035_seed2024": {
+      "Q1": {
+        "pocos_total": 526773,
+        "pocos_por_km2": 42.5086,
+        "removidos": 196238,
+        "mantidos": 360935,
+        "criados": 165838,
+        "frac_do_cru_removida": 0.3522,
+        "frac_dos_finais_que_e_criada": 0.31482,
+        "frac_criados_sobre_agua": 0.00036,
+        "enriq_criados_em_agua": 0.052,
+        "frac_mantidos_sobre_agua": 0.11996,
+        "enriq_mantidos_em_agua": 17.12,
+        "frac_removidos_sobre_agua": 0.19189,
+        "enriq_removidos_em_agua": 27.386,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 196238,
+            "mediana_m": 0.1785,
+            "p90_m": 1.197,
+            "p99_m": 2.8799,
+            "frac_acima_0m5": 0.27728,
+            "frac_acima_2m": 0.03386
+          },
+          "em_agua": {
+            "n": 37657,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00032,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 158581,
+            "mediana_m": 0.2862,
+            "p90_m": 1.3496,
+            "p99_m": 3.0375,
+            "frac_acima_0m5": 0.34304,
+            "frac_acima_2m": 0.04189
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 360935,
+            "mediana_m": 0.5713,
+            "p90_m": 1.8974,
+            "p99_m": 3.655,
+            "frac_acima_0m5": 0.54024,
+            "frac_acima_2m": 0.08784
+          },
+          "em_agua": {
+            "n": 43297,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0713,
+            "frac_acima_0m5": 0.00312,
+            "frac_acima_2m": 0.00012
+          },
+          "fora_de_agua": {
+            "n": 317638,
+            "mediana_m": 0.6847,
+            "p90_m": 1.9986,
+            "p99_m": 3.7467,
+            "frac_acima_0m5": 0.61346,
+            "frac_acima_2m": 0.0998
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 165838,
+            "mediana_m": 0.3555,
+            "p90_m": 1.6106,
+            "p99_m": 3.7833,
+            "frac_acima_0m5": 0.39525,
+            "frac_acima_2m": 0.06546
+          },
+          "em_agua": {
+            "n": 60,
+            "mediana_m": 0.115,
+            "p90_m": 0.7903,
+            "p99_m": 2.3756,
+            "frac_acima_0m5": 0.18333,
+            "frac_acima_2m": 0.03333
+          },
+          "fora_de_agua": {
+            "n": 165778,
+            "mediana_m": 0.3556,
+            "p90_m": 1.6106,
+            "p99_m": 3.7836,
+            "frac_acima_0m5": 0.39532,
+            "frac_acima_2m": 0.06547
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1182548,
+        "pocos_por_km2": 95.4272,
+        "removidos": 503935,
+        "mantidos": 1026263,
+        "criados": 156285,
+        "frac_do_cru_removida": 0.32933,
+        "frac_dos_finais_que_e_criada": 0.13216,
+        "frac_criados_sobre_agua": 0.00364,
+        "enriq_criados_em_agua": 0.042,
+        "frac_mantidos_sobre_agua": 0.68743,
+        "enriq_mantidos_em_agua": 7.876,
+        "frac_removidos_sobre_agua": 0.69877,
+        "enriq_removidos_em_agua": 8.006,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 503935,
+            "mediana_m": 0.0,
+            "p90_m": 0.3289,
+            "p99_m": 1.75,
+            "frac_acima_0m5": 0.07036,
+            "frac_acima_2m": 0.00699
+          },
+          "em_agua": {
+            "n": 352134,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00011,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 151801,
+            "mediana_m": 0.1547,
+            "p90_m": 0.9986,
+            "p99_m": 2.5956,
+            "frac_acima_0m5": 0.23333,
+            "frac_acima_2m": 0.02319
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1026263,
+            "mediana_m": 0.0,
+            "p90_m": 0.9711,
+            "p99_m": 2.7006,
+            "frac_acima_0m5": 0.17711,
+            "frac_acima_2m": 0.02617
+          },
+          "em_agua": {
+            "n": 705481,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00079,
+            "frac_acima_2m": 5e-05
+          },
+          "fora_de_agua": {
+            "n": 320782,
+            "mediana_m": 0.605,
+            "p90_m": 1.867,
+            "p99_m": 3.5306,
+            "frac_acima_0m5": 0.5649,
+            "frac_acima_2m": 0.08362
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 156285,
+            "mediana_m": 0.2933,
+            "p90_m": 1.29,
+            "p99_m": 3.4163,
+            "frac_acima_0m5": 0.32804,
+            "frac_acima_2m": 0.04389
+          },
+          "em_agua": {
+            "n": 569,
+            "mediana_m": 0.16,
+            "p90_m": 0.8643,
+            "p99_m": 2.4551,
+            "frac_acima_0m5": 0.19859,
+            "frac_acima_2m": 0.02109
+          },
+          "fora_de_agua": {
+            "n": 155716,
+            "mediana_m": 0.2939,
+            "p90_m": 1.2917,
+            "p99_m": 3.4174,
+            "frac_acima_0m5": 0.32851,
+            "frac_acima_2m": 0.04397
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 1934629,
+        "pocos_por_km2": 156.1174,
+        "removidos": 868171,
+        "mantidos": 1726227,
+        "criados": 208402,
+        "frac_do_cru_removida": 0.33463,
+        "frac_dos_finais_que_e_criada": 0.10772,
+        "frac_criados_sobre_agua": 0.00541,
+        "enriq_criados_em_agua": 0.027,
+        "frac_mantidos_sobre_agua": 0.77163,
+        "enriq_mantidos_em_agua": 3.87,
+        "frac_removidos_sobre_agua": 0.7766,
+        "enriq_removidos_em_agua": 3.895,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 868171,
+            "mediana_m": 0.0,
+            "p90_m": 0.1289,
+            "p99_m": 1.0224,
+            "frac_acima_0m5": 0.03378,
+            "frac_acima_2m": 0.00166
+          },
+          "em_agua": {
+            "n": 674218,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00018,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 193953,
+            "mediana_m": 0.0918,
+            "p90_m": 0.6622,
+            "p99_m": 1.8224,
+            "frac_acima_0m5": 0.1506,
+            "frac_acima_2m": 0.0074
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1726227,
+            "mediana_m": 0.0,
+            "p90_m": 0.5151,
+            "p99_m": 2.0316,
+            "frac_acima_0m5": 0.10212,
+            "frac_acima_2m": 0.01052
+          },
+          "em_agua": {
+            "n": 1332002,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.2113,
+            "frac_acima_0m5": 0.00367,
+            "frac_acima_2m": 0.00012
+          },
+          "fora_de_agua": {
+            "n": 394225,
+            "mediana_m": 0.4002,
+            "p90_m": 1.4894,
+            "p99_m": 2.9876,
+            "frac_acima_0m5": 0.43477,
+            "frac_acima_2m": 0.04566
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 208402,
+            "mediana_m": 0.2763,
+            "p90_m": 1.0468,
+            "p99_m": 2.5126,
+            "frac_acima_0m5": 0.29889,
+            "frac_acima_2m": 0.02085
+          },
+          "em_agua": {
+            "n": 1127,
+            "mediana_m": 0.1241,
+            "p90_m": 0.7725,
+            "p99_m": 2.0884,
+            "frac_acima_0m5": 0.1819,
+            "frac_acima_2m": 0.01331
+          },
+          "fora_de_agua": {
+            "n": 207275,
+            "mediana_m": 0.277,
+            "p90_m": 1.048,
+            "p99_m": 2.5136,
+            "frac_acima_0m5": 0.29953,
+            "frac_acima_2m": 0.02089
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2044498,
+        "pocos_por_km2": 164.9834,
+        "removidos": 1128762,
+        "mantidos": 1825234,
+        "criados": 219264,
+        "frac_do_cru_removida": 0.38211,
+        "frac_dos_finais_que_e_criada": 0.10725,
+        "frac_criados_sobre_agua": 0.00724,
+        "enriq_criados_em_agua": 0.037,
+        "frac_mantidos_sobre_agua": 0.76585,
+        "enriq_mantidos_em_agua": 3.958,
+        "frac_removidos_sobre_agua": 0.78469,
+        "enriq_removidos_em_agua": 4.056,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 1128762,
+            "mediana_m": 0.0,
+            "p90_m": 0.0542,
+            "p99_m": 0.9261,
+            "frac_acima_0m5": 0.02599,
+            "frac_acima_2m": 0.00168
+          },
+          "em_agua": {
+            "n": 885732,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00011,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 243030,
+            "mediana_m": 0.0302,
+            "p90_m": 0.574,
+            "p99_m": 1.8302,
+            "frac_acima_0m5": 0.12028,
+            "frac_acima_2m": 0.00778
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1825234,
+            "mediana_m": 0.0,
+            "p90_m": 0.5794,
+            "p99_m": 2.1678,
+            "frac_acima_0m5": 0.11091,
+            "frac_acima_2m": 0.0128
+          },
+          "em_agua": {
+            "n": 1397857,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00093,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 427377,
+            "mediana_m": 0.4516,
+            "p90_m": 1.5956,
+            "p99_m": 3.1136,
+            "frac_acima_0m5": 0.47063,
+            "frac_acima_2m": 0.05454
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 219264,
+            "mediana_m": 0.2613,
+            "p90_m": 1.0115,
+            "p99_m": 2.6432,
+            "frac_acima_0m5": 0.28147,
+            "frac_acima_2m": 0.02237
+          },
+          "em_agua": {
+            "n": 1588,
+            "mediana_m": 0.1106,
+            "p90_m": 0.5901,
+            "p99_m": 1.972,
+            "frac_acima_0m5": 0.12406,
+            "frac_acima_2m": 0.01008
+          },
+          "fora_de_agua": {
+            "n": 217676,
+            "mediana_m": 0.2626,
+            "p90_m": 1.0142,
+            "p99_m": 2.6461,
+            "frac_acima_0m5": 0.28262,
+            "frac_acima_2m": 0.02246
+          }
+        }
+      }
+    },
+    "ampliacao_b4s035_seed31": {
+      "Q1": {
+        "pocos_total": 522060,
+        "pocos_por_km2": 42.1283,
+        "removidos": 203672,
+        "mantidos": 353501,
+        "criados": 168559,
+        "frac_do_cru_removida": 0.36555,
+        "frac_dos_finais_que_e_criada": 0.32287,
+        "frac_criados_sobre_agua": 0.00042,
+        "enriq_criados_em_agua": 0.059,
+        "frac_mantidos_sobre_agua": 0.1133,
+        "enriq_mantidos_em_agua": 16.169,
+        "frac_removidos_sobre_agua": 0.20082,
+        "enriq_removidos_em_agua": 28.66,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 203672,
+            "mediana_m": 0.1716,
+            "p90_m": 1.1746,
+            "p99_m": 2.8549,
+            "frac_acima_0m5": 0.27274,
+            "frac_acima_2m": 0.03285
+          },
+          "em_agua": {
+            "n": 40902,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00029,
+            "frac_acima_2m": 2e-05
+          },
+          "fora_de_agua": {
+            "n": 162770,
+            "mediana_m": 0.2849,
+            "p90_m": 1.3344,
+            "p99_m": 3.0196,
+            "frac_acima_0m5": 0.3412,
+            "frac_acima_2m": 0.0411
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 353501,
+            "mediana_m": 0.5852,
+            "p90_m": 1.913,
+            "p99_m": 3.6675,
+            "frac_acima_0m5": 0.54839,
+            "frac_acima_2m": 0.08956
+          },
+          "em_agua": {
+            "n": 40052,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0978,
+            "frac_acima_0m5": 0.00337,
+            "frac_acima_2m": 0.00012
+          },
+          "fora_de_agua": {
+            "n": 313449,
+            "mediana_m": 0.6933,
+            "p90_m": 2.0077,
+            "p99_m": 3.758,
+            "frac_acima_0m5": 0.61803,
+            "frac_acima_2m": 0.10099
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 168559,
+            "mediana_m": 0.3593,
+            "p90_m": 1.6126,
+            "p99_m": 3.803,
+            "frac_acima_0m5": 0.39676,
+            "frac_acima_2m": 0.06626
+          },
+          "em_agua": {
+            "n": 70,
+            "mediana_m": 0.0932,
+            "p90_m": 0.8236,
+            "p99_m": 2.8398,
+            "frac_acima_0m5": 0.12857,
+            "frac_acima_2m": 0.02857
+          },
+          "fora_de_agua": {
+            "n": 168489,
+            "mediana_m": 0.3594,
+            "p90_m": 1.6127,
+            "p99_m": 3.8028,
+            "frac_acima_0m5": 0.39687,
+            "frac_acima_2m": 0.06628
+          }
+        }
+      },
+      "Q2": {
+        "pocos_total": 1307511,
+        "pocos_por_km2": 105.5113,
+        "removidos": 378800,
+        "mantidos": 1151398,
+        "criados": 156113,
+        "frac_do_cru_removida": 0.24755,
+        "frac_dos_finais_que_e_criada": 0.1194,
+        "frac_criados_sobre_agua": 0.00295,
+        "enriq_criados_em_agua": 0.034,
+        "frac_mantidos_sobre_agua": 0.72101,
+        "enriq_mantidos_em_agua": 8.26,
+        "frac_removidos_sobre_agua": 0.60044,
+        "enriq_removidos_em_agua": 6.879,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 378800,
+            "mediana_m": 0.0,
+            "p90_m": 0.4518,
+            "p99_m": 1.8554,
+            "frac_acima_0m5": 0.09043,
+            "frac_acima_2m": 0.00804
+          },
+          "em_agua": {
+            "n": 227446,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00016,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 151354,
+            "mediana_m": 0.1516,
+            "p90_m": 0.9555,
+            "p99_m": 2.4795,
+            "frac_acima_0m5": 0.22607,
+            "frac_acima_2m": 0.02011
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 1151398,
+            "mediana_m": 0.0,
+            "p90_m": 0.8869,
+            "p99_m": 2.6341,
+            "frac_acima_0m5": 0.15891,
+            "frac_acima_2m": 0.02374
+          },
+          "em_agua": {
+            "n": 830169,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00067,
+            "frac_acima_2m": 4e-05
+          },
+          "fora_de_agua": {
+            "n": 321229,
+            "mediana_m": 0.6105,
+            "p90_m": 1.8779,
+            "p99_m": 3.5504,
+            "frac_acima_0m5": 0.56785,
+            "frac_acima_2m": 0.08499
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 156113,
+            "mediana_m": 0.2874,
+            "p90_m": 1.2346,
+            "p99_m": 3.2205,
+            "frac_acima_0m5": 0.32186,
+            "frac_acima_2m": 0.03845
+          },
+          "em_agua": {
+            "n": 461,
+            "mediana_m": 0.11,
+            "p90_m": 0.6937,
+            "p99_m": 2.0035,
+            "frac_acima_0m5": 0.15184,
+            "frac_acima_2m": 0.01085
+          },
+          "fora_de_agua": {
+            "n": 155652,
+            "mediana_m": 0.288,
+            "p90_m": 1.2359,
+            "p99_m": 3.2212,
+            "frac_acima_0m5": 0.32236,
+            "frac_acima_2m": 0.03853
+          }
+        }
+      },
+      "Q3": {
+        "pocos_total": 2241401,
+        "pocos_por_km2": 180.8728,
+        "removidos": 557117,
+        "mantidos": 2037281,
+        "criados": 204120,
+        "frac_do_cru_removida": 0.21474,
+        "frac_dos_finais_que_e_criada": 0.09107,
+        "frac_criados_sobre_agua": 0.00581,
+        "enriq_criados_em_agua": 0.029,
+        "frac_mantidos_sobre_agua": 0.80941,
+        "enriq_mantidos_em_agua": 4.06,
+        "frac_removidos_sobre_agua": 0.64119,
+        "enriq_removidos_em_agua": 3.216,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 557117,
+            "mediana_m": 0.0,
+            "p90_m": 0.2879,
+            "p99_m": 1.2696,
+            "frac_acima_0m5": 0.05584,
+            "frac_acima_2m": 0.0026
+          },
+          "em_agua": {
+            "n": 357219,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00035,
+            "frac_acima_2m": 1e-05
+          },
+          "fora_de_agua": {
+            "n": 199898,
+            "mediana_m": 0.0935,
+            "p90_m": 0.6755,
+            "p99_m": 1.8185,
+            "frac_acima_0m5": 0.15499,
+            "frac_acima_2m": 0.00721
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2037281,
+            "mediana_m": 0.0,
+            "p90_m": 0.3935,
+            "p99_m": 1.9208,
+            "frac_acima_0m5": 0.08566,
+            "frac_acima_2m": 0.00891
+          },
+          "em_agua": {
+            "n": 1649001,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.1558,
+            "frac_acima_0m5": 0.00296,
+            "frac_acima_2m": 0.0001
+          },
+          "fora_de_agua": {
+            "n": 388280,
+            "mediana_m": 0.4031,
+            "p90_m": 1.4971,
+            "p99_m": 2.9961,
+            "frac_acima_0m5": 0.43686,
+            "frac_acima_2m": 0.04635
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 204120,
+            "mediana_m": 0.2813,
+            "p90_m": 1.0641,
+            "p99_m": 2.5371,
+            "frac_acima_0m5": 0.30467,
+            "frac_acima_2m": 0.02186
+          },
+          "em_agua": {
+            "n": 1186,
+            "mediana_m": 0.1398,
+            "p90_m": 0.8133,
+            "p99_m": 2.2779,
+            "frac_acima_0m5": 0.18381,
+            "frac_acima_2m": 0.01771
+          },
+          "fora_de_agua": {
+            "n": 202934,
+            "mediana_m": 0.2822,
+            "p90_m": 1.0656,
+            "p99_m": 2.5381,
+            "frac_acima_0m5": 0.30538,
+            "frac_acima_2m": 0.02188
+          }
+        }
+      },
+      "Q4": {
+        "pocos_total": 2335598,
+        "pocos_por_km2": 188.4741,
+        "removidos": 835323,
+        "mantidos": 2118673,
+        "criados": 216925,
+        "frac_do_cru_removida": 0.28278,
+        "frac_dos_finais_que_e_criada": 0.09288,
+        "frac_criados_sobre_agua": 0.00699,
+        "enriq_criados_em_agua": 0.036,
+        "frac_mantidos_sobre_agua": 0.79928,
+        "enriq_mantidos_em_agua": 4.131,
+        "frac_removidos_sobre_agua": 0.70653,
+        "enriq_removidos_em_agua": 3.652,
+        "prof_removidos_no_cru": {
+          "total": {
+            "n": 835323,
+            "mediana_m": 0.0,
+            "p90_m": 0.147,
+            "p99_m": 1.0511,
+            "frac_acima_0m5": 0.03504,
+            "frac_acima_2m": 0.00194
+          },
+          "em_agua": {
+            "n": 590178,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00015,
+            "frac_acima_2m": 0.0
+          },
+          "fora_de_agua": {
+            "n": 245145,
+            "mediana_m": 0.0319,
+            "p90_m": 0.5689,
+            "p99_m": 1.7381,
+            "frac_acima_0m5": 0.11904,
+            "frac_acima_2m": 0.0066
+          }
+        },
+        "prof_mantidos_no_cru": {
+          "total": {
+            "n": 2118673,
+            "mediana_m": 0.0,
+            "p90_m": 0.4638,
+            "p99_m": 2.0756,
+            "frac_acima_0m5": 0.09558,
+            "frac_acima_2m": 0.01116
+          },
+          "em_agua": {
+            "n": 1693411,
+            "mediana_m": 0.0,
+            "p90_m": 0.0,
+            "p99_m": 0.0,
+            "frac_acima_0m5": 0.00077,
+            "frac_acima_2m": 3e-05
+          },
+          "fora_de_agua": {
+            "n": 425262,
+            "mediana_m": 0.4555,
+            "p90_m": 1.6054,
+            "p99_m": 3.1283,
+            "frac_acima_0m5": 0.47308,
+            "frac_acima_2m": 0.05545
+          }
+        },
+        "prof_criados_no_modelo": {
+          "total": {
+            "n": 216925,
+            "mediana_m": 0.2601,
+            "p90_m": 0.9955,
+            "p99_m": 2.5235,
+            "frac_acima_0m5": 0.27924,
+            "frac_acima_2m": 0.02002
+          },
+          "em_agua": {
+            "n": 1516,
+            "mediana_m": 0.1137,
+            "p90_m": 0.5701,
+            "p99_m": 1.6877,
+            "frac_acima_0m5": 0.12005,
+            "frac_acima_2m": 0.0066
+          },
+          "fora_de_agua": {
+            "n": 215409,
+            "mediana_m": 0.2615,
+            "p90_m": 0.9982,
+            "p99_m": 2.5259,
+            "frac_acima_0m5": 0.28036,
+            "frac_acima_2m": 0.02011
+          }
+        }
+      }
+    }
+  },
+  "resumo_por_braco": {
+    "ampliacao_ba4": {
+      "Q1": {
+        "frac_do_cru_removida": 0.48445400000000005,
+        "mantidos": 287247.6,
+        "criados": 243647.6,
+        "frac_dos_finais_que_e_criada": 0.45934600000000003,
+        "enriq_removidos_em_agua": 18.2856,
+        "enriq_mantidos_em_agua": 22.3062,
+        "enriq_criados_em_agua": 0.0298
+      },
+      "Q2": {
+        "frac_do_cru_removida": 0.33517600000000003,
+        "mantidos": 1017309.2,
+        "criados": 213434.4,
+        "frac_dos_finais_que_e_criada": 0.177852,
+        "enriq_removidos_em_agua": 6.2863999999999995,
+        "enriq_mantidos_em_agua": 8.342400000000001,
+        "enriq_criados_em_agua": 0.0248
+      },
+      "Q3": {
+        "frac_do_cru_removida": 0.33913000000000004,
+        "mantidos": 1714561.8,
+        "criados": 266822.6,
+        "frac_dos_finais_que_e_criada": 0.14112999999999998,
+        "enriq_removidos_em_agua": 3.3421999999999996,
+        "enriq_mantidos_em_agua": 3.9426,
+        "enriq_criados_em_agua": 0.0202
+      },
+      "Q4": {
+        "frac_do_cru_removida": 0.37848000000000004,
+        "mantidos": 1835972.2,
+        "criados": 285712.6,
+        "frac_dos_finais_que_e_criada": 0.140894,
+        "enriq_removidos_em_agua": 3.6122,
+        "enriq_mantidos_em_agua": 4.0485999999999995,
+        "enriq_criados_em_agua": 0.0256
+      }
+    },
+    "ampliacao_b4s035": {
+      "Q1": {
+        "frac_do_cru_removida": 0.36112,
+        "mantidos": 355966.0,
+        "criados": 170739.0,
+        "frac_dos_finais_que_e_criada": 0.32434399999999997,
+        "enriq_removidos_em_agua": 25.6398,
+        "enriq_mantidos_em_agua": 17.642,
+        "enriq_criados_em_agua": 0.04939999999999999
+      },
+      "Q2": {
+        "frac_do_cru_removida": 0.301536,
+        "mantidos": 1068787.0,
+        "criados": 157934.2,
+        "frac_dos_finais_que_e_criada": 0.12995799999999996,
+        "enriq_removidos_em_agua": 7.4634,
+        "enriq_mantidos_em_agua": 7.9976,
+        "enriq_criados_em_agua": 0.034600000000000006
+      },
+      "Q3": {
+        "frac_do_cru_removida": 0.30636399999999997,
+        "mantidos": 1799564.8,
+        "criados": 206318.6,
+        "frac_dos_finais_que_e_criada": 0.10474400000000002,
+        "enriq_removidos_em_agua": 3.6384,
+        "enriq_mantidos_em_agua": 3.9122,
+        "enriq_criados_em_agua": 0.027600000000000003
+      },
+      "Q4": {
+        "frac_do_cru_removida": 0.353298,
+        "mantidos": 1910353.0,
+        "criados": 219298.4,
+        "frac_dos_finais_que_e_criada": 0.10474399999999999,
+        "enriq_removidos_em_agua": 3.8772000000000006,
+        "enriq_mantidos_em_agua": 3.9995999999999996,
+        "enriq_criados_em_agua": 0.0344
+      }
+    }
+  },
+  "profundidade_removidos": {
+    "ampliacao_ba4": {
+      "Q1": {
+        "mediana_m": 0.30304,
+        "p90_m": 1.50392,
+        "frac_acima_0m5": 0.373152,
+        "frac_acima_0m5_agua": 0.000432,
+        "frac_acima_0m5_seco": 0.427612,
+        "frac_acima_2m": 0.053925999999999995
+      },
+      "Q2": {
+        "mediana_m": 0.0,
+        "p90_m": 0.68632,
+        "frac_acima_0m5": 0.14330800000000005,
+        "frac_acima_0m5_agua": 0.000178,
+        "frac_acima_0m5_seco": 0.315174,
+        "frac_acima_2m": 0.015667999999999998
+      },
+      "Q3": {
+        "mediana_m": 0.0,
+        "p90_m": 0.32874,
+        "frac_acima_0m5": 0.074034,
+        "frac_acima_0m5_agua": 0.00031200000000000005,
+        "frac_acima_0m5_seco": 0.215408,
+        "frac_acima_2m": 0.004556
+      },
+      "Q4": {
+        "mediana_m": 0.0,
+        "p90_m": 0.23138,
+        "frac_acima_0m5": 0.05647,
+        "frac_acima_0m5_agua": 0.00017400000000000003,
+        "frac_acima_0m5_seco": 0.18386200000000003,
+        "frac_acima_2m": 0.0038360000000000004
+      }
+    },
+    "ampliacao_b4s035": {
+      "Q1": {
+        "mediana_m": 0.18994,
+        "p90_m": 1.23198,
+        "frac_acima_0m5": 0.287318,
+        "frac_acima_0m5_agua": 0.00034600000000000006,
+        "frac_acima_0m5_seco": 0.34998399999999996,
+        "frac_acima_2m": 0.036183999999999994
+      },
+      "Q2": {
+        "mediana_m": 0.0,
+        "p90_m": 0.39471999999999996,
+        "frac_acima_0m5": 0.082108,
+        "frac_acima_0m5_agua": 0.000122,
+        "frac_acima_0m5_seco": 0.235494,
+        "frac_acima_2m": 0.0078119999999999995
+      },
+      "Q3": {
+        "mediana_m": 0.0,
+        "p90_m": 0.18570000000000003,
+        "frac_acima_0m5": 0.042932,
+        "frac_acima_0m5_agua": 0.000232,
+        "frac_acima_0m5_seco": 0.154314,
+        "frac_acima_2m": 0.002156
+      },
+      "Q4": {
+        "mediana_m": 0.0,
+        "p90_m": 0.10072,
+        "frac_acima_0m5": 0.031022,
+        "frac_acima_0m5_agua": 0.00011800000000000001,
+        "frac_acima_0m5_seco": 0.12311399999999999,
+        "frac_acima_2m": 0.001916
+      }
+    }
+  },
+  "profundidade_criados": {
+    "ampliacao_ba4": {
+      "Q1": {
+        "mediana_m": 0.48628,
+        "p90_m": 2.04624,
+        "frac_acima_0m5": 0.4911,
+        "frac_acima_2m": 0.1044
+      },
+      "Q2": {
+        "mediana_m": 0.38422,
+        "p90_m": 1.5825399999999998,
+        "frac_acima_0m5": 0.41325199999999995,
+        "frac_acima_2m": 0.063208
+      },
+      "Q3": {
+        "mediana_m": 0.34132,
+        "p90_m": 1.2360600000000002,
+        "frac_acima_0m5": 0.36752399999999996,
+        "frac_acima_2m": 0.031572
+      },
+      "Q4": {
+        "mediana_m": 0.32884,
+        "p90_m": 1.1976,
+        "frac_acima_0m5": 0.35490000000000005,
+        "frac_acima_2m": 0.030158
+      }
+    },
+    "ampliacao_b4s035": {
+      "Q1": {
+        "mediana_m": 0.3665,
+        "p90_m": 1.6579799999999998,
+        "frac_acima_0m5": 0.40420999999999996,
+        "frac_acima_2m": 0.06966399999999999
+      },
+      "Q2": {
+        "mediana_m": 0.2947,
+        "p90_m": 1.28424,
+        "frac_acima_0m5": 0.3302840000000001,
+        "frac_acima_2m": 0.042406
+      },
+      "Q3": {
+        "mediana_m": 0.28034,
+        "p90_m": 1.06272,
+        "frac_acima_0m5": 0.30397799999999997,
+        "frac_acima_2m": 0.02179
+      },
+      "Q4": {
+        "mediana_m": 0.26352000000000003,
+        "p90_m": 1.01024,
+        "frac_acima_0m5": 0.283444,
+        "frac_acima_2m": 0.021584
+      }
+    }
+  }
+}

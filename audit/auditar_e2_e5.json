@@ -1,0 +1,173 @@
+{
+  "_proveniencia": {
+    "script": "auditar_e2_e5.py",
+    "sha256_script": "8469f6d791f3a075f07b7ddf8ed529ab140dafeb3f708377100fafc4d591c709",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-09-02T20:00",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "results/noite_canal_obs_ligado.json",
+      "sha256": "f1e12756c10f9ace247526a5524c8261d52e0741c8e9cb71ae3c73e5e8581381",
+      "bytes": 3564642,
+      "mtime": "2026-08-15 01:45"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "4db67307c7c64be9258761c9a37fbe25cc8ea14f4eb0e5fab52c66c56a80b0c8",
+      "bytes": 3704851,
+      "mtime": "2026-09-02 20:00"
+    }
+  ],
+  "_extract": {
+    "kept": [
+      "_proveniencia",
+      "e5_guarda_g2"
+    ],
+    "sources_kept": [
+      "results/noite_canal_obs_ligado.json",
+      "results/ofat_suavfina_b4s035.json"
+    ],
+    "n_blocks_dropped": 1,
+    "full_record_sha256": "1851e27769f646127b5e6a7716a0dd6e96fa13142faf418ab6b8b1d653fa3871",
+    "note": "excerpt of the full record: only the observation-channel guard (E5) used in the paper"
+  },
+  "e5_guarda_g2": {
+    "arquivos": {
+      "ligado": "results/noite_canal_obs_ligado.json",
+      "controle": "results/ofat_suavfina_b4s035.json"
+    },
+    "papel": "diagnostico_guarda — NAO citavel como resultado de modelo",
+    "canal_ativo_por_semente": {
+      "42": true,
+      "123": true,
+      "7": true,
+      "2024": true,
+      "31": true
+    },
+    "g2_passou_por_semente": {
+      "42": true,
+      "123": true,
+      "7": true,
+      "2024": true,
+      "31": true
+    },
+    "g2_tem_poder_de_deteccao": true,
+    "skill": {
+      "ligado": {
+        "media": 0.06414582701332013,
+        "dp": 0.05409443538891285,
+        "min": -0.02172233203073387,
+        "max": 0.11867444401252497,
+        "n": 5
+      },
+      "controle": {
+        "media": 0.2637525543241753,
+        "dp": 0.0046419487860392145,
+        "min": 0.2581569082383163,
+        "max": 0.26933112694869965,
+        "n": 5
+      }
+    },
+    "pareado_skill": {
+      "n": 5,
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "media": -0.1996067273108552,
+      "dp": 0.05707010743351598,
+      "se": 0.025522527940911557,
+      "t": -7.820805516325592,
+      "p": 0.0014428867942701097,
+      "ic95": [
+        -0.270468625084673,
+        -0.12874482953703736
+      ],
+      "sinal_consistente": 5
+    },
+    "pareado_mae_m": {
+      "n": 5,
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "media": 1.6590199430052288,
+      "dp": 0.4732398649648645,
+      "se": 0.2116393015448516,
+      "t": 7.838902939554642,
+      "p": 0.0014302848503955621,
+      "ic95": [
+        1.0714150401635458,
+        2.246624845846912
+      ],
+      "sinal_consistente": 5
+    },
+    "razao_dp_entre_sementes": 11.653389100630173,
+    "fidelidade": {
+      "ligado": {
+        "razao_dispersao_media": 0.294876,
+        "vies_mediano_medio_m": -4.432399,
+        "skill_vs_constante_min": -0.28415,
+        "n_quadrante_semente": 20
+      },
+      "controle": {
+        "razao_dispersao_media": 0.446019,
+        "vies_mediano_medio_m": -0.4839195,
+        "skill_vs_constante_min": 0.06089,
+        "n_quadrante_semente": 20
+      }
+    },
+    "por_semente": {
+      "7": {
+        "ligado_skill": 0.11867444401252497,
+        "controle_skill": 0.2609787275035326,
+        "ligado_mae_m": 7.1706850785416485,
+        "controle_mae_m": 5.985232798536788
+      },
+      "31": {
+        "ligado_skill": 0.10018843290839001,
+        "controle_skill": 0.26268118981255284,
+        "ligado_mae_m": 7.321891133963948,
+        "controle_mae_m": 5.967845701241347
+      },
+      "42": {
+        "ligado_skill": 0.06669287172960213,
+        "controle_skill": 0.2676148191177752,
+        "ligado_mae_m": 7.6061606534828,
+        "controle_mae_m": 5.932759596432119
+      },
+      "123": {
+        "ligado_skill": -0.02172233203073387,
+        "controle_skill": 0.26933112694869965,
+        "ligado_mae_m": 8.338858575047034,
+        "controle_mae_m": 5.919360020281102
+      },
+      "2024": {
+        "ligado_skill": 0.05689571844681738,
+        "controle_skill": 0.2581569082383163,
+        "ligado_mae_m": 7.643293208069732,
+        "controle_mae_m": 5.9805908175876645
+      }
+    },
+    "veredito": "GUARD G2 HAS DETECTION POWER AGAIN AND PASSED. The channel is active in all 5 seeds (non-trivial test population) and `canal_obs_zerado_na_reserva` is true in the 4 quadrants of all 5 seeds: no label information reaches the reserve. THERE IS NO LEAKAGE. But the channel DESTROYS generalisation: reserve skill drops from +0.2638 to +0.0641 (-0.1996 paired, t -7.82, 5/5 seeds), with one NEGATIVE seed (-0.0217, worse than predicting the constant) and a 12x larger dispersion across seeds. The signature is the one anticipated on 2026-08-14: dispersion ratio 0.295 against 0.446 and median bias -4.43 m against -0.48 m; the model learns the shortcut `p ~ esc * obs_val` on the seeding nodes and falls back to the mean where `obs_flg = 0`. The decision to adopt `_semobs` is justified by measurement, no longer by convenience."
+  }
+}

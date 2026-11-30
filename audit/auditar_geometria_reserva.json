@@ -1,0 +1,144 @@
+{
+  "_proveniencia": {
+    "script": "auditar_geometria_reserva.py",
+    "sha256_script": "26811f222e130583d27b7f5bc059f81da962fdcabab241619843cb75b33acd14",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-08-20T09:57",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.0.0",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "results/ofat_boost_ba4.json",
+      "sha256": "2b16594822059650225e63e6551a3c26039dbcddd8b1bb1986dc7f466e6ec68f",
+      "bytes": 3712075,
+      "mtime": "2026-08-09 19:09"
+    },
+    {
+      "caminho": "geometria_celula.json",
+      "sha256": "02c116803207b295f88dc230a571e6814b7a872929025c1a5e8d11938a58b0b5",
+      "bytes": 2199,
+      "mtime": "2026-08-16 12:20"
+    },
+    {
+      "caminho": "results/noite_mlp_boost4_suave0.json",
+      "sha256": "8c603469372dec8cfbe8438ce8074abcffa299100fc8b77983a6bf09186e10b5",
+      "bytes": 3687412,
+      "mtime": "2026-08-15 00:55"
+    }
+  ],
+  "estimando": {
+    "dist_reserva_km": "range (min, max) of the per quadrant-seed MEDIANS of the distance from an evaluation anchor to the nearest training anchor; 4 quadrants x N seeds",
+    "dist_em_distribuicao_km": "same for the in-distribution test",
+    "nota": "NOT the range of the raw distances; the unit of the aggregate is the (quadrant, seed) pair"
+  },
+  "sementes": [
+    7,
+    31,
+    42,
+    123,
+    2024
+  ],
+  "n_combinacoes": 20,
+  "dist_reserva_km": {
+    "n": 20,
+    "min": 15.647210549166003,
+    "max": 23.16125630737895,
+    "mediana": 18.91285294941629
+  },
+  "dist_em_distribuicao_km": {
+    "n": 20,
+    "min": 0.5178939576616495,
+    "max": 0.5805150460224501,
+    "mediana": 0.558164436593785
+  },
+  "por_quadrante": {
+    "Q1": {
+      "reserva_km": {
+        "n": 5,
+        "min": 15.647210549166003,
+        "max": 15.73670032811533,
+        "mediana": 15.680214983206938
+      },
+      "em_distribuicao_km": {
+        "n": 5,
+        "min": 0.5178939576616495,
+        "max": 0.5698634560083713,
+        "mediana": 0.5468229925186895
+      }
+    },
+    "Q2": {
+      "reserva_km": {
+        "n": 5,
+        "min": 17.657022189537564,
+        "max": 17.755330876186388,
+        "mediana": 17.68607001400662
+      },
+      "em_distribuicao_km": {
+        "n": 5,
+        "min": 0.5260814201666233,
+        "max": 0.5805150460224501,
+        "mediana": 0.5600200025293964
+      }
+    },
+    "Q3": {
+      "reserva_km": {
+        "n": 5,
+        "min": 22.994260170321112,
+        "max": 23.16125630737895,
+        "mediana": 23.09005770805903
+      },
+      "em_distribuicao_km": {
+        "n": 5,
+        "min": 0.5316674136946801,
+        "max": 0.5748124317245052,
+        "mediana": 0.5748061275678529
+      }
+    },
+    "Q4": {
+      "reserva_km": {
+        "n": 5,
+        "min": 20.070375022646193,
+        "max": 20.1375887914332,
+        "mediana": 20.099897517720883
+      },
+      "em_distribuicao_km": {
+        "n": 5,
+        "min": 0.5313454579334465,
+        "max": 0.5695600603834798,
+        "mediana": 0.557342594091844
+      }
+    }
+  },
+  "buffer_celulas": 67.0,
+  "razao_buffer_sobre_alcance_em_celulas": 33.5,
+  "buffer_m_run": 2071.788889,
+  "buffer_m_geometria_celula": 2057.966736197372,
+  "alcance_2_saltos_m_euclidiano": 87.11007704197667,
+  "razao_em_metros_METRICAS_MISTAS": 23.78357314506386,
+  "nota_metrica": "the buffer is Chebyshev in cells; k2_m is the maximum Euclidean reach (2 x diagonal). Only the ratio in CELLS is comparable; the two readings in metres differ because the run uses the spherical constant and geometria_celula uses the geodesic step. Do not write '67 cells, or 2072 m' as an identity.",
+  "n_reserva_uniao": 157847,
+  "n_reserva_por_quadrante": {
+    "Q1": 23026,
+    "Q2": 38029,
+    "Q3": 46896,
+    "Q4": 49896
+  },
+  "guardas": {
+    "G1_buffer_unico": true,
+    "G2_n_reserva_estavel_e_soma_confere": true,
+    "G3_n_sementes_esperado": 5,
+    "G4_testemunha_outro_braco": "DATA_ROOT/V23/results/noite_mlp_boost4_suave0.json"
+  },
+  "motivo": "a full-draft coherence check on 2026-08-20 found the ranges of Section III-A without a stamped script (manual reading of one seed)"
+}

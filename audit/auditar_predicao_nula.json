@@ -1,0 +1,3036 @@
+{
+  "_proveniencia": {
+    "script": "auditar_predicao_nula.py",
+    "sha256_script": "ef6f0b24561494fd8eee3ff8288f9ff3fc36fdfa07954991f809d008ffb079c3",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-09-03T00:07",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "regime.py",
+      "sha256": "b7e68338e02c5e4c602f68def091e1e63f0842963d1b4f594f37091156423566",
+      "bytes": 4466,
+      "mtime": "2026-07-29 13:17"
+    },
+    {
+      "caminho": "vetor_v23.py",
+      "sha256": "743e6e3a76580d5362b6c21e2c623fba76f8b2b305563845a6bcef78348f1985",
+      "bytes": 52870,
+      "mtime": "2026-08-13 19:47"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035.json",
+      "sha256": "e70c0d3bf5b7eaeb9760fbfe02811de9e7cb8541bb95524dc20879a6faa2ca84",
+      "bytes": 3661844,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "c83a9b4943af1fca4102db27b47439c2183b4ef8eb066ee3334a69e0aa66f0f4",
+      "bytes": 326863,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "e271c576503d85f470623dd16fac18c40a7e65de97cee585d8aa08c4f3acb8d9",
+      "bytes": 327588,
+      "mtime": "2026-08-10 09:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "ef4b54b0edd8d7bf610e1ab8e5900b68cdaec4fafa511e1fd8f2295efb57f01f",
+      "bytes": 326306,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "9b9e92eeb35050908c2560c4c6d77c09a16d6f0148813eaed1fdd99f38de4827",
+      "bytes": 326256,
+      "mtime": "2026-08-10 09:11"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "53ac5437a6b9998a497d2050c11a93faad8b49103b4bb590fccba76cbfbe4b0e",
+      "bytes": 326861,
+      "mtime": "2026-08-10 09:35"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "0a9f466187e795dc9ca352a8ecd8872f2b87ee26a88a8dc9e97c219a4687bd46",
+      "bytes": 326567,
+      "mtime": "2026-08-11 19:37"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "342c634b92f54256b83973ac9c3a53e06c657ad7b8b253db7ddfd533be2519f4",
+      "bytes": 327278,
+      "mtime": "2026-08-11 19:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "674eae35623d81c1a522df0b92f50ea2b23a8736aee93ca83d37d8cd751434c5",
+      "bytes": 325930,
+      "mtime": "2026-08-11 19:20"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "9fda389dcc9af27680ffb5d814a4430bb44db3528c9d892dbd81fb64de6304f5",
+      "bytes": 325941,
+      "mtime": "2026-08-11 19:29"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q1_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "ed34213f6e4a73c1e27000559be3f4c41ec1982935857947371551f0a31ad73e",
+      "bytes": 326609,
+      "mtime": "2026-08-11 19:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "7289af2d8c3f91a5531062261635db058eb1675cec5aa2c34f22fec8184dffa5",
+      "bytes": 550467,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "5db84797ffd2082574d77e1af64eeac2b077bb8a5695bfb2d629c558f90a9928",
+      "bytes": 549839,
+      "mtime": "2026-08-10 09:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "d90d87682690e87c812b5edc8b98dbf2fb9f8df70632bca98faae4055b74ea6f",
+      "bytes": 550386,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "1573af92c88a5847cccaa35c0ecfeb2fedaf5bcde65fa78491b0a0040b7ee699",
+      "bytes": 549924,
+      "mtime": "2026-08-10 09:11"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "0078948937be727a7ab0415188dd789f638e0ba383eef269493b55715775c4eb",
+      "bytes": 550949,
+      "mtime": "2026-08-10 09:35"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "8854e6598a9ea01a838a45940dd7cda36f2285c3b1e78f66a9b0c10833ff479e",
+      "bytes": 546303,
+      "mtime": "2026-08-11 19:37"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "e763ae455f8373e3abcd41a61c83cbc5924b0e32faea3b57157495a71ea39c0a",
+      "bytes": 545699,
+      "mtime": "2026-08-11 19:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "a5b284e5abe313e7c3fdbc8127f356038a8d7e6306d53feb8cbc8daf19f52ee0",
+      "bytes": 549041,
+      "mtime": "2026-08-11 19:20"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "06941ae2f28d190809248ee6fbeb5d42c5e7df53de5bf707f727b7d2a3c118ca",
+      "bytes": 546370,
+      "mtime": "2026-08-11 19:29"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "0c5e64bd9df540682d2d0151401702aac81201cb89a847e6dcd4b21ee687998e",
+      "bytes": 546783,
+      "mtime": "2026-08-11 19:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "74aaf1a34b47a5e1838dbee663ce200c95258fb00f61eb208b9f78a7bd3c1410",
+      "bytes": 660918,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "7742a2d60b8fad38ec36187442ddfa3ef6bf30a3e45f5a5c1c4fffe109fff4df",
+      "bytes": 662641,
+      "mtime": "2026-08-10 09:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "9551d8813fd6b6f353553cb79196ac9fcc7dad263a91a5b8f187a768eb59f66a",
+      "bytes": 664546,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "952632bc5ed4c9412b0cda46162258463e574b4f9985eae5ad3b96cfa7f64c1a",
+      "bytes": 663109,
+      "mtime": "2026-08-10 09:11"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "9e91baed5fc718c36787cbfff5f5ae246b64d3e4655c4918398f21a01376e044",
+      "bytes": 664161,
+      "mtime": "2026-08-10 09:35"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "4f9a0705e863e5a9936a785a193dd35f0a4513fe187fe4ec3be15aae50fcf690",
+      "bytes": 657921,
+      "mtime": "2026-08-11 19:37"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "b9888042301afe9e8c0bbdae40c8340a71be736d61ba2f09cb373692ef6e2c54",
+      "bytes": 657781,
+      "mtime": "2026-08-11 19:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "779ec8187936b5718d12c54023a7654f5381cb5819e48d1dc9e55b506391484d",
+      "bytes": 664290,
+      "mtime": "2026-08-11 19:20"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "46cfe8056ea6efb2a31261b00c38dbc2ba174159311c03353cad22686d282534",
+      "bytes": 660788,
+      "mtime": "2026-08-11 19:29"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "0b364bfcdcd08c9d390c618bd74d5f503d3bcaa6c7e621988518731568ea9148",
+      "bytes": 661238,
+      "mtime": "2026-08-11 19:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "3f3416eb6799a87dacdc5f4a4e161c575dec767d7a60156b113b7f018d53dfd7",
+      "bytes": 704787,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "6d0379537eb50dbb0a391918616502998910f7cde71acb93d09d23cebadb94b6",
+      "bytes": 705034,
+      "mtime": "2026-08-10 09:47"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "8ade95180df619d81adc64ebe7f9ea46e6bdf926f611b9529b9dec218b67286b",
+      "bytes": 703090,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "e92b01766f30bd2ec6f1b4cc74f56fe2a8c7682cb3a6ee48055eb406a7409ffd",
+      "bytes": 704042,
+      "mtime": "2026-08-10 09:11"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "6333b3b6552574b2145e0bdbac3912ace88d761de008421fea4383ad1297f07e",
+      "bytes": 704084,
+      "mtime": "2026-08-10 09:35"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "12ec465fc6a35a979fcc940872c36aff3138457ce1a1752f84b197720231d65f",
+      "bytes": 700361,
+      "mtime": "2026-08-11 19:37"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "6a3894b666affb9194ce9667a46477e05b4a1cd96c4f611390befd29007955c3",
+      "bytes": 700477,
+      "mtime": "2026-08-11 19:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "46ccc199b6a4b375ecce51b284a7f5d3f00a5d5b4d92b00b3deec64a44802ba7",
+      "bytes": 700475,
+      "mtime": "2026-08-11 19:20"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "8c51dcab38b7ab92f60c8479849c866061c6cfcbff2de74653da2936e44d2ef9",
+      "bytes": 700230,
+      "mtime": "2026-08-11 19:29"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q4_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "8fb3058f4b135abffca3929fb1c11dd4d07d7c28a3516466672d2af169363771",
+      "bytes": 699293,
+      "mtime": "2026-08-11 19:47"
+    }
+  ],
+  "criterio": {
+    "NULA": "|MAE(p,y) - MAE(0,y)| / MAE(0,y) < 0.001 na celula (quadrante x run x classe); veredito por classe: NULA se vale em todas as celulas com n >= 30, NAO_NULA se em nenhuma, MISTA caso contrario. Pre-registrado em 2026-08-31, antes da primeira execucao; inalterado na v2.",
+    "o_que_NAO_testa": "the strong form 'the network outputs zero': mean_abs_p, std_p, min_p, max_p are descriptive and decide nothing (C14)",
+    "T1": "dossel_denso MUST fail NULA in every cell, otherwise ABORT (live witness in the scope where the model learns; the ONLY guard against a degenerate artifact in the null classes, because T2 does not discriminate p==0 from p~0, C17)",
+    "T2": "model MAE matches the recorded II_por_regime (rel tol 1e-3) and the comparison exists in both directions (a recomputed class with no match in the record ABORTS; a recorded class that vanished from the recompute ABORTS; below the floor it is recorded, C16). T2 does NOT replace T1: in a null class T2 does not discriminate (C17)",
+    "esquema_celula": "every item of `classes` has avaliada: bool; below the floor the numeric fields and `nula` are null (C15)",
+    "populacao": "amazonia ('Q1', 'Q2', 'Q3', 'Q4'), split reserva_final, combos (('gatv2', 7), ('gatv2', 31), ('gatv2', 42), ('gatv2', 123), ('gatv2', 2024), ('mlp', 7), ('mlp', 31), ('mlp', 42), ('mlp', 123), ('mlp', 2024))"
+  },
+  "celulas": {
+    "Q1": {
+      "fracao_por_classe_QUADRANTE_INTEIRO": {
+        "agua": 0.0037588734567901233,
+        "solo_exposto": 0.0035592592592592594,
+        "dossel_denso": 0.9759460648148148,
+        "dossel_esparso": 0.016735802469135804
+      },
+      "nota_fracao": "fraction over the whole quadrant via optico_e_regime; NOT the composition of the reserve",
+      "runs": {
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q1_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 15.298157691955566,
+              "std_p": 2.3930838108062744,
+              "min_p": 0.000902965955901891,
+              "max_p": 34.01288604736328,
+              "mae_modelo": 6.5025248527526855,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5811162531015922,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 7.483544826507568,
+              "std_p": 6.297657489776611,
+              "min_p": -1.2904898767374107e-06,
+              "max_p": 22.722490310668945,
+              "mae_modelo": 5.112573146820068,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.3920597715717044,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed31": {
+          "arquivo": "amazonia_Q1_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 15.101250648498535,
+              "std_p": 2.4761524200439453,
+              "min_p": 0.008582362905144691,
+              "max_p": 30.836166381835938,
+              "mae_modelo": 6.512164115905762,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5804953049686233,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 6.809549808502197,
+              "std_p": 6.49458646774292,
+              "min_p": 1.4544184523401782e-07,
+              "max_p": 24.019655227661133,
+              "mae_modelo": 5.01690673828125,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.4034355419694694,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q1_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 15.057866096496582,
+              "std_p": 2.5372886657714844,
+              "min_p": 0.004565241280943155,
+              "max_p": 30.203304290771484,
+              "mae_modelo": 6.513457298278809,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5804119999309477,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 7.3970746994018555,
+              "std_p": 6.839716911315918,
+              "min_p": -0.006145096849650145,
+              "max_p": 22.226652145385742,
+              "mae_modelo": 5.299963474273682,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.36977703542185386,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed123": {
+          "arquivo": "amazonia_Q1_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 15.295867919921875,
+              "std_p": 2.427818536758423,
+              "min_p": 3.175047368131345e-06,
+              "max_p": 32.67880630493164,
+              "mae_modelo": 6.484546661376953,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5822743835719025,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 7.103119850158691,
+              "std_p": 6.581350326538086,
+              "min_p": 2.7572079943638528e-06,
+              "max_p": 22.98764419555664,
+              "mae_modelo": 4.832682132720947,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.4253418395558626,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed2024": {
+          "arquivo": "amazonia_Q1_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 15.223702430725098,
+              "std_p": 2.479553699493408,
+              "min_p": 0.0909925252199173,
+              "max_p": 31.296838760375977,
+              "mae_modelo": 6.508693695068359,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5807188647268101,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 6.563450336456299,
+              "std_p": 6.038875579833984,
+              "min_p": -2.470339495630469e-06,
+              "max_p": 23.15110206604004,
+              "mae_modelo": 5.177347660064697,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.38435738155254856,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed7": {
+          "arquivo": "amazonia_Q1_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 14.710836410522461,
+              "std_p": 1.8166773319244385,
+              "min_p": 1.5690410137176514,
+              "max_p": 22.99472999572754,
+              "mae_modelo": 6.665807247161865,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5705978248415745,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 6.95076847076416,
+              "std_p": 5.513730525970459,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 21.577951431274414,
+              "mae_modelo": 5.647672176361084,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.3284307110362556,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed31": {
+          "arquivo": "amazonia_Q1_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 14.633881568908691,
+              "std_p": 1.9502594470977783,
+              "min_p": 0.12271635979413986,
+              "max_p": 22.332658767700195,
+              "mae_modelo": 6.681626796722412,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5695787511211009,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.923558235168457,
+              "std_p": 5.748406887054443,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 21.57761001586914,
+              "mae_modelo": 5.572659015655518,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.3373505869470453,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q1_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 14.860390663146973,
+              "std_p": 2.0851097106933594,
+              "min_p": 1.427310585975647,
+              "max_p": 23.1914119720459,
+              "mae_modelo": 6.661779403686523,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5708572930028007,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 7.372416019439697,
+              "std_p": 6.0512213706970215,
+              "min_p": 1.1779728083638474e-05,
+              "max_p": 23.13373565673828,
+              "mae_modelo": 5.636836528778076,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.32971918669765116,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed123": {
+          "arquivo": "amazonia_Q1_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 14.922355651855469,
+              "std_p": 1.9095869064331055,
+              "min_p": 0.8468851447105408,
+              "max_p": 23.282854080200195,
+              "mae_modelo": 6.612811088562012,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5740117648092367,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.77677059173584,
+              "std_p": 5.0766921043396,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 21.51235580444336,
+              "mae_modelo": 5.451199531555176,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.351793432924647,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed2024": {
+          "arquivo": "amazonia_Q1_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 23026,
+          "classes": {
+            "agua": {
+              "n": 0,
+              "avaliada": false,
+              "motivo": "AUSENTE_NA_RESERVA (n=0)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "solo_exposto": {
+              "n": 13,
+              "avaliada": false,
+              "motivo": "ABAIXO_DO_PISO (n<30)",
+              "nula": null,
+              "mean_abs_p": null,
+              "std_p": null,
+              "min_p": null,
+              "max_p": null,
+              "mae_modelo": null,
+              "mae_nulo": null,
+              "dif_rel": null,
+              "t2_dif_rel_vs_gravado": null
+            },
+            "dossel_denso": {
+              "n": 22836,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 14.806571960449219,
+              "std_p": 2.015253782272339,
+              "min_p": 0.7940633893013,
+              "max_p": 22.232765197753906,
+              "mae_modelo": 6.635225296020508,
+              "mae_nulo": 15.523459434509277,
+              "dif_rel": 0.5725678722572538,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 177,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.6973042488098145,
+              "std_p": 5.477199077606201,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 22.44799041748047,
+              "mae_modelo": 5.712550640106201,
+              "mae_nulo": 8.409664154052734,
+              "dif_rel": 0.3207159601785948,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        }
+      }
+    },
+    "Q2": {
+      "fracao_por_classe_QUADRANTE_INTEIRO": {
+        "agua": 0.06933078703703703,
+        "solo_exposto": 0.00888287037037037,
+        "dossel_denso": 0.8982804012345679,
+        "dossel_esparso": 0.023505941358024692
+      },
+      "nota_fracao": "fraction over the whole quadrant via optico_e_regime; NOT the composition of the reserve",
+      "runs": {
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q2_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.740800027822843e-06,
+              "std_p": 6.317739575933956e-07,
+              "min_p": -3.7997849631210556e-06,
+              "max_p": -9.132464811045793e-07,
+              "mae_modelo": 4.632819652557373,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 1.0292589500241258e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.932383611347177e-06,
+              "std_p": 2.076922100968659e-06,
+              "min_p": -3.1057995784067316e-06,
+              "max_p": 2.5816631023189984e-05,
+              "mae_modelo": 4.519333839416504,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 1.0551050784423146e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.518433570861816,
+              "std_p": 4.2974653244018555,
+              "min_p": -0.07068082690238953,
+              "max_p": 33.31958770751953,
+              "mae_modelo": 6.990386962890625,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4636934554149646,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.2170432806015015,
+              "std_p": 2.855480194091797,
+              "min_p": -2.9325869945751037e-06,
+              "max_p": 19.299470901489258,
+              "mae_modelo": 4.660515308380127,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.09502321559886763,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed31": {
+          "arquivo": "amazonia_Q2_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.096513291391602e-07,
+              "std_p": 5.330678050086135e-07,
+              "min_p": -3.529127639012586e-07,
+              "max_p": 3.530462663547951e-06,
+              "mae_modelo": 4.632820129394531,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.7412032775609987e-06,
+              "std_p": 1.0976443718391238e-06,
+              "min_p": 1.1249198905716185e-08,
+              "max_p": 5.3786116041010246e-06,
+              "mae_modelo": 4.519333839416504,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 1.0551050784423146e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.441102981567383,
+              "std_p": 4.227197170257568,
+              "min_p": -0.014718027785420418,
+              "max_p": 29.76990509033203,
+              "mae_modelo": 6.982638835906982,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4642878962136876,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.2337126731872559,
+              "std_p": 3.106501817703247,
+              "min_p": -5.091281991553842e-07,
+              "max_p": 20.006946563720703,
+              "mae_modelo": 4.717098712921143,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.08403587533631739,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q2_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.461776244279463e-06,
+              "std_p": 1.6740115142965806e-06,
+              "min_p": -1.283683923247736e-05,
+              "max_p": -3.375309916009428e-06,
+              "mae_modelo": 4.632819175720215,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.00026385363889858127,
+              "std_p": 0.002353501506149769,
+              "min_p": -8.709293069841806e-06,
+              "max_p": 0.02360101230442524,
+              "mae_modelo": 4.51959228515625,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 5.729220575941768e-05,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.1813325881958,
+              "std_p": 4.255056858062744,
+              "min_p": -0.0027224428486078978,
+              "max_p": 32.018890380859375,
+              "mae_modelo": 6.960859298706055,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.465958834947251,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1733585596084595,
+              "std_p": 2.9241442680358887,
+              "min_p": -0.006822862662374973,
+              "max_p": 18.25409507751465,
+              "mae_modelo": 4.665943622589111,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.09396914796631799,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed123": {
+          "arquivo": "amazonia_Q2_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.195854100747965e-06,
+              "std_p": 8.460492608719505e-07,
+              "min_p": 3.3690844247757923e-06,
+              "max_p": 7.118188477761578e-06,
+              "mae_modelo": 4.632821083068848,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.577433431521058e-05,
+              "std_p": 0.00015691253065597266,
+              "min_p": -0.002230654004961252,
+              "max_p": 3.813095099758357e-05,
+              "mae_modelo": 4.519345283508301,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 2.6377626961057865e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.448328971862793,
+              "std_p": 4.19905948638916,
+              "min_p": -0.037550583481788635,
+              "max_p": 30.85588264465332,
+              "mae_modelo": 6.994578838348389,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.46337185229713745,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.3405715227127075,
+              "std_p": 3.096695899963379,
+              "min_p": 2.1873793230042793e-06,
+              "max_p": 20.3742733001709,
+              "mae_modelo": 4.729245185852051,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.08167727863885277,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed2024": {
+          "arquivo": "amazonia_Q2_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.432974608585937e-06,
+              "std_p": 2.513403842385742e-06,
+              "min_p": -1.36211451717827e-06,
+              "max_p": 8.228127626352943e-06,
+              "mae_modelo": 4.632821083068848,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0003615481546148658,
+              "std_p": 0.004089888650923967,
+              "min_p": -1.7945628769666655e-06,
+              "max_p": 0.05763266608119011,
+              "mae_modelo": 4.519623279571533,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 6.415038876929273e-05,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.622025489807129,
+              "std_p": 4.603466033935547,
+              "min_p": -0.00257431180216372,
+              "max_p": 33.223899841308594,
+              "mae_modelo": 7.1053924560546875,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4548701672372796,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.336751103401184,
+              "std_p": 3.029135227203369,
+              "min_p": -1.0507146726013161e-06,
+              "max_p": 19.68101692199707,
+              "mae_modelo": 4.7095513343811035,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.08550142193575484,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed7": {
+          "arquivo": "amazonia_Q2_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.271005183109082e-06,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 9.271006092603784e-06,
+              "mae_modelo": 4.632821083068848,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.271005183109082e-06,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 9.271006092603784e-06,
+              "mae_modelo": 4.519333839416504,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 1.0551050784423146e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.84901237487793,
+              "std_p": 3.424328327178955,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 25.315126419067383,
+              "mae_modelo": 6.99431848526001,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.46339182673717083,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.3354300260543823,
+              "std_p": 2.7712619304656982,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 16.51141357421875,
+              "mae_modelo": 4.486959457397461,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.12872421335202952,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed31": {
+          "arquivo": "amazonia_Q2_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1182188245584257e-05,
+              "std_p": 0.0,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.1182188245584257e-05,
+              "mae_modelo": 4.632821083068848,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1218285180802923e-05,
+              "std_p": 5.117800014886598e-07,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.8474020180292428e-05,
+              "mae_modelo": 4.519333839416504,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 1.0551050784423146e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.028885841369629,
+              "std_p": 3.7401928901672363,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 25.249162673950195,
+              "mae_modelo": 7.038936614990234,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4599686979306407,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.329073429107666,
+              "std_p": 3.019491195678711,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 18.030908584594727,
+              "mae_modelo": 4.507389068603516,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.12475720055784845,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q2_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.437657354283147e-06,
+              "std_p": 2.7357799581295694e-07,
+              "min_p": 8.960776540334336e-06,
+              "max_p": 1.1669691957649775e-05,
+              "mae_modelo": 4.632821083068848,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 2.0585179000482516e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0322076377633493e-05,
+              "std_p": 1.1027850632672198e-06,
+              "min_p": 9.031372428580653e-06,
+              "max_p": 1.4696943253511563e-05,
+              "mae_modelo": 4.5193328857421875,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 1.0551050784423146e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.786270141601562,
+              "std_p": 3.563554286956787,
+              "min_p": 1.1735490261344239e-05,
+              "max_p": 25.0416316986084,
+              "mae_modelo": 7.033731937408447,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4603680038151912,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1881163120269775,
+              "std_p": 2.7989256381988525,
+              "min_p": 1.0087106602441054e-05,
+              "max_p": 16.9896183013916,
+              "mae_modelo": 4.542553424835205,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.11792900154499056,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed123": {
+          "arquivo": "amazonia_Q2_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.467482383712195e-05,
+              "std_p": 3.637978807091713e-12,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 3.467482019914314e-05,
+              "mae_modelo": 4.632823944091797,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 8.234071600193007e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.467482383712195e-05,
+              "std_p": 3.637978807091713e-12,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 3.467482019914314e-05,
+              "mae_modelo": 4.519334316253662,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 2.1102101568846292e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.10583782196045,
+              "std_p": 3.7041046619415283,
+              "min_p": 5.426083589554764e-05,
+              "max_p": 25.79844093322754,
+              "mae_modelo": 7.03003454208374,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.46065167013024433,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.4003300666809082,
+              "std_p": 3.049238920211792,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 19.12618637084961,
+              "mae_modelo": 4.549501895904541,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.11657975053115416,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed2024": {
+          "arquivo": "amazonia_Q2_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "classes": {
+            "agua": {
+              "n": 904,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.045542248334641e-07,
+              "std_p": 0.0,
+              "min_p": -1.045542248334641e-07,
+              "max_p": -1.045542248334641e-07,
+              "mae_modelo": 4.632820129394531,
+              "mae_nulo": 4.632820129394531,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 202,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0455423193889146e-07,
+              "std_p": 7.105427357601002e-15,
+              "min_p": -1.045542248334641e-07,
+              "max_p": -1.045542248334641e-07,
+              "mae_modelo": 4.519333362579346,
+              "mae_nulo": 4.519333362579346,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.029009819030762,
+              "std_p": 3.8304622173309326,
+              "min_p": 1.724433241179213e-05,
+              "max_p": 26.099016189575195,
+              "mae_modelo": 7.083324909210205,
+              "mae_nulo": 13.03431224822998,
+              "dif_rel": 0.4565632022378397,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.4804614782333374,
+              "std_p": 3.0606749057769775,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 18.098079681396484,
+              "mae_modelo": 4.579836845397949,
+              "mae_nulo": 5.149872779846191,
+              "dif_rel": 0.11068932356524488,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        }
+      }
+    },
+    "Q3": {
+      "fracao_por_classe_QUADRANTE_INTEIRO": {
+        "agua": 0.1344506172839506,
+        "solo_exposto": 0.03815,
+        "dossel_denso": 0.683975462962963,
+        "dossel_esparso": 0.1434239197530864
+      },
+      "nota_fracao": "fraction over the whole quadrant via optico_e_regime; NOT the composition of the reserve",
+      "runs": {
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q3_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.9123740457871463e-06,
+              "std_p": 1.9430858628766146e-06,
+              "min_p": -3.285083266746369e-06,
+              "max_p": 4.387896115076728e-05,
+              "mae_modelo": 8.036954879760742,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 1.186611368994723e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.008947058580815792,
+              "std_p": 0.1346379518508911,
+              "min_p": -4.203944627079181e-06,
+              "max_p": 2.3387093544006348,
+              "mae_modelo": 7.1733078956604,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 0.0010122232680265671,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.340309143066406,
+              "std_p": 3.624552011489868,
+              "min_p": -0.20737002789974213,
+              "max_p": 23.172719955444336,
+              "mae_modelo": 4.95432710647583,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5683121199195854,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.1547720432281494,
+              "std_p": 4.484859466552734,
+              "min_p": -4.305823040340329e-06,
+              "max_p": 19.936391830444336,
+              "mae_modelo": 5.038097381591797,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.26946313887324536,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed31": {
+          "arquivo": "amazonia_Q3_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.9869678403192665e-06,
+              "std_p": 8.0292193160858e-05,
+              "min_p": -6.921261501702247e-07,
+              "max_p": 0.0019620771054178476,
+              "mae_modelo": 8.036959648132324,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 4.746445475978892e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0007691772188991308,
+              "std_p": 0.009117228910326958,
+              "min_p": -2.586290861472662e-07,
+              "max_p": 0.12078835070133209,
+              "mae_modelo": 7.166761875152588,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 9.874699774858176e-05,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.65748405456543,
+              "std_p": 3.7921738624572754,
+              "min_p": -0.0011877806391566992,
+              "max_p": 24.963197708129883,
+              "mae_modelo": 4.936556816101074,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5698605075846357,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.9493813514709473,
+              "std_p": 4.430798053741455,
+              "min_p": -0.002044687746092677,
+              "max_p": 20.02469253540039,
+              "mae_modelo": 5.012945652008057,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.27311020326885443,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q3_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 4.6138109610183164e-05,
+              "std_p": 0.0009297039941884577,
+              "min_p": -1.3761449736193754e-05,
+              "max_p": 0.022934691980481148,
+              "mae_modelo": 8.036985397338867,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 3.6784952438836415e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0032521637622267008,
+              "std_p": 0.033722735941410065,
+              "min_p": -0.00016175016935449094,
+              "max_p": 0.5515068769454956,
+              "mae_modelo": 7.168976306915283,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 0.0004077638828863268,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.491826057434082,
+              "std_p": 3.943882465362549,
+              "min_p": -5.58120973437326e-06,
+              "max_p": 22.493146896362305,
+              "mae_modelo": 4.842607021331787,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5780466823902781,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.7481701374053955,
+              "std_p": 4.185274600982666,
+              "min_p": -0.010200261138379574,
+              "max_p": 18.358369827270508,
+              "mae_modelo": 5.0565714836120605,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.2667843473613285,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed123": {
+          "arquivo": "amazonia_Q3_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.307667379383929e-06,
+              "std_p": 8.933695312407508e-07,
+              "min_p": 2.3680495360167697e-06,
+              "max_p": 7.236747933347942e-06,
+              "mae_modelo": 8.03696060180664,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 5.933056844973615e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0016134383622556925,
+              "std_p": 0.019175387918949127,
+              "min_p": -0.012086995877325535,
+              "max_p": 0.2555773854255676,
+              "mae_modelo": 7.167559623718262,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 0.00021007026407835082,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.455506324768066,
+              "std_p": 3.899993658065796,
+              "min_p": -0.38144543766975403,
+              "max_p": 24.38072395324707,
+              "mae_modelo": 4.845262050628662,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5778153403847772,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.085688591003418,
+              "std_p": 4.4589715003967285,
+              "min_p": 2.2074661956139607e-06,
+              "max_p": 19.832311630249023,
+              "mae_modelo": 4.921792984008789,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.2863275706438524,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed2024": {
+          "arquivo": "amazonia_Q3_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 8.925790666580724e-07,
+              "std_p": 1.0782924846353126e-06,
+              "min_p": -2.2990666366240475e-06,
+              "max_p": 4.336014626460383e-06,
+              "mae_modelo": 8.036956787109375,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 1.186611368994723e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0006836872780695558,
+              "std_p": 0.007329219952225685,
+              "min_p": -1.8565767732070526e-06,
+              "max_p": 0.11655063927173615,
+              "mae_modelo": 7.166567802429199,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 7.166476858168636e-05,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.434060096740723,
+              "std_p": 3.849344253540039,
+              "min_p": -0.23679949343204498,
+              "max_p": 26.009143829345703,
+              "mae_modelo": 4.877301216125488,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5750236556341293,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.1659443378448486,
+              "std_p": 4.327865123748779,
+              "min_p": -0.08745546638965607,
+              "max_p": 19.097061157226562,
+              "mae_modelo": 4.916030406951904,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.2871631588900263,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed7": {
+          "arquivo": "amazonia_Q3_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.271005183109082e-06,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 9.271006092603784e-06,
+              "mae_modelo": 8.036964416503906,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 1.0679502320952506e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.320986464445014e-06,
+              "std_p": 6.707584816467715e-07,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 2.019418025156483e-05,
+              "mae_modelo": 7.166061878204346,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 1.0646576576666496e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.893597602844238,
+              "std_p": 3.777974843978882,
+              "min_p": 9.270030204788782e-06,
+              "max_p": 18.151710510253906,
+              "mae_modelo": 4.856159210205078,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5768658326887085,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.1015279293060303,
+              "std_p": 4.575337886810303,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 17.456418991088867,
+              "mae_modelo": 4.586911201477051,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.3348862759902689,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed31": {
+          "arquivo": "amazonia_Q3_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1182187336089555e-05,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.1182188245584257e-05,
+              "mae_modelo": 8.036966323852539,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 1.3052725058941952e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1182187336089555e-05,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.1182188245584257e-05,
+              "mae_modelo": 7.1660637855529785,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 1.330822072083312e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.278098106384277,
+              "std_p": 3.7867324352264404,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 15.803926467895508,
+              "mae_modelo": 4.752429485321045,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5859041670728031,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.946665048599243,
+              "std_p": 4.536806106567383,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 17.464210510253906,
+              "mae_modelo": 4.686897277832031,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.32038804206497123,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q3_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.658589078753721e-06,
+              "std_p": 4.3113496417390706e-07,
+              "min_p": 9.244946340913884e-06,
+              "max_p": 1.355864242214011e-05,
+              "mae_modelo": 8.036964416503906,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 1.0679502320952506e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.044843429554021e-05,
+              "std_p": 1.3971392718303832e-06,
+              "min_p": 9.278589459427167e-06,
+              "max_p": 2.493787178536877e-05,
+              "mae_modelo": 7.166062831878662,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 1.197739864874981e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.068528175354004,
+              "std_p": 4.2660040855407715,
+              "min_p": 1.2881779184681363e-05,
+              "max_p": 16.507823944091797,
+              "mae_modelo": 4.639519214630127,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5957424345804446,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.0457358360290527,
+              "std_p": 4.768458366394043,
+              "min_p": 1.0181378456763923e-05,
+              "max_p": 18.116558074951172,
+              "mae_modelo": 4.468196392059326,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.3521002235725771,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed123": {
+          "arquivo": "amazonia_Q3_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.467482383712195e-05,
+              "std_p": 3.637978807091713e-12,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 3.467482019914314e-05,
+              "mae_modelo": 8.036989212036133,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 4.153139791481531e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.4734785003820434e-05,
+              "std_p": 1.0454285757077741e-06,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 5.2962448535254225e-05,
+              "mae_modelo": 7.166083812713623,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 4.125548423458267e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.557439804077148,
+              "std_p": 4.233331203460693,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 17.877017974853516,
+              "mae_modelo": 4.591006278991699,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.5999695366453963,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.339690923690796,
+              "std_p": 5.052086353302002,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 19.990947723388672,
+              "mae_modelo": 4.399476051330566,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.36206484676445505,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed2024": {
+          "arquivo": "amazonia_Q3_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "classes": {
+            "agua": {
+              "n": 608,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0455421772803675e-07,
+              "std_p": 7.105427357601002e-15,
+              "min_p": -1.045542248334641e-07,
+              "max_p": -1.045542248334641e-07,
+              "mae_modelo": 8.036955833435059,
+              "mae_nulo": 8.036955833435059,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 305,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.4639455514497968e-07,
+              "std_p": 7.414649303427723e-07,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 1.2865854841948021e-05,
+              "mae_modelo": 7.1660542488098145,
+              "mae_nulo": 7.1660542488098145,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 10.494372367858887,
+              "std_p": 4.20579195022583,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 17.747255325317383,
+              "mae_modelo": 4.531339168548584,
+              "mae_nulo": 11.476641654968262,
+              "dif_rel": 0.6051685410438028,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.4895145893096924,
+              "std_p": 5.046879768371582,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 18.92603874206543,
+              "mae_modelo": 4.1935648918151855,
+              "mae_nulo": 6.8964314460754395,
+              "dif_rel": 0.39192248562093335,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        }
+      }
+    },
+    "Q4": {
+      "fracao_por_classe_QUADRANTE_INTEIRO": {
+        "agua": 0.13252538580246914,
+        "solo_exposto": 0.027449614197530864,
+        "dossel_denso": 0.7646111111111111,
+        "dossel_esparso": 0.07541388888888889
+      },
+      "nota_fracao": "fraction over the whole quadrant via optico_e_regime; NOT the composition of the reserve",
+      "runs": {
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q4_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.3491986667067977e-06,
+              "std_p": 4.233146171372937e-07,
+              "min_p": -3.24054326483747e-06,
+              "max_p": -3.3099658480750804e-07,
+              "mae_modelo": 4.416879177093506,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 2.1591591802320342e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.014945156872272491,
+              "std_p": 0.16451235115528107,
+              "min_p": -3.7533507111220388e-06,
+              "max_p": 1.8467532396316528,
+              "mae_modelo": 4.549026966094971,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0032208222350727012,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.504497528076172,
+              "std_p": 3.2810752391815186,
+              "min_p": -0.014064772054553032,
+              "max_p": 29.236600875854492,
+              "mae_modelo": 6.0101165771484375,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.561755053743222,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.571521520614624,
+              "std_p": 4.086086750030518,
+              "min_p": -1.1528844879649114e-05,
+              "max_p": 21.340621948242188,
+              "mae_modelo": 4.915781497955322,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.24311698502575635,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed31": {
+          "arquivo": "amazonia_Q4_seed31_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.7859780377402785e-07,
+              "std_p": 5.395519337980659e-07,
+              "min_p": -3.096329805885034e-07,
+              "max_p": 2.448097120577586e-06,
+              "mae_modelo": 4.4168782234191895,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.010070349089801311,
+              "std_p": 0.11212312430143356,
+              "min_p": -7.510720934078563e-08,
+              "max_p": 1.2586205005645752,
+              "mae_modelo": 4.544491767883301,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.002220651140721896,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.70284652709961,
+              "std_p": 3.4624085426330566,
+              "min_p": -0.005016320385038853,
+              "max_p": 28.93164825439453,
+              "mae_modelo": 5.972951412200928,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5644650587000265,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.6933958530426025,
+              "std_p": 4.382227420806885,
+              "min_p": -0.037598639726638794,
+              "max_p": 24.532909393310547,
+              "mae_modelo": 4.8489580154418945,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.2534057985006594,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q4_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0749280590971466e-05,
+              "std_p": 1.7120407846960006e-06,
+              "min_p": -1.3398406736087054e-05,
+              "max_p": -2.6665902623790316e-06,
+              "mae_modelo": 4.416883945465088,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 1.2954955081392204e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.010046430863440037,
+              "std_p": 0.11071909219026566,
+              "min_p": -0.0054426901042461395,
+              "max_p": 1.2427783012390137,
+              "mae_modelo": 4.544375896453857,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0021950974054756292,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.750459671020508,
+              "std_p": 3.4578912258148193,
+              "min_p": -7.4048984970431775e-06,
+              "max_p": 26.909379959106445,
+              "mae_modelo": 5.956594467163086,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5656577724198052,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.7275290489196777,
+              "std_p": 4.306452751159668,
+              "min_p": -0.014943758025765419,
+              "max_p": 22.17966079711914,
+              "mae_modelo": 4.806280136108398,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.25997691277741874,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed123": {
+          "arquivo": "amazonia_Q4_seed123_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 5.7965708037954755e-06,
+              "std_p": 5.658430382027291e-07,
+              "min_p": 2.9914708647993393e-06,
+              "max_p": 6.844177278253483e-06,
+              "mae_modelo": 4.41687536239624,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 6.477477540696102e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.015874339267611504,
+              "std_p": 0.17671363055706024,
+              "min_p": 2.5441554498684127e-06,
+              "max_p": 1.9836742877960205,
+              "mae_modelo": 4.550292491912842,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.003499915294099832,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 13.023534774780273,
+              "std_p": 3.606602191925049,
+              "min_p": -0.023967904970049858,
+              "max_p": 29.14950942993164,
+              "mae_modelo": 5.906982421875,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5692753774765247,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.7627711296081543,
+              "std_p": 4.318573951721191,
+              "min_p": -0.0020545220468193293,
+              "max_p": 22.199604034423828,
+              "mae_modelo": 4.792883396148682,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.26203960920437624,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "gatv2_seed2024": {
+          "arquivo": "amazonia_Q4_seed2024_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.4927207985238056e-06,
+              "std_p": 6.742315008523292e-07,
+              "min_p": -1.3278076949063689e-06,
+              "max_p": 3.6313169857749017e-06,
+              "mae_modelo": 4.416877269744873,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 2.1591591802320342e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 0.0075395614840090275,
+              "std_p": 0.08003248274326324,
+              "min_p": -3.9407864278473426e-06,
+              "max_p": 0.897644579410553,
+              "mae_modelo": 4.5412468910217285,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0015050413944221138,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.654902458190918,
+              "std_p": 3.4197304248809814,
+              "min_p": -1.748517206578981e-07,
+              "max_p": 27.413808822631836,
+              "mae_modelo": 5.979455471038818,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5639907965323508,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.5944395065307617,
+              "std_p": 4.069658279418945,
+              "min_p": -4.356430963525781e-06,
+              "max_p": 22.01625633239746,
+              "mae_modelo": 4.945833683013916,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.23848984925025996,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed7": {
+          "arquivo": "amazonia_Q4_seed7_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.271005183109082e-06,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 9.271006092603784e-06,
+              "mae_modelo": 4.416873931884766,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 9.716216311044154e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.303573278884869e-06,
+              "std_p": 3.626780937793228e-07,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 1.3342189049581066e-05,
+              "mae_modelo": 4.534422397613525,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 11.954032897949219,
+              "std_p": 2.865114688873291,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 21.366422653198242,
+              "mae_modelo": 6.138710021972656,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.55237829264507,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.66581130027771,
+              "std_p": 4.048418998718262,
+              "min_p": 9.271006092603784e-06,
+              "max_p": 16.966638565063477,
+              "mae_modelo": 4.638558387756348,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.28580103507053806,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed31": {
+          "arquivo": "amazonia_Q4_seed31_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1182187336089555e-05,
+              "std_p": 9.094947017729282e-13,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.1182188245584257e-05,
+              "mae_modelo": 4.416872978210449,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 1.1875375491276187e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.1182186426594853e-05,
+              "std_p": 1.8189894035458565e-12,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 1.1182188245584257e-05,
+              "mae_modelo": 4.534422397613525,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 11.957066535949707,
+              "std_p": 2.9542086124420166,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 18.399398803710938,
+              "mae_modelo": 6.113643646240234,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5542060795681182,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.837242603302002,
+              "std_p": 4.403899192810059,
+              "min_p": 1.1182188245584257e-05,
+              "max_p": 17.395448684692383,
+              "mae_modelo": 4.45859432220459,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.3135101072859107,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q4_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 9.586067790223751e-06,
+              "std_p": 2.2592416826228146e-07,
+              "min_p": 9.131166734732687e-06,
+              "max_p": 1.1506674127303995e-05,
+              "mae_modelo": 4.416873931884766,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 9.716216311044154e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0155974450754002e-05,
+              "std_p": 8.467083603136416e-07,
+              "min_p": 9.0245739556849e-06,
+              "max_p": 1.6003010387066752e-05,
+              "mae_modelo": 4.534422397613525,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 11.739680290222168,
+              "std_p": 2.842060089111328,
+              "min_p": 1.2452795999706723e-05,
+              "max_p": 18.672958374023438,
+              "mae_modelo": 6.179969310760498,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5493697528662959,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.7705512046813965,
+              "std_p": 4.435041427612305,
+              "min_p": 9.77209765551379e-06,
+              "max_p": 18.23143196105957,
+              "mae_modelo": 4.444773197174072,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.3156381462941102,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed123": {
+          "arquivo": "amazonia_Q4_seed123_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.467482383712195e-05,
+              "std_p": 3.637978807091713e-12,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 3.467482019914314e-05,
+              "mae_modelo": 4.416862487792969,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 3.562612647382856e-06,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 3.467483111307956e-05,
+              "std_p": 1.0913936421275139e-11,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 3.467482019914314e-05,
+              "mae_modelo": 4.534421920776367,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 1.0515940430562561e-07,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 12.161049842834473,
+              "std_p": 2.989241600036621,
+              "min_p": 3.4877397411037236e-05,
+              "max_p": 18.9711856842041,
+              "mae_modelo": 6.078761577606201,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5567496059868853,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.855672597885132,
+              "std_p": 4.497397422790527,
+              "min_p": 3.467482019914314e-05,
+              "max_p": 18.808271408081055,
+              "mae_modelo": 4.566952705383301,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.29682616399181794,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        },
+        "mlp_seed2024": {
+          "arquivo": "amazonia_Q4_seed2024_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 49896,
+          "classes": {
+            "agua": {
+              "n": 644,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.045542248334641e-07,
+              "std_p": 0.0,
+              "min_p": -1.045542248334641e-07,
+              "max_p": -1.045542248334641e-07,
+              "mae_modelo": 4.4168782234191895,
+              "mae_nulo": 4.4168782234191895,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "solo_exposto": {
+              "n": 125,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 1.0455424614974618e-07,
+              "std_p": 2.1316282072803006e-14,
+              "min_p": -1.045542248334641e-07,
+              "max_p": -1.045542248334641e-07,
+              "mae_modelo": 4.534422397613525,
+              "mae_nulo": 4.534422397613525,
+              "dif_rel": 0.0,
+              "nula": true,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_denso": {
+              "n": 48293,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 11.902420043945312,
+              "std_p": 2.7870283126831055,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 19.10207748413086,
+              "mae_modelo": 6.1622185707092285,
+              "mae_nulo": 13.714057922363281,
+              "dif_rel": 0.5506640991605699,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            },
+            "dossel_esparso": {
+              "n": 834,
+              "avaliada": true,
+              "motivo": null,
+              "mean_abs_p": 2.936300039291382,
+              "std_p": 4.34286642074585,
+              "min_p": -1.045542248334641e-07,
+              "max_p": 17.897916793823242,
+              "mae_modelo": 4.475384712219238,
+              "mae_nulo": 6.494770526885986,
+              "dif_rel": 0.3109248904649095,
+              "nula": false,
+              "t2_dif_rel_vs_gravado": 0.0
+            }
+          },
+          "classes_so_no_gravado": {}
+        }
+      }
+    }
+  },
+  "veredito": {
+    "agua": {
+      "veredito": "NULA",
+      "celulas_nula": [
+        "Q2/gatv2_seed123",
+        "Q2/gatv2_seed2024",
+        "Q2/gatv2_seed31",
+        "Q2/gatv2_seed42",
+        "Q2/gatv2_seed7",
+        "Q2/mlp_seed123",
+        "Q2/mlp_seed2024",
+        "Q2/mlp_seed31",
+        "Q2/mlp_seed42",
+        "Q2/mlp_seed7",
+        "Q3/gatv2_seed123",
+        "Q3/gatv2_seed2024",
+        "Q3/gatv2_seed31",
+        "Q3/gatv2_seed42",
+        "Q3/gatv2_seed7",
+        "Q3/mlp_seed123",
+        "Q3/mlp_seed2024",
+        "Q3/mlp_seed31",
+        "Q3/mlp_seed42",
+        "Q3/mlp_seed7",
+        "Q4/gatv2_seed123",
+        "Q4/gatv2_seed2024",
+        "Q4/gatv2_seed31",
+        "Q4/gatv2_seed42",
+        "Q4/gatv2_seed7",
+        "Q4/mlp_seed123",
+        "Q4/mlp_seed2024",
+        "Q4/mlp_seed31",
+        "Q4/mlp_seed42",
+        "Q4/mlp_seed7"
+      ],
+      "celulas_nao_nula": [],
+      "n_celulas_avaliadas": 30,
+      "unanime": true
+    },
+    "solo_exposto": {
+      "veredito": "MISTA",
+      "celulas_nula": [
+        "Q2/gatv2_seed123",
+        "Q2/gatv2_seed2024",
+        "Q2/gatv2_seed31",
+        "Q2/gatv2_seed42",
+        "Q2/gatv2_seed7",
+        "Q2/mlp_seed123",
+        "Q2/mlp_seed2024",
+        "Q2/mlp_seed31",
+        "Q2/mlp_seed42",
+        "Q2/mlp_seed7",
+        "Q3/gatv2_seed123",
+        "Q3/gatv2_seed2024",
+        "Q3/gatv2_seed31",
+        "Q3/gatv2_seed42",
+        "Q3/mlp_seed123",
+        "Q3/mlp_seed2024",
+        "Q3/mlp_seed31",
+        "Q3/mlp_seed42",
+        "Q3/mlp_seed7",
+        "Q4/mlp_seed123",
+        "Q4/mlp_seed2024",
+        "Q4/mlp_seed31",
+        "Q4/mlp_seed42",
+        "Q4/mlp_seed7"
+      ],
+      "celulas_nao_nula": [
+        "Q3/gatv2_seed7",
+        "Q4/gatv2_seed123",
+        "Q4/gatv2_seed2024",
+        "Q4/gatv2_seed31",
+        "Q4/gatv2_seed42",
+        "Q4/gatv2_seed7"
+      ],
+      "n_celulas_avaliadas": 30,
+      "unanime": false
+    },
+    "dossel_denso": {
+      "veredito": "NAO_NULA",
+      "celulas_nula": [],
+      "celulas_nao_nula": [
+        "Q1/gatv2_seed123",
+        "Q1/gatv2_seed2024",
+        "Q1/gatv2_seed31",
+        "Q1/gatv2_seed42",
+        "Q1/gatv2_seed7",
+        "Q1/mlp_seed123",
+        "Q1/mlp_seed2024",
+        "Q1/mlp_seed31",
+        "Q1/mlp_seed42",
+        "Q1/mlp_seed7",
+        "Q2/gatv2_seed123",
+        "Q2/gatv2_seed2024",
+        "Q2/gatv2_seed31",
+        "Q2/gatv2_seed42",
+        "Q2/gatv2_seed7",
+        "Q2/mlp_seed123",
+        "Q2/mlp_seed2024",
+        "Q2/mlp_seed31",
+        "Q2/mlp_seed42",
+        "Q2/mlp_seed7",
+        "Q3/gatv2_seed123",
+        "Q3/gatv2_seed2024",
+        "Q3/gatv2_seed31",
+        "Q3/gatv2_seed42",
+        "Q3/gatv2_seed7",
+        "Q3/mlp_seed123",
+        "Q3/mlp_seed2024",
+        "Q3/mlp_seed31",
+        "Q3/mlp_seed42",
+        "Q3/mlp_seed7",
+        "Q4/gatv2_seed123",
+        "Q4/gatv2_seed2024",
+        "Q4/gatv2_seed31",
+        "Q4/gatv2_seed42",
+        "Q4/gatv2_seed7",
+        "Q4/mlp_seed123",
+        "Q4/mlp_seed2024",
+        "Q4/mlp_seed31",
+        "Q4/mlp_seed42",
+        "Q4/mlp_seed7"
+      ],
+      "n_celulas_avaliadas": 40,
+      "unanime": true
+    },
+    "dossel_esparso": {
+      "veredito": "NAO_NULA",
+      "celulas_nula": [],
+      "celulas_nao_nula": [
+        "Q1/gatv2_seed123",
+        "Q1/gatv2_seed2024",
+        "Q1/gatv2_seed31",
+        "Q1/gatv2_seed42",
+        "Q1/gatv2_seed7",
+        "Q1/mlp_seed123",
+        "Q1/mlp_seed2024",
+        "Q1/mlp_seed31",
+        "Q1/mlp_seed42",
+        "Q1/mlp_seed7",
+        "Q2/gatv2_seed123",
+        "Q2/gatv2_seed2024",
+        "Q2/gatv2_seed31",
+        "Q2/gatv2_seed42",
+        "Q2/gatv2_seed7",
+        "Q2/mlp_seed123",
+        "Q2/mlp_seed2024",
+        "Q2/mlp_seed31",
+        "Q2/mlp_seed42",
+        "Q2/mlp_seed7",
+        "Q3/gatv2_seed123",
+        "Q3/gatv2_seed2024",
+        "Q3/gatv2_seed31",
+        "Q3/gatv2_seed42",
+        "Q3/gatv2_seed7",
+        "Q3/mlp_seed123",
+        "Q3/mlp_seed2024",
+        "Q3/mlp_seed31",
+        "Q3/mlp_seed42",
+        "Q3/mlp_seed7",
+        "Q4/gatv2_seed123",
+        "Q4/gatv2_seed2024",
+        "Q4/gatv2_seed31",
+        "Q4/gatv2_seed42",
+        "Q4/gatv2_seed7",
+        "Q4/mlp_seed123",
+        "Q4/mlp_seed2024",
+        "Q4/mlp_seed31",
+        "Q4/mlp_seed42",
+        "Q4/mlp_seed7"
+      ],
+      "n_celulas_avaliadas": 40,
+      "unanime": true
+    }
+  },
+  "consequencia_paper": "A class with verdict NULA has an MAE equal to that of the null predictor within tolerance in every cell: the number measures |y|, not the model. A MISTA class is reported with the label MISTA and the measured upper bound of dif_rel (never as NULA without qualification). This artifact does NOT support 'the network outputs exactly zero' (C14). In the ACDSA paper the NULA/MISTA classes are a non-diagnostic population with this artifact as source; the decomposition by regime cites only the NAO_NULA classes. No attribution of mechanism to the regime gate (refuted by the run records: ablacao.porta_regime = False)."
+}

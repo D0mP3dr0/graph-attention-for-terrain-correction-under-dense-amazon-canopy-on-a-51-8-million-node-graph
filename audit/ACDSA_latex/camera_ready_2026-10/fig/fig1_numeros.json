@@ -1,0 +1,97 @@
+{
+  "figura": "fig1",
+  "fontes": [
+    {
+      "caminho": "auditar_tradeoff_suavidade_x1.json",
+      "sha256": "366a2d5a4e61de98"
+    },
+    {
+      "caminho": "auditar_admissibilidade_exata.json",
+      "sha256": "7ae55630f738ec9e"
+    }
+  ],
+  "numeros": {
+    "fontes": [
+      "auditar_tradeoff_suavidade_x1.json",
+      "auditar_admissibilidade_exata.json"
+    ],
+    "pontos": {
+      "gatv2_0.0": {
+        "skill_media": 0.27488865102393545,
+        "skill_ic95": [
+          0.26797626327135116,
+          0.28180103877651974
+        ],
+        "viol_1m_por_semente": 0.0,
+        "viol_10cm_por_semente": 134.6
+      },
+      "gatv2_0.25": {
+        "skill_media": 0.2673916820037013,
+        "skill_ic95": [
+          0.2608912115376871,
+          0.2738921524697155
+        ],
+        "viol_1m_por_semente": 0.2,
+        "viol_10cm_por_semente": 358.0
+      },
+      "gatv2_0.35": {
+        "skill_media": 0.2637525543241753,
+        "skill_ic95": [
+          0.2579888136350448,
+          0.2695162950133059
+        ],
+        "viol_1m_por_semente": 0.2,
+        "viol_10cm_por_semente": 286.0
+      },
+      "gatv2_0.5": {
+        "skill_media": 0.2579520719871786,
+        "skill_ic95": [
+          0.2535093238537058,
+          0.26239482012065146
+        ],
+        "viol_1m_por_semente": 0.4,
+        "viol_10cm_por_semente": 313.0
+      },
+      "mlp_0.0": {
+        "skill_media": 0.27665322710553025,
+        "skill_ic95": [
+          0.2707931561744126,
+          0.28251329803664793
+        ],
+        "viol_1m_por_semente": 0.0,
+        "viol_10cm_por_semente": 0.0
+      },
+      "mlp_0.25": {
+        "skill_media": 0.26986505173456354,
+        "skill_ic95": [
+          0.2658908857300714,
+          0.2738392177390557
+        ],
+        "viol_1m_por_semente": 0.0,
+        "viol_10cm_por_semente": 0.0
+      },
+      "mlp_0.35": {
+        "skill_media": 0.262740562691612,
+        "skill_ic95": [
+          0.25710458855860546,
+          0.26837653682461854
+        ],
+        "viol_1m_por_semente": 0.0,
+        "viol_10cm_por_semente": 0.0
+      },
+      "mlp_0.5": {
+        "skill_media": 0.252702408172523,
+        "skill_ic95": [
+          0.24562523181603693,
+          0.25977958452900907
+        ],
+        "viol_1m_por_semente": 0.0,
+        "viol_10cm_por_semente": 0.0
+      }
+    },
+    "_pagina_in": {
+      "largura": 3.5,
+      "altura": 2.086
+    }
+  }
+}

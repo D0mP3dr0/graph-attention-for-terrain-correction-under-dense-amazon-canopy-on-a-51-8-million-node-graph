@@ -1,0 +1,655 @@
+{
+  "_proveniencia": {
+    "script": "auditar_regime_congelado.py",
+    "sha256_script": "db912f533757b36bcf1a183cd8be1ca7c4dca0122b4bf47dd0d4ccf438d4f13f",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-09-03T00:02",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "regime.py",
+      "sha256": "b7e68338e02c5e4c602f68def091e1e63f0842963d1b4f594f37091156423566",
+      "bytes": 4466,
+      "mtime": "2026-07-29 13:17"
+    },
+    {
+      "caminho": "vetor_v23.py",
+      "sha256": "743e6e3a76580d5362b6c21e2c623fba76f8b2b305563845a6bcef78348f1985",
+      "bytes": 52870,
+      "mtime": "2026-08-13 19:47"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035.json",
+      "sha256": "e70c0d3bf5b7eaeb9760fbfe02811de9e7cb8541bb95524dc20879a6faa2ca84",
+      "bytes": 3661844,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "d90d87682690e87c812b5edc8b98dbf2fb9f8df70632bca98faae4055b74ea6f",
+      "bytes": 550386,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "7289af2d8c3f91a5531062261635db058eb1675cec5aa2c34f22fec8184dffa5",
+      "bytes": 550467,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q2_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "a5b284e5abe313e7c3fdbc8127f356038a8d7e6306d53feb8cbc8daf19f52ee0",
+      "bytes": 549041,
+      "mtime": "2026-08-11 19:20"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "9551d8813fd6b6f353553cb79196ac9fcc7dad263a91a5b8f187a768eb59f66a",
+      "bytes": 664546,
+      "mtime": "2026-08-10 08:57"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "74aaf1a34b47a5e1838dbee663ce200c95258fb00f61eb208b9f78a7bd3c1410",
+      "bytes": 660918,
+      "mtime": "2026-08-10 09:23"
+    },
+    {
+      "caminho": "predicoes_b2/amazonia_Q3_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+      "sha256": "779ec8187936b5718d12c54023a7654f5381cb5819e48d1dc9e55b506391484d",
+      "bytes": 664290,
+      "mtime": "2026-08-11 19:20"
+    }
+  ],
+  "criterio": {
+    "H1": "p bitwise identical between runs on the class nodes -> deterministic",
+    "H2": "p differs but the aggregate MAE coincides between the runs of the pair (rel dif < 0.001) -> aggregation coincidence; tolerance declared on 31/08 (v2), before the re-run. H2 does NOT conclude non-diagnosticity.",
+    "SUPRIMIDO_post_hoc": "razao_resposta_vs_dossel_denso < 0.01 in every pair -> correction effectively cancelled in the class. THRESHOLD DEFINED AFTER THE FIRST RUN (30/08), with the data on screen; descriptive, NOT pre-registered. The citable sentence comes from auditar_predicao_nula (S6), not from here.",
+    "T1": "dossel_denso MUST vary across seeds, otherwise ABORT",
+    "T2": "recomputed MAE matches the recorded II_por_regime (rel tol 1e-3); the comparison must exist in both directions: a recomputed class with no match in the record ABORTS (C1); a recorded class that vanished from the recompute ABORTS, below the floor it is recorded (C16)",
+    "residuo": "no criterion closed -> INDETERMINADO (judge case by case)",
+    "tiers_por_quadrante": [
+      "H1",
+      "H2",
+      "SUPRIMIDO_POST_HOC",
+      "INDETERMINADO",
+      "SEM_POPULACAO_EM_ALGUM_PAR",
+      "SEM_MAE_EM_ALGUM_RUN"
+    ],
+    "veredito_global": "NAO-DIAGNOSTICA_PRE_REGISTRADO if H1 in every quadrant; NAO-DIAGNOSTICA_POR_TIER_POST_HOC if each quadrant has H1 or SUPRIMIDO_POST_HOC (and not all H1); otherwise VER_POR_QUADRANTE. Computed on `tiers`, never on `texto` (C12).",
+    "populacao": "amazonia ('Q2', 'Q3'), split reserva_final, combos (('gatv2', 42), ('gatv2', 7), ('mlp', 42))"
+  },
+  "quadrantes": {
+    "Q2": {
+      "diagnostico_regime": {
+        "fracao_por_classe": {
+          "agua": 0.06933078703703703,
+          "solo_exposto": 0.00888287037037037,
+          "dossel_denso": 0.8982804012345679,
+          "dossel_esparso": 0.023505941358024692
+        },
+        "confianca_media": 0.9815370440483093
+      },
+      "runs": {
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q2_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "mae_por_classe": {
+            "agua": {
+              "n": 904,
+              "mae": 4.632819175720215
+            },
+            "solo_exposto": {
+              "n": 202,
+              "mae": 4.51959228515625
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "mae": 6.960859298706055
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "mae": 4.665943622589111
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 4.632819175720215,
+              "gravado": 4.632819175720215,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 4.51959228515625,
+              "gravado": 4.51959228515625,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 6.960859298706055,
+              "gravado": 6.960859298706055,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 4.665943622589111,
+              "gravado": 4.665943622589111,
+              "dif_rel": 0.0
+            }
+          }
+        },
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q2_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "mae_por_classe": {
+            "agua": {
+              "n": 904,
+              "mae": 4.632819652557373
+            },
+            "solo_exposto": {
+              "n": 202,
+              "mae": 4.519333839416504
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "mae": 6.990386962890625
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "mae": 4.660515308380127
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 4.632819652557373,
+              "gravado": 4.632819652557373,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 4.519333839416504,
+              "gravado": 4.519333839416504,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 6.990386962890625,
+              "gravado": 6.990386962890625,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 4.660515308380127,
+              "gravado": 4.660515308380127,
+              "dif_rel": 0.0
+            }
+          }
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q2_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 38029,
+          "mae_por_classe": {
+            "agua": {
+              "n": 904,
+              "mae": 4.632821083068848
+            },
+            "solo_exposto": {
+              "n": 202,
+              "mae": 4.5193328857421875
+            },
+            "dossel_denso": {
+              "n": 36585,
+              "mae": 7.033731937408447
+            },
+            "dossel_esparso": {
+              "n": 338,
+              "mae": 4.542553424835205
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 4.632821083068848,
+              "gravado": 4.632821083068848,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 4.5193328857421875,
+              "gravado": 4.5193328857421875,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 7.033731937408447,
+              "gravado": 7.033731937408447,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 4.542553424835205,
+              "gravado": 4.542553424835205,
+              "dif_rel": 0.0
+            }
+          }
+        }
+      },
+      "pares": {
+        "semente_gatv2_42_vs_7": {
+          "n_comum": 38029,
+          "agua": {
+            "n": 904,
+            "max_dp_m": 1.0265955097565893e-05,
+            "mean_dp_m": 6.720975761709269e-06,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.224270043046912e-05,
+            "mae_run_a": 4.632819175720215,
+            "mae_run_b": 4.632819652557373,
+            "dif_rel_mae_entre_runs": 1.0292591618989666e-07
+          },
+          "solo_exposto": {
+            "n": 202,
+            "max_dp_m": 0.023602040484547615,
+            "mean_dp_m": 0.0002623355539981276,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.00047786150608634807,
+            "mae_run_a": 4.51959228515625,
+            "mae_run_b": 4.519333839416504,
+            "dif_rel_mae_entre_runs": 5.718341908736107e-05
+          },
+          "dossel_denso": {
+            "n": 36585,
+            "max_dp_m": 6.915538787841797,
+            "mean_dp_m": 0.5489782094955444,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.0,
+            "mae_run_a": 6.960859298706055,
+            "mae_run_b": 6.990386962890625,
+            "dif_rel_mae_entre_runs": 0.00424195676388103
+          },
+          "dossel_esparso": {
+            "n": 338,
+            "max_dp_m": 5.946073055267334,
+            "mean_dp_m": 0.3533562123775482,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.6436616358639206,
+            "mae_run_a": 4.665943622589111,
+            "mae_run_b": 4.660515308380127,
+            "dif_rel_mae_entre_runs": 0.0011633904410469982
+          }
+        },
+        "familia_gatv2_vs_mlp_seed42": {
+          "n_comum": 38029,
+          "agua": {
+            "n": 904,
+            "max_dp_m": 2.2774005628889427e-05,
+            "mean_dp_m": 1.8899432689067908e-05,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.66441509916131e-05,
+            "mae_run_a": 4.632819175720215,
+            "mae_run_b": 4.632821083068848,
+            "dif_rel_mae_entre_runs": 4.1170366475958666e-07
+          },
+          "solo_exposto": {
+            "n": 202,
+            "max_dp_m": 0.023589950054883957,
+            "mean_dp_m": 0.00027373817283660173,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.0002410728171484276,
+            "mae_run_a": 4.51959228515625,
+            "mae_run_b": 4.5193328857421875,
+            "dif_rel_mae_entre_runs": 5.73944280138827e-05
+          },
+          "dossel_denso": {
+            "n": 36585,
+            "max_dp_m": 10.696927070617676,
+            "mean_dp_m": 1.1354999542236328,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.0,
+            "mae_run_a": 6.960859298706055,
+            "mae_run_b": 7.033731937408447,
+            "dif_rel_mae_entre_runs": 0.010468914192237557
+          },
+          "dossel_esparso": {
+            "n": 338,
+            "max_dp_m": 12.259422302246094,
+            "mean_dp_m": 0.7024755477905273,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.6186486799735944,
+            "mae_run_a": 4.665943622589111,
+            "mae_run_b": 4.542553424835205,
+            "dif_rel_mae_entre_runs": 0.02644485397477597
+          }
+        }
+      },
+      "veredito_quadrante": {
+        "agua": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        },
+        "solo_exposto": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        }
+      }
+    },
+    "Q3": {
+      "diagnostico_regime": {
+        "fracao_por_classe": {
+          "agua": 0.1344506172839506,
+          "solo_exposto": 0.03815,
+          "dossel_denso": 0.683975462962963,
+          "dossel_esparso": 0.1434239197530864
+        },
+        "confianca_media": 0.9291878938674927
+      },
+      "runs": {
+        "gatv2_seed42": {
+          "arquivo": "amazonia_Q3_seed42_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "mae_por_classe": {
+            "agua": {
+              "n": 608,
+              "mae": 8.036985397338867
+            },
+            "solo_exposto": {
+              "n": 305,
+              "mae": 7.168976306915283
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "mae": 4.842607021331787
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "mae": 5.0565714836120605
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 8.036985397338867,
+              "gravado": 8.036985397338867,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 7.168976306915283,
+              "gravado": 7.168976306915283,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 4.842607021331787,
+              "gravado": 4.842607021331787,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 5.0565714836120605,
+              "gravado": 5.0565714836120605,
+              "dif_rel": 0.0
+            }
+          }
+        },
+        "gatv2_seed7": {
+          "arquivo": "amazonia_Q3_seed7_gatv2_2_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "mae_por_classe": {
+            "agua": {
+              "n": 608,
+              "mae": 8.036954879760742
+            },
+            "solo_exposto": {
+              "n": 305,
+              "mae": 7.1733078956604
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "mae": 4.95432710647583
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "mae": 5.038097381591797
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 8.036954879760742,
+              "gravado": 8.036954879760742,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 7.1733078956604,
+              "gravado": 7.1733078956604,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 4.95432710647583,
+              "gravado": 4.95432710647583,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 5.038097381591797,
+              "gravado": 5.038097381591797,
+              "dif_rel": 0.0
+            }
+          }
+        },
+        "mlp_seed42": {
+          "arquivo": "amazonia_Q3_seed42_mlp_semobs_v23_ampliacao_b4s035_reserva_final.npz",
+          "n_nos": 46896,
+          "mae_por_classe": {
+            "agua": {
+              "n": 608,
+              "mae": 8.036964416503906
+            },
+            "solo_exposto": {
+              "n": 305,
+              "mae": 7.166062831878662
+            },
+            "dossel_denso": {
+              "n": 43466,
+              "mae": 4.639519214630127
+            },
+            "dossel_esparso": {
+              "n": 2517,
+              "mae": 4.468196392059326
+            }
+          },
+          "classes_abaixo_do_piso": {},
+          "classes_so_no_gravado": {},
+          "t2_sanidade": {
+            "agua": {
+              "recomputado": 8.036964416503906,
+              "gravado": 8.036964416503906,
+              "dif_rel": 0.0
+            },
+            "solo_exposto": {
+              "recomputado": 7.166062831878662,
+              "gravado": 7.166062831878662,
+              "dif_rel": 0.0
+            },
+            "dossel_denso": {
+              "recomputado": 4.639519214630127,
+              "gravado": 4.639519214630127,
+              "dif_rel": 0.0
+            },
+            "dossel_esparso": {
+              "recomputado": 4.468196392059326,
+              "gravado": 4.468196392059326,
+              "dif_rel": 0.0
+            }
+          }
+        }
+      },
+      "pares": {
+        "semente_gatv2_42_vs_7": {
+          "n_comum": 46896,
+          "agua": {
+            "n": 608,
+            "max_dp_m": 0.022935744374990463,
+            "mean_dp_m": 4.437353345565498e-05,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 6.364883682647094e-05,
+            "mae_run_a": 8.036985397338867,
+            "mae_run_b": 8.036954879760742,
+            "dif_rel_mae_entre_runs": 3.797142413012807e-06
+          },
+          "solo_exposto": {
+            "n": 305,
+            "max_dp_m": 1.7872024774551392,
+            "mean_dp_m": 0.00798384752124548,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.011451930205986732,
+            "mae_run_a": 7.168976306915283,
+            "mae_run_b": 7.1733078956604,
+            "dif_rel_mae_entre_runs": 0.0006042130088976419
+          },
+          "dossel_denso": {
+            "n": 43466,
+            "max_dp_m": 10.64411735534668,
+            "mean_dp_m": 0.6971617341041565,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.0,
+            "mae_run_a": 4.842607021331787,
+            "mae_run_b": 4.95432710647583,
+            "dif_rel_mae_entre_runs": 0.023070235650325045
+          },
+          "dossel_esparso": {
+            "n": 2517,
+            "max_dp_m": 7.410329818725586,
+            "mean_dp_m": 0.602287769317627,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.8639139812966911,
+            "mae_run_a": 5.0565714836120605,
+            "mae_run_b": 5.038097381591797,
+            "dif_rel_mae_entre_runs": 0.003653483804221248
+          }
+        },
+        "familia_gatv2_vs_mlp_seed42": {
+          "n_comum": 46896,
+          "agua": {
+            "n": 608,
+            "max_dp_m": 0.02292466349899769,
+            "mean_dp_m": 5.576371040660888e-05,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 4.323555072715306e-05,
+            "mae_run_a": 8.036985397338867,
+            "mae_run_b": 8.036964416503906,
+            "dif_rel_mae_entre_runs": 2.6105354089463047e-06
+          },
+          "solo_exposto": {
+            "n": 305,
+            "max_dp_m": 0.5514819622039795,
+            "mean_dp_m": 0.00326174171641469,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 0.0025289421814048644,
+            "mae_run_a": 7.168976306915283,
+            "mae_run_b": 7.166062831878662,
+            "dif_rel_mae_entre_runs": 0.0004064004276050849
+          },
+          "dossel_denso": {
+            "n": 43466,
+            "max_dp_m": 14.018166542053223,
+            "mean_dp_m": 1.2897652387619019,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.0,
+            "mae_run_a": 4.842607021331787,
+            "mae_run_b": 4.639519214630127,
+            "dif_rel_mae_entre_runs": 0.04193770128508344
+          },
+          "dossel_esparso": {
+            "n": 2517,
+            "max_dp_m": 12.926429748535156,
+            "mean_dp_m": 1.3421046733856201,
+            "frac_identica_bitwise": 0.0,
+            "razao_resposta_vs_dossel_denso": 1.0405805902118752,
+            "mae_run_a": 5.0565714836120605,
+            "mae_run_b": 4.468196392059326,
+            "dif_rel_mae_entre_runs": 0.11635850367380556
+          }
+        }
+      },
+      "veredito_quadrante": {
+        "agua": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        },
+        "solo_exposto": {
+          "tiers": [
+            "H2"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair"
+        }
+      }
+    }
+  },
+  "veredito": {
+    "agua": {
+      "veredito": "NAO-DIAGNOSTICA_POR_TIER_POST_HOC",
+      "tier_acionador": "SUPRIMIDO_POST_HOC",
+      "por_quadrante": {
+        "Q2": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        },
+        "Q3": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        }
+      },
+      "unanime": true
+    },
+    "solo_exposto": {
+      "veredito": "VER_POR_QUADRANTE",
+      "tier_acionador": null,
+      "por_quadrante": {
+        "Q2": {
+          "tiers": [
+            "H2",
+            "SUPRIMIDO_POST_HOC"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+        },
+        "Q3": {
+          "tiers": [
+            "H2"
+          ],
+          "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair"
+        }
+      },
+      "unanime": false
+    }
+  },
+  "consequencia_paper": "This artifact diagnoses the INVARIANCE (H1/H2/SUPRIMIDO) and names what is NOT the mechanism. The citable non-diagnosticity sentence for agua/solo_exposto does NOT come from here: a NAO-DIAGNOSTICA_POR_TIER_POST_HOC verdict rests on a threshold chosen with the data on screen. It comes from auditar_predicao_nula (S6), with a pre-registered physical criterion (model MAE vs null-predictor MAE). The decomposition by regime in the ACDSA paper reports dossel_denso x dossel_esparso and cites S6 for the exclusion. No attribution to the regime gate (refuted: ablacao.porta_regime = False in the audited runs)."
+}

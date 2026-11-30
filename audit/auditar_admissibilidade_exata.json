@@ -1,0 +1,3453 @@
+{
+  "_proveniencia": {
+    "script": "auditar_admissibilidade_exata.py",
+    "sha256_script": "e6cac16998cb1f563908907efa154b4188f5b2693dcaa27d0cc3e37cc9b758f9",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-10-10T14:05",
+    "versoes": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.post1",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "auditar_tradeoff_suavidade_x1.json",
+      "sha256": "366a2d5a4e61de98b73692d3622b06ab7725d771b3d96249ec39886ca066801b",
+      "bytes": 14239,
+      "mtime": "2026-08-30 20:59"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_ba4_seed7.npz",
+      "sha256": "7e5f1064965ef509f3690d05591a25a39a82413fbbc69d742f7650f0846cf9c1",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_ba4_seed31.npz",
+      "sha256": "9b301140c4c16a26e10f6a1340e57b1d97f9607fff059118897893ca2a9735bc",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_ba4_seed42.npz",
+      "sha256": "172aa90346cbc028086915e11aec864115003c8526d45f5d39d7c7579b5758c7",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_ba4_seed123.npz",
+      "sha256": "d146800b41066bb14bf94d0b7d4377300d0e3e6e645c0c068eec1b95ebb90324",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_ba4_seed2024.npz",
+      "sha256": "650ffadbd3d9ea220d81e2cf3a263243f7f12e84900c8c517815289699fbf0c0",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s025_seed7.npz",
+      "sha256": "01777806f549124c397e4149074c8a9d4806e343f00ca35d9cab5a043b6d04d0",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s025_seed31.npz",
+      "sha256": "1f0da7f1977325eb6ac9515b3e4705b3a51ad40f0ecdaf2cd0754a09fb8370fb",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s025_seed42.npz",
+      "sha256": "e774ed5d3290a09373f4cf3322e01fca9d5f89b822206afb12cf6c2372417782",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s025_seed123.npz",
+      "sha256": "7df408dc377375b0a7d151a01bba3de802346218aaa8ce884cbb19288915d2f7",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s025_seed2024.npz",
+      "sha256": "6362bcb8af1b0dfbe539f616451f1eb397014f8f36140d6f86ebd84d512af146",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed7.npz",
+      "sha256": "b2ae95c70caef15322cd99b7815c6163ac671feeb0a9f8d7a30c2976e2e269cc",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed31.npz",
+      "sha256": "47483fbdc83d5127799b7a01182017ece692651b4f797d88efbaae9fa20795e0",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed42.npz",
+      "sha256": "b065964e52c3648e6639176f2efc37100b2bbb2b514e19ff517c61c936eb1998",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed123.npz",
+      "sha256": "e5cae136784d629b10e6d284d865ae2eb7152e1aa3ba2f97bf77d36f2f12d3e3",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed2024.npz",
+      "sha256": "9616720901be153a82cfc87bc0647d1a1065bfd0bd87790e05a98e9782a1cb72",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s05_seed7.npz",
+      "sha256": "416ecd363bd22104c83b742f1ca44d245e99d39e2d45256406ba05ded92a46c6",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s05_seed31.npz",
+      "sha256": "5884890d535c900d73e9646c4f0e4056d4b8fa403d28d477fe1be62d7c8c442d",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s05_seed42.npz",
+      "sha256": "745af0fb74195972ef4c888c9ea06cbfb7771606667339e5e4b20dc5453a31fc",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s05_seed123.npz",
+      "sha256": "c249ee3f05f9c1558b864fcecd6bfd1ec503236ce78dcf31e0e5a8999c2e7c47",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s05_seed2024.npz",
+      "sha256": "f46cb12ff79d110b96ce3fbc0418467d9b54d4246eaf35176800b9d09694a6be",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 00:09"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_e2zero_mlp_semobs_seed7.npz",
+      "sha256": "91f67297bb5063c2bd9c9bbf2eaf9a22bd0e9415aa3300629fef1f7a01c6209b",
+      "bytes": 163052149,
+      "mtime": "2026-10-10 12:48"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_e2zero_mlp_semobs_seed31.npz",
+      "sha256": "2fe7e9f2f3ee248908bdf354794b2b993b5d815a6cae6e464b95e2734d785875",
+      "bytes": 159036412,
+      "mtime": "2026-10-10 12:51"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_e2zero_mlp_semobs_seed42.npz",
+      "sha256": "0e5b4909050a2421c9f25aa54c78bc68c1475cd0995f96778f136485196e37d3",
+      "bytes": 184301108,
+      "mtime": "2026-10-10 12:53"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_e2zero_mlp_semobs_seed123.npz",
+      "sha256": "d5a61b88c0e4250f838fcf195ce94805a3035ae101c9996903fce404bbc83a4c",
+      "bytes": 163785767,
+      "mtime": "2026-10-10 12:55"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_e2zero_mlp_semobs_seed2024.npz",
+      "sha256": "6325352e3c1569d2fe5d87c1d77c01ee036fbb5228cbea09570c228438e9a38d",
+      "bytes": 162807910,
+      "mtime": "2026-10-10 12:58"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps025_mlp_semobs_seed7.npz",
+      "sha256": "76f7b19ec06fa0784996fea094b327ab56996097e73e3ec397e6b503b36146db",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps025_mlp_semobs_seed31.npz",
+      "sha256": "a08cffd0c49e43ada10405d073d846dd9ed85ce47de83358fcce9b3f17ad5921",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps025_mlp_semobs_seed42.npz",
+      "sha256": "35d732164646d98a65c08b111b7c1ee6cd92bb9d06e0973461ba4351acc27bfa",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps025_mlp_semobs_seed123.npz",
+      "sha256": "e4cf9908c9fab0ac940bd4c9ecc9114949c14a1ab7a307b26a68b52eb7411eee",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps025_mlp_semobs_seed2024.npz",
+      "sha256": "255f0b395898b38a387d22bfec22d3bed06ad46901318542b7599211a5b89114",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed7.npz",
+      "sha256": "8f4164aedfdb4ad922cab62f3b4b34436e7c76deffe530c125224c41702bee61",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed31.npz",
+      "sha256": "3766010c9c420b868478a64442049bf6390bf029350d66584fd5ad69fd134327",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed42.npz",
+      "sha256": "ceb0db4cbfc2cc479a6d4135ab5b2fd18d84cf54b88c920b650048c90af523cf",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed123.npz",
+      "sha256": "c7cd87f784980f77650376028e41ce656510e6383259fc4ec777a8dd68ad82d2",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed2024.npz",
+      "sha256": "7a26ea46817c319f1c272e3166e6d681fa4b61e35653d8a1d87034f3f8275e59",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps05_mlp_semobs_seed7.npz",
+      "sha256": "c929e779264b965b58ccf3a03450564d45042937859fb270ddf436acb8916c01",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps05_mlp_semobs_seed31.npz",
+      "sha256": "0c339cadb3082dedfeeddda95bcba5db7acf5e066e7f69840b4d8451c6024427",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps05_mlp_semobs_seed42.npz",
+      "sha256": "d3b08862fc25c510b40953f6e69a7865f8f96e9dd6fb9351ace78c86f3760857",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps05_mlp_semobs_seed123.npz",
+      "sha256": "f9da482a85e6d7255179df8f263ede2806683bcb2907b990c4c73a0d215e90d5",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_mlps05_mlp_semobs_seed2024.npz",
+      "sha256": "0b3a5d46905759c0a229392c4f248b6f4939f077bc0ed960d243b278dda77e51",
+      "bytes": 207360966,
+      "mtime": "2026-08-12 12:12"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed7_mlp_semobs_v23_ampliacao_e2zero_ateQ4.pt",
+      "sha256": "bd6aede47e4ae16bb5349c4bf24ee0593f1e0965af9fbc079c9560bb2f322f0a",
+      "bytes": 843925,
+      "mtime": "2026-08-15 00:36"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed31_mlp_semobs_v23_ampliacao_e2zero_ateQ4.pt",
+      "sha256": "c119594623014c2bf5707645f830d7395fe54a25dd791a8c54673a343221280a",
+      "bytes": 843941,
+      "mtime": "2026-08-15 00:51"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed42_mlp_semobs_v23_ampliacao_e2zero_ateQ4.pt",
+      "sha256": "fef169981df0f0ed4fc8e171a1099a7a0077c63389d3a6d65f093e4f3417ee63",
+      "bytes": 843941,
+      "mtime": "2026-08-15 00:20"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed123_mlp_semobs_v23_ampliacao_e2zero_ateQ4.pt",
+      "sha256": "5357bed7a21c56dc483e60544394e0d36e1b1d832754bfda053ab2f3c13e483e",
+      "bytes": 844021,
+      "mtime": "2026-08-15 00:29"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed2024_mlp_semobs_v23_ampliacao_e2zero_ateQ4.pt",
+      "sha256": "6d7abafe6245eb08df5dff5db4e136c2d98bff70f61ee8aeccc9ccbd1b1ff4d0",
+      "bytes": 844037,
+      "mtime": "2026-08-15 00:44"
+    }
+  ],
+  "pergunta": "How many dense-canopy cells have the corrected ground above the input surface, per family and smoothness weight, measured in all 20 replicas?",
+  "definicao": {
+    "dossel_denso": "dossel_denso membership >= 0.5 (vetor_v23.optico_e_regime)",
+    "violacao": "Delta < 0 with -Delta above the threshold",
+    "limiares_m": {
+      "1m": 1.0,
+      "10cm": 0.1
+    },
+    "unidade_dominio": "sum over the 4 full quadrants of the final model (ateQ4) of one seed",
+    "unidade_reserva": "one seed in one quadrant, restricted to the 1800x1800 reserve"
+  },
+  "conferencia_contra_o_treino": {
+    "celulas": 160,
+    "chaves_coerentes": 160,
+    "n_violacoes_iguais": 123,
+    "desvios": [
+      {
+        "cfg": "gatv2 0.5",
+        "semente": 7,
+        "quad": "Q3",
+        "recontado": 88964,
+        "treino": 88965
+      }
+    ],
+    "quadrantes_sem_chave_com_zero_negativas": [
+      "mlp 0.0 s42 Q1",
+      "mlp 0.0 s2024 Q1",
+      "mlp 0.25 s2024 Q1",
+      "mlp 0.35 s7 Q1",
+      "mlp 0.35 s31 Q1",
+      "mlp 0.35 s42 Q1",
+      "mlp 0.35 s123 Q1",
+      "mlp 0.5 s7 Q1",
+      "mlp 0.5 s42 Q1",
+      "mlp 0.5 s2024 Q1",
+      "mlp 0.0 s42 Q2",
+      "mlp 0.0 s2024 Q2",
+      "mlp 0.25 s2024 Q2",
+      "mlp 0.35 s31 Q2",
+      "mlp 0.35 s42 Q2",
+      "mlp 0.35 s123 Q2",
+      "mlp 0.5 s42 Q2",
+      "mlp 0.5 s2024 Q2",
+      "mlp 0.0 s42 Q3",
+      "mlp 0.0 s2024 Q3",
+      "mlp 0.25 s2024 Q3",
+      "mlp 0.35 s7 Q3",
+      "mlp 0.35 s31 Q3",
+      "mlp 0.35 s42 Q3",
+      "mlp 0.35 s123 Q3",
+      "mlp 0.5 s7 Q3",
+      "mlp 0.5 s42 Q3",
+      "mlp 0.5 s2024 Q3",
+      "mlp 0.0 s42 Q4",
+      "mlp 0.0 s2024 Q4",
+      "mlp 0.25 s2024 Q4",
+      "mlp 0.35 s31 Q4",
+      "mlp 0.35 s42 Q4",
+      "mlp 0.35 s123 Q4",
+      "mlp 0.5 s42 Q4",
+      "mlp 0.5 s2024 Q4"
+    ]
+  },
+  "achado_sobre_a_cobertura_anterior": {
+    "leitura": "cobertura_testemunha < 1 in the source artifact flagged quadrants with no dense-canopy cell with Delta < 0 (a measurement equal to zero), not a missing measurement",
+    "quadrantes_sem_chave": 36,
+    "todos_com_zero_negativas_no_dossel": true,
+    "quadrantes_sem_chave_por_cfg": {
+      "gatv2 0.0": 0,
+      "gatv2 0.25": 0,
+      "gatv2 0.35": 0,
+      "gatv2 0.5": 0,
+      "mlp 0.0": 8,
+      "mlp 0.25": 4,
+      "mlp 0.35": 14,
+      "mlp 0.5": 10
+    }
+  },
+  "n_nos_dossel_denso": {
+    "Q1": {
+      "dominio": 12648228,
+      "reserva": 3206698
+    },
+    "Q2": {
+      "dominio": 11641678,
+      "reserva": 2970420
+    },
+    "Q3": {
+      "dominio": 8864014,
+      "reserva": 2763013
+    },
+    "Q4": {
+      "dominio": 9909210,
+      "reserva": 2985265
+    }
+  },
+  "configuracoes": [
+    {
+      "familia": "gatv2",
+      "lambda": 0.0,
+      "tag": "ba4",
+      "results": "results/ofat_boost_ba4.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          143,
+          65,
+          230,
+          24,
+          211
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 134.6
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          3,
+          4,
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          32,
+          0,
+          3,
+          1,
+          0,
+          6,
+          0,
+          0,
+          2,
+          65,
+          1
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 6.05
+      },
+      "violacao_max_m_pior": 0.7508395314216614,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.0,
+        "violacoes_acima_10cm_media": 134.6,
+        "cobertura_testemunha": 1.0
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 447,
+              "violacao_max_m": 0.15584982931613922
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 27,
+              "n_negativas_no_dossel": 1296,
+              "violacao_max_m": 0.48288413882255554
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 382,
+              "violacao_max_m": 0.12530647218227386
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 90,
+              "n_negativas_no_dossel": 10116,
+              "violacao_max_m": 0.26773688197135925
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 4,
+              "n_negativas_no_dossel": 506,
+              "violacao_max_m": 0.1088312640786171
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 25,
+              "n_negativas_no_dossel": 3334,
+              "violacao_max_m": 0.24342656135559082
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 329,
+              "violacao_max_m": 0.08925643563270569
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 6691,
+              "violacao_max_m": 0.12494160234928131
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 98,
+              "violacao_max_m": 0.01042293943464756
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 18780,
+              "violacao_max_m": 0.13967695832252502
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 3298,
+              "violacao_max_m": 0.10003011673688889
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 55,
+              "n_negativas_no_dossel": 134934,
+              "violacao_max_m": 0.22419105470180511
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 2,
+              "n_negativas_no_dossel": 7340,
+              "violacao_max_m": 0.11622055619955063
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 4,
+              "n_negativas_no_dossel": 64671,
+              "violacao_max_m": 0.15060511231422424
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 4356,
+              "violacao_max_m": 0.10093434900045395
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 9,
+              "n_negativas_no_dossel": 297,
+              "violacao_max_m": 0.3632027506828308
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 15,
+              "violacao_max_m": 0.04250041022896767
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 100,
+              "n_negativas_no_dossel": 1003,
+              "violacao_max_m": 0.6314566135406494
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 32,
+              "n_negativas_no_dossel": 159,
+              "violacao_max_m": 0.582317054271698
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 94,
+              "n_negativas_no_dossel": 2162,
+              "violacao_max_m": 0.5377036333084106
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 214,
+              "violacao_max_m": 0.08244793862104416
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 27,
+              "n_negativas_no_dossel": 1690,
+              "violacao_max_m": 0.7508395314216614
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 84,
+              "violacao_max_m": 0.10980132222175598
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 2366,
+              "violacao_max_m": 0.33350035548210144
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 20,
+              "violacao_max_m": 0.33350035548210144
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 5047,
+              "violacao_max_m": 0.1015554890036583
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2050,
+              "violacao_max_m": 0.04784642532467842
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 18,
+              "n_negativas_no_dossel": 9611,
+              "violacao_max_m": 0.22431471943855286
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 6,
+              "n_negativas_no_dossel": 2420,
+              "violacao_max_m": 0.22431471943855286
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 2,
+              "n_negativas_no_dossel": 8763,
+              "violacao_max_m": 0.14100104570388794
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1725,
+              "violacao_max_m": 0.05725125968456268
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 9,
+              "n_negativas_no_dossel": 10482,
+              "violacao_max_m": 0.4720291197299957
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 155,
+              "violacao_max_m": 6.899515938130207e-06
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 15,
+              "n_negativas_no_dossel": 27639,
+              "violacao_max_m": 0.3564111292362213
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 2,
+              "n_negativas_no_dossel": 6201,
+              "violacao_max_m": 0.27844667434692383
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 147,
+              "n_negativas_no_dossel": 108194,
+              "violacao_max_m": 0.5845494866371155
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 65,
+              "n_negativas_no_dossel": 10601,
+              "violacao_max_m": 0.2557693421840668
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 40,
+              "n_negativas_no_dossel": 65741,
+              "violacao_max_m": 0.24846816062927246
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 7875,
+              "violacao_max_m": 0.10369051247835159
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.25,
+      "tag": "b4s025",
+      "results": "results/ofat_suavfina_b4s025.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "10cm": [
+          704,
+          464,
+          192,
+          119,
+          311
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.2,
+        "10cm": 358.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          22,
+          207,
+          38,
+          0,
+          17,
+          103,
+          27,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1,
+          57,
+          3,
+          0,
+          0,
+          173,
+          6
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 32.95
+      },
+      "violacao_max_m_pior": 1.6172001361846924,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.2,
+        "violacoes_acima_10cm_media": 358.0,
+        "cobertura_testemunha": 1.0
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 16,
+              "n_negativas_no_dossel": 2076,
+              "violacao_max_m": 0.328448086977005
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 17,
+              "violacao_max_m": 0.051242146641016006
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 172,
+              "n_negativas_no_dossel": 16845,
+              "violacao_max_m": 0.8736323118209839
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 22,
+              "n_negativas_no_dossel": 3379,
+              "violacao_max_m": 0.48227018117904663
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 385,
+              "n_negativas_no_dossel": 93955,
+              "violacao_max_m": 0.5448051691055298
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 207,
+              "n_negativas_no_dossel": 5275,
+              "violacao_max_m": 0.5448051691055298
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 131,
+              "n_negativas_no_dossel": 57628,
+              "violacao_max_m": 0.37931960821151733
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 38,
+              "n_negativas_no_dossel": 3239,
+              "violacao_max_m": 0.3698342442512512
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 14,
+              "n_negativas_no_dossel": 6560,
+              "violacao_max_m": 0.1941445767879486
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 78,
+              "violacao_max_m": 5.293444701237604e-06
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 76,
+              "n_negativas_no_dossel": 15495,
+              "violacao_max_m": 0.5470056533813477
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 17,
+              "n_negativas_no_dossel": 4167,
+              "violacao_max_m": 0.2848859429359436
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 190,
+              "n_negativas_no_dossel": 44169,
+              "violacao_max_m": 0.4005725085735321
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 103,
+              "n_negativas_no_dossel": 8214,
+              "violacao_max_m": 0.4005725085735321
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 184,
+              "n_negativas_no_dossel": 27565,
+              "violacao_max_m": 0.30758702754974365
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 27,
+              "n_negativas_no_dossel": 5279,
+              "violacao_max_m": 0.23075337707996368
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 8961,
+              "violacao_max_m": 0.10934368520975113
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 78,
+              "violacao_max_m": 0.027673030272126198
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 40,
+              "n_negativas_no_dossel": 29909,
+              "violacao_max_m": 0.6617459654808044
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 5,
+              "n_negativas_no_dossel": 6871,
+              "violacao_max_m": 0.22562184929847717
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 1,
+              "acima_10cm": 82,
+              "n_negativas_no_dossel": 134842,
+              "violacao_max_m": 1.6172001361846924
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 10283,
+              "violacao_max_m": 0.04433900862932205
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 69,
+              "n_negativas_no_dossel": 80120,
+              "violacao_max_m": 0.5106205344200134
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 8092,
+              "violacao_max_m": 0.033227089792490005
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 95,
+              "violacao_max_m": 0.07881036400794983
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 8,
+              "n_negativas_no_dossel": 1054,
+              "violacao_max_m": 0.14986374974250793
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 306,
+              "violacao_max_m": 0.1482289582490921
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 79,
+              "n_negativas_no_dossel": 2844,
+              "violacao_max_m": 0.5703960657119751
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 57,
+              "n_negativas_no_dossel": 1289,
+              "violacao_max_m": 0.5703960657119751
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 32,
+              "n_negativas_no_dossel": 2853,
+              "violacao_max_m": 0.2533566653728485
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 479,
+              "violacao_max_m": 0.1337781548500061
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 7843,
+              "violacao_max_m": 0.0636705607175827
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 51,
+              "violacao_max_m": 1.9959272776759462e-06
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 13,
+              "n_negativas_no_dossel": 32660,
+              "violacao_max_m": 0.1554677039384842
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 6604,
+              "violacao_max_m": 0.0648643746972084
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 193,
+              "n_negativas_no_dossel": 173762,
+              "violacao_max_m": 0.4993116855621338
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 173,
+              "n_negativas_no_dossel": 11082,
+              "violacao_max_m": 0.4993116855621338
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 105,
+              "n_negativas_no_dossel": 109538,
+              "violacao_max_m": 0.21341364085674286
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 6,
+              "n_negativas_no_dossel": 6833,
+              "violacao_max_m": 0.17500920593738556
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.35,
+      "tag": "b4s035",
+      "results": "results/ofat_suavfina_b4s035.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "10cm": [
+          458,
+          98,
+          129,
+          89,
+          656
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.2,
+        "10cm": 286.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          15,
+          85,
+          22,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          3,
+          51,
+          0,
+          0,
+          2,
+          432,
+          15
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 31.35
+      },
+      "violacao_max_m_pior": 1.1886814832687378,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.2,
+        "violacoes_acima_10cm_media": 285.8,
+        "cobertura_testemunha": 1.0
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 20,
+              "n_negativas_no_dossel": 9590,
+              "violacao_max_m": 0.32842642068862915
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 169,
+              "violacao_max_m": 0.036995481699705124
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 104,
+              "n_negativas_no_dossel": 35309,
+              "violacao_max_m": 0.7976227402687073
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 15,
+              "n_negativas_no_dossel": 8844,
+              "violacao_max_m": 0.21604496240615845
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 244,
+              "n_negativas_no_dossel": 168991,
+              "violacao_max_m": 0.5795199275016785
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 85,
+              "n_negativas_no_dossel": 13768,
+              "violacao_max_m": 0.4448924660682678
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 90,
+              "n_negativas_no_dossel": 98492,
+              "violacao_max_m": 0.3495752811431885
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 22,
+              "n_negativas_no_dossel": 10467,
+              "violacao_max_m": 0.1898469626903534
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 248,
+              "violacao_max_m": 0.041135795414447784
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1,
+              "violacao_max_m": 5.5567170420545153e-08
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 4,
+              "n_negativas_no_dossel": 1684,
+              "violacao_max_m": 0.10780028998851776
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 508,
+              "violacao_max_m": 0.04570886492729187
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 20,
+              "n_negativas_no_dossel": 5227,
+              "violacao_max_m": 0.4352293610572815
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 573,
+              "violacao_max_m": 0.029505405575037003
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 74,
+              "n_negativas_no_dossel": 3724,
+              "violacao_max_m": 0.20044995844364166
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 426,
+              "violacao_max_m": 0.13714012503623962
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 5967,
+              "violacao_max_m": 0.10463957488536835
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 62,
+              "violacao_max_m": 0.030639655888080597
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 4,
+              "n_negativas_no_dossel": 19434,
+              "violacao_max_m": 0.2672709822654724
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 5388,
+              "violacao_max_m": 0.12409696727991104
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 1,
+              "acima_10cm": 53,
+              "n_negativas_no_dossel": 51808,
+              "violacao_max_m": 1.1886814832687378
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 7491,
+              "violacao_max_m": 0.027613971382379532
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 71,
+              "n_negativas_no_dossel": 43676,
+              "violacao_max_m": 0.23780912160873413
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 5619,
+              "violacao_max_m": 0.0387178510427475
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 80,
+              "violacao_max_m": 0.061296094208955765
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 6,
+              "n_negativas_no_dossel": 690,
+              "violacao_max_m": 0.19728544354438782
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 209,
+              "violacao_max_m": 0.19728544354438782
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 62,
+              "n_negativas_no_dossel": 1795,
+              "violacao_max_m": 0.6979917883872986
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 51,
+              "n_negativas_no_dossel": 935,
+              "violacao_max_m": 0.47174686193466187
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 21,
+              "n_negativas_no_dossel": 1774,
+              "violacao_max_m": 0.5506903529167175
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 263,
+              "violacao_max_m": 0.07614853233098984
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 2,
+              "n_negativas_no_dossel": 917,
+              "violacao_max_m": 0.12835761904716492
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 11,
+              "violacao_max_m": 0.00710921548306942
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 36,
+              "n_negativas_no_dossel": 1816,
+              "violacao_max_m": 0.21578392386436462
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 2,
+              "n_negativas_no_dossel": 371,
+              "violacao_max_m": 0.13397960364818573
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 485,
+              "n_negativas_no_dossel": 4017,
+              "violacao_max_m": 0.517074465751648
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 432,
+              "n_negativas_no_dossel": 1892,
+              "violacao_max_m": 0.517074465751648
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 133,
+              "n_negativas_no_dossel": 2720,
+              "violacao_max_m": 0.30169257521629333
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 15,
+              "n_negativas_no_dossel": 425,
+              "violacao_max_m": 0.27964866161346436
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.5,
+      "tag": "b4s05",
+      "results": "results/ofat_suavfina_b4s05.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          558,
+          236,
+          149,
+          64,
+          558
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.4,
+        "10cm": 313.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          1,
+          91,
+          8,
+          0,
+          1,
+          56,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          22,
+          0,
+          0,
+          0,
+          316,
+          4
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 25.0
+      },
+      "violacao_max_m_pior": 1.1948978900909424,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.4,
+        "violacoes_acima_10cm_media": 313.0,
+        "cobertura_testemunha": 1.0
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 44,
+              "n_negativas_no_dossel": 7420,
+              "violacao_max_m": 0.504824161529541
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 150,
+              "violacao_max_m": 0.009636770002543926
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 169,
+              "n_negativas_no_dossel": 23405,
+              "violacao_max_m": 0.8267592787742615
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 6901,
+              "violacao_max_m": 0.15298841893672943
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 2,
+              "acima_10cm": 267,
+              "n_negativas_no_dossel": 88964,
+              "violacao_max_m": 1.1948978900909424
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 91,
+              "n_negativas_no_dossel": 9556,
+              "violacao_max_m": 0.6216326951980591
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 78,
+              "n_negativas_no_dossel": 60657,
+              "violacao_max_m": 0.4098355770111084
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 8,
+              "n_negativas_no_dossel": 7218,
+              "violacao_max_m": 0.25060611963272095
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 165,
+              "violacao_max_m": 0.1279502660036087
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 22,
+              "n_negativas_no_dossel": 1106,
+              "violacao_max_m": 0.17720869183540344
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 309,
+              "violacao_max_m": 0.10146118700504303
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 68,
+              "n_negativas_no_dossel": 1612,
+              "violacao_max_m": 0.1967286616563797
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 56,
+              "n_negativas_no_dossel": 638,
+              "violacao_max_m": 0.1967286616563797
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 145,
+              "n_negativas_no_dossel": 1715,
+              "violacao_max_m": 0.2436452955007553
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 112,
+              "violacao_max_m": 0.08409437537193298
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 83,
+              "violacao_max_m": 0.0614604577422142
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3,
+              "violacao_max_m": 0.007414856925606728
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 3,
+              "n_negativas_no_dossel": 108,
+              "violacao_max_m": 0.15901659429073334
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 1,
+              "n_negativas_no_dossel": 22,
+              "violacao_max_m": 0.15901659429073334
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 23,
+              "n_negativas_no_dossel": 917,
+              "violacao_max_m": 0.8328070044517517
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 31,
+              "violacao_max_m": 0.06767074018716812
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 123,
+              "n_negativas_no_dossel": 495,
+              "violacao_max_m": 0.26331180334091187
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 10,
+              "violacao_max_m": 0.008552029728889465
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 178,
+              "violacao_max_m": 0.08195941895246506
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 7,
+              "n_negativas_no_dossel": 841,
+              "violacao_max_m": 0.14395985007286072
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 181,
+              "violacao_max_m": 0.03952791914343834
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 33,
+              "n_negativas_no_dossel": 2202,
+              "violacao_max_m": 0.31095781922340393
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 22,
+              "n_negativas_no_dossel": 1141,
+              "violacao_max_m": 0.24279452860355377
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 24,
+              "n_negativas_no_dossel": 1900,
+              "violacao_max_m": 0.16729873418807983
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 197,
+              "violacao_max_m": 0.03781896457076073
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 8,
+              "n_negativas_no_dossel": 135,
+              "violacao_max_m": 0.19591467082500458
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 39,
+              "n_negativas_no_dossel": 337,
+              "violacao_max_m": 0.2896077632904053
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 42,
+              "violacao_max_m": 0.08581749349832535
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 379,
+              "n_negativas_no_dossel": 1636,
+              "violacao_max_m": 0.6154441833496094
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 316,
+              "n_negativas_no_dossel": 1148,
+              "violacao_max_m": 0.6154441833496094
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 132,
+              "n_negativas_no_dossel": 1048,
+              "violacao_max_m": 0.23920045793056488
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 4,
+              "n_negativas_no_dossel": 43,
+              "violacao_max_m": 0.21144536137580872
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.0,
+      "tag": "e2zero_mlp_semobs",
+      "results": "results/noite_mlp_boost4_suave0.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "violacao_max_m_pior": 0.0018159560859203339,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.0,
+        "violacoes_acima_10cm_media": 0.0,
+        "cobertura_testemunha": 0.6
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 17,
+              "violacao_max_m": 0.00027433090144768357
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 4,
+              "violacao_max_m": 0.0018159560859203339
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 6,
+              "violacao_max_m": 0.0005363101372495294
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3,
+              "violacao_max_m": 9.906231571221724e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1,
+              "violacao_max_m": 9.906231571221724e-05
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 12896,
+              "violacao_max_m": 4.8624988266965374e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1845,
+              "violacao_max_m": 4.8624988266965374e-06
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 32395,
+              "violacao_max_m": 4.8624988266965374e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 8118,
+              "violacao_max_m": 4.8624988266965374e-06
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 191539,
+              "violacao_max_m": 4.8624988266965374e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 43982,
+              "violacao_max_m": 4.8624988266965374e-06
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 128640,
+              "violacao_max_m": 2.5630353775341064e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3424,
+              "violacao_max_m": 2.5630353775341064e-05
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 248,
+              "violacao_max_m": 2.125132959918119e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 4143,
+              "violacao_max_m": 0.00017060586833395064
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 628,
+              "violacao_max_m": 5.664690615958534e-05
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 19887,
+              "violacao_max_m": 2.125132959918119e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1555,
+              "violacao_max_m": 2.125132959918119e-05
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 12681,
+              "violacao_max_m": 2.125132959918119e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1113,
+              "violacao_max_m": 2.125132959918119e-05
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.25,
+      "tag": "mlps025_mlp_semobs",
+      "results": "results/ofat_mlp_sv025.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "violacao_max_m_pior": 1.0673799806681927e-05,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.0,
+        "violacoes_acima_10cm_media": 0.0,
+        "cobertura_testemunha": 0.8
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 461,
+              "violacao_max_m": 1.0022943570220377e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 17206,
+              "violacao_max_m": 1.0261878742312547e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2612,
+              "violacao_max_m": 1.0025619303632993e-05
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 80465,
+              "violacao_max_m": 1.0525030120334122e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 14146,
+              "violacao_max_m": 1.0444508006912656e-05
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 58731,
+              "violacao_max_m": 1.0673799806681927e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2641,
+              "violacao_max_m": 1.027353573590517e-05
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 781,
+              "violacao_max_m": 3.1578993002767675e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 64,
+              "violacao_max_m": 3.1578993002767675e-06
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 6224,
+              "violacao_max_m": 3.165768930557533e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 673,
+              "violacao_max_m": 3.1578993002767675e-06
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 55800,
+              "violacao_max_m": 3.1578993002767675e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2454,
+              "violacao_max_m": 3.1578993002767675e-06
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 23746,
+              "violacao_max_m": 3.1578993002767675e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1058,
+              "violacao_max_m": 3.1578993002767675e-06
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 231,
+              "violacao_max_m": 3.3476990211056545e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3857,
+              "violacao_max_m": 4.5244014472700655e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 520,
+              "violacao_max_m": 4.089074536750559e-06
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 36845,
+              "violacao_max_m": 4.5828273869119585e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2103,
+              "violacao_max_m": 4.5828273869119585e-06
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 13107,
+              "violacao_max_m": 4.510883172770264e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 871,
+              "violacao_max_m": 4.128550244786311e-06
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 83,
+              "violacao_max_m": 3.373164645381621e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2522,
+              "violacao_max_m": 3.373164645381621e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 280,
+              "violacao_max_m": 3.373164645381621e-06
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 10965,
+              "violacao_max_m": 3.373164645381621e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 547,
+              "violacao_max_m": 3.373164645381621e-06
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 6923,
+              "violacao_max_m": 3.373164645381621e-06
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 473,
+              "violacao_max_m": 3.373164645381621e-06
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.35,
+      "tag": "b4s035_mlp_semobs",
+      "results": "results/baseline_mlp_b4s035.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "violacao_max_m_pior": 0.0001226888707606122,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.0,
+        "violacoes_acima_10cm_media": 0.0,
+        "cobertura_testemunha": 0.3
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 5,
+              "violacao_max_m": 0.0001226888707606122
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 2,
+              "violacao_max_m": 0.0001226888707606122
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3,
+              "violacao_max_m": 7.94966981629841e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 72,
+              "violacao_max_m": 1.045542248334641e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1659,
+              "violacao_max_m": 1.045542248334641e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 40,
+              "violacao_max_m": 1.045542248334641e-07
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 10265,
+              "violacao_max_m": 1.045542248334641e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 490,
+              "violacao_max_m": 1.045542248334641e-07
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 5410,
+              "violacao_max_m": 1.045542248334641e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 359,
+              "violacao_max_m": 1.045542248334641e-07
+            }
+          }
+        }
+      }
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.5,
+      "tag": "mlps05_mlp_semobs",
+      "results": "results/ofat_mlp_sv05.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "por_semente_dominio": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "por_replica_reserva": {
+        "1m": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "media_por_replica_reserva": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "violacao_max_m_pior": 0.0004990483867004514,
+      "cobertura_medida": "20/20 (5 seeds x 4 quadrants)",
+      "logado_x1": {
+        "violacoes_acima_1m_media": 0.0,
+        "violacoes_acima_10cm_media": 0.0,
+        "cobertura_testemunha": 0.5
+      },
+      "detalhe": {
+        "7": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1,
+              "violacao_max_m": 2.9195760362199508e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1,
+              "violacao_max_m": 0.00010071937140310183
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "31": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 518,
+              "violacao_max_m": 1.295226184083731e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 4217,
+              "violacao_max_m": 1.295226184083731e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 313,
+              "violacao_max_m": 1.295226184083731e-07
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 61217,
+              "violacao_max_m": 1.3665911069438152e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 3025,
+              "violacao_max_m": 1.3655989050675998e-07
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 23674,
+              "violacao_max_m": 1.3096675388624135e-07
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1344,
+              "violacao_max_m": 1.295226184083731e-07
+            }
+          }
+        },
+        "42": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        },
+        "123": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 175,
+              "violacao_max_m": 3.357353125466034e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 4103,
+              "violacao_max_m": 3.357353125466034e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 538,
+              "violacao_max_m": 3.357353125466034e-05
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 19926,
+              "violacao_max_m": 3.357353125466034e-05
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 1328,
+              "violacao_max_m": 3.357353125466034e-05
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 13738,
+              "violacao_max_m": 0.0004990483867004514
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 534,
+              "violacao_max_m": 3.357353125466034e-05
+            }
+          }
+        },
+        "2024": {
+          "Q1": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q2": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q3": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          },
+          "Q4": {
+            "dominio": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            },
+            "reserva": {
+              "acima_1m": 0,
+              "acima_10cm": 0,
+              "n_negativas_no_dossel": 0,
+              "violacao_max_m": 0.0
+            }
+          }
+        }
+      }
+    }
+  ],
+  "segundos": 48.4
+}

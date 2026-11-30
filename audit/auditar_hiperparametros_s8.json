@@ -1,0 +1,608 @@
+{
+  "_proveniencia": {
+    "script": "auditar_hiperparametros_s8.py",
+    "sha256_script": "b74539155e7c7602fbc565be8c6dbb8042f5cd6791b0102c6186afc9f8934c84",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-09-05T20:14",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "b1_kriging_indutivo.py",
+      "sha256": "823b6a014c572d7696b27988a500b1111fbbc5c09478ed22ad74440330e922ea",
+      "bytes": 24040,
+      "mtime": "2026-08-13 13:19"
+    },
+    {
+      "caminho": "b2_transferencia.py",
+      "sha256": "aad40bb59cc7c5bf57dbc0ac789434fedc029803b97ebe445f48d6a95749d389",
+      "bytes": 192240,
+      "mtime": "2026-08-16 11:48"
+    },
+    {
+      "caminho": "auditar_regime_reserva.py",
+      "sha256": "e18d9ae333459bc2ad8b4629b0e1d8412558d0b3f1dc0ccec6d1e9a557f6a7e7",
+      "bytes": 24208,
+      "mtime": "2026-09-02 13:13"
+    },
+    {
+      "caminho": "auditar_tradeoff_suavidade_x1.json",
+      "sha256": "366a2d5a4e61de98b73692d3622b06ab7725d771b3d96249ec39886ca066801b",
+      "bytes": 14239,
+      "mtime": "2026-08-30 20:59"
+    },
+    {
+      "caminho": "auditar_e2_e5.json",
+      "sha256": "1851e27769f646127b5e6a7716a0dd6e96fa13142faf418ab6b8b1d653fa3871",
+      "bytes": 12463,
+      "mtime": "2026-09-02 20:00"
+    },
+    {
+      "caminho": "auditar_paridade_capacidade.json",
+      "sha256": "448bedb643f8dd1355bd06d3fd123a78c904111e6c30ffe6410e2593c207d3a2",
+      "bytes": 10630,
+      "mtime": "2026-09-01 21:49"
+    },
+    {
+      "caminho": "logs/ponto_s035.log",
+      "sha256": "7a3d0c23d9c1b20208a166dcaf235688c2c409d9f9321da6eb6af31ca7d8086a",
+      "bytes": 420372,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "logs/baseline_mlp.log",
+      "sha256": "b428a83e3569c698eb0f9728b8cee420d9a3c70f0a7ee23635437a3615313b2b",
+      "bytes": 374039,
+      "mtime": "2026-08-11 20:02"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035.json",
+      "sha256": "e70c0d3bf5b7eaeb9760fbfe02811de9e7cb8541bb95524dc20879a6faa2ca84",
+      "bytes": 3661844,
+      "mtime": "2026-09-02 23:56"
+    }
+  ],
+  "tag": "b4s035",
+  "d_in": 46,
+  "arquitetura": {
+    "gatv2": {
+      "camadas_gatv2conv": 2,
+      "cabecas": 8,
+      "canais_por_cabeca": 32,
+      "largura_oculta": 256,
+      "dropout": 0.1,
+      "cabeca_saida": "Linear(largura_oculta, 1)",
+      "parametros_treinaveis": 156929
+    },
+    "mlp": {
+      "blocos_lineares_ocultos": 4,
+      "largura_oculta": 256,
+      "ativacao": "ReLU",
+      "dropout": 0.1,
+      "parametros_treinaveis": 209665
+    }
+  },
+  "treino": {
+    "lote": 6144,
+    "weight_decay_matrizes": 0.01,
+    "lr_min": 1e-06,
+    "viz_exata_default": false,
+    "otimizador": "AdamW",
+    "agendador": "CosineAnnealingLR (per stage, eta_min = lr_min)",
+    "weight_decay_escopo": "no decay: tensors with ndim <= 1 (biases) and the gate matrix '.A' (absent in both arms); everything else decays, including the attention vector (1,8,32); there is no normalisation",
+    "fan_out_por_camada": [
+      8,
+      8
+    ],
+    "lote_testemunha_logs": {
+      "gatv2": 6144,
+      "mlp": 6144
+    },
+    "agendador_execucao": {
+      "gatv2": {
+        "n_etapa_corridas": 20,
+        "n_chegaram_ao_piso_lr": 11,
+        "n_parada_antecipada": 9,
+        "lr_final_max": 4.418404390752091e-05
+      },
+      "mlp": {
+        "n_etapa_corridas": 20,
+        "n_chegaram_ao_piso_lr": 4,
+        "n_parada_antecipada": 16,
+        "lr_final_max": 0.0002037483620108617
+      }
+    },
+    "agendador_nota": "cosine CONFIGURED over the stage cap down to lr_min; early stopping cuts the curve, and the final lr only reaches the floor in the stage runs that exhaust the cap (see agendador_execucao)",
+    "etapas": [
+      {
+        "etapa": 1,
+        "janela": [
+          "Q1"
+        ],
+        "epocas_teto": 45,
+        "lr_inicial": 0.001,
+        "paciencia": 15,
+        "precisao": "bfloat16"
+      },
+      {
+        "etapa": 2,
+        "janela": [
+          "Q1",
+          "Q2"
+        ],
+        "epocas_teto": 25,
+        "lr_inicial": 0.0005,
+        "paciencia": 8,
+        "precisao": "bfloat16"
+      },
+      {
+        "etapa": 3,
+        "janela": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "epocas_teto": 18,
+        "lr_inicial": 0.0003,
+        "paciencia": 6,
+        "precisao": "bfloat16"
+      },
+      {
+        "etapa": 4,
+        "janela": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "epocas_teto": 14,
+        "lr_inicial": 0.0002,
+        "paciencia": 6,
+        "precisao": "bfloat16"
+      }
+    ],
+    "criterio_melhor_epoca": "val_mae_melhor on the validation set (blocks) of the window"
+  },
+  "intervalos": {
+    "s5_pontos_reproduzidos": 8,
+    "metodo": "mean +- t(0.975, n-1) * sd(ddof=1) / sqrt(n), n = 5 seeds (t with 4 d.f.)",
+    "s1_metodo_no_script": "ic95(): T_975_GL4 * sd(ddof=1) / sqrt(5); seed-paired contrast with the same CI"
+  },
+  "teste_e5": {
+    "teste": "one-sample t on the seed-paired differences (on - control), two-sided, 4 d.f.",
+    "n": 5,
+    "t": -7.820805516325593,
+    "p": 0.0014428867942701087,
+    "p_artefato": 0.0014428867942701097
+  },
+  "familias": {
+    "gatv2": {
+      "json": "ofat_suavfina_b4s035.json",
+      "por_etapa": [
+        {
+          "lr_inicial": 0.001,
+          "paciencia": 15,
+          "epocas_teto": 45,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1"
+          ]
+        },
+        {
+          "lr_inicial": 0.0005,
+          "paciencia": 8,
+          "epocas_teto": 25,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        {
+          "lr_inicial": 0.0003,
+          "paciencia": 6,
+          "epocas_teto": 18,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        {
+          "lr_inicial": 0.0002,
+          "paciencia": 6,
+          "epocas_teto": 14,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ]
+        }
+      ],
+      "execucao_por_etapa_corrida": [
+        {
+          "seed": 42,
+          "etapa": 1,
+          "epocas_usadas": 43,
+          "parou_antes": true,
+          "lr_final": 5.861099663585658e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 2,
+          "epocas_usadas": 25,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 4,
+          "epocas_usadas": 14,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 123,
+          "etapa": 1,
+          "epocas_usadas": 43,
+          "parou_antes": true,
+          "lr_final": 5.861099663585658e-06
+        },
+        {
+          "seed": 123,
+          "etapa": 2,
+          "epocas_usadas": 22,
+          "parou_antes": true,
+          "lr_final": 1.852076677088129e-05
+        },
+        {
+          "seed": 123,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 123,
+          "etapa": 4,
+          "epocas_usadas": 14,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 7,
+          "etapa": 1,
+          "epocas_usadas": 39,
+          "parou_antes": true,
+          "lr_final": 4.418404390752091e-05
+        },
+        {
+          "seed": 7,
+          "etapa": 2,
+          "epocas_usadas": 22,
+          "parou_antes": true,
+          "lr_final": 1.852076677088129e-05
+        },
+        {
+          "seed": 7,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 7,
+          "etapa": 4,
+          "epocas_usadas": 14,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 2024,
+          "etapa": 1,
+          "epocas_usadas": 44,
+          "parou_antes": true,
+          "lr_final": 2.216756895217813e-06
+        },
+        {
+          "seed": 2024,
+          "etapa": 2,
+          "epocas_usadas": 24,
+          "parou_antes": true,
+          "lr_final": 2.967382022037798e-06
+        },
+        {
+          "seed": 2024,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 2024,
+          "etapa": 4,
+          "epocas_usadas": 14,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 31,
+          "etapa": 1,
+          "epocas_usadas": 42,
+          "parou_antes": true,
+          "lr_final": 1.1915273433464056e-05
+        },
+        {
+          "seed": 31,
+          "etapa": 2,
+          "epocas_usadas": 21,
+          "parou_antes": true,
+          "lr_final": 3.186148332905604e-05
+        },
+        {
+          "seed": 31,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 31,
+          "etapa": 4,
+          "epocas_usadas": 14,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        }
+      ],
+      "n_etapa_corridas": 20,
+      "n_chegaram_ao_piso_lr": 11,
+      "n_parada_antecipada": 9,
+      "lr_final_max": 4.418404390752091e-05,
+      "log": "ponto_s035.log",
+      "lr_por_etapa_log": [
+        0.001,
+        0.0005,
+        0.0003,
+        0.0002
+      ],
+      "fan_out": [
+        8,
+        8
+      ],
+      "n_linhas_fan_out": 25,
+      "lote_log": 6144
+    },
+    "mlp": {
+      "json": "baseline_mlp_b4s035.json",
+      "por_etapa": [
+        {
+          "lr_inicial": 0.001,
+          "paciencia": 15,
+          "epocas_teto": 45,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1"
+          ]
+        },
+        {
+          "lr_inicial": 0.0005,
+          "paciencia": 8,
+          "epocas_teto": 25,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2"
+          ]
+        },
+        {
+          "lr_inicial": 0.0003,
+          "paciencia": 6,
+          "epocas_teto": 18,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2",
+            "Q3"
+          ]
+        },
+        {
+          "lr_inicial": 0.0002,
+          "paciencia": 6,
+          "epocas_teto": 14,
+          "precisao": "bfloat16",
+          "janela": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ]
+        }
+      ],
+      "execucao_por_etapa_corrida": [
+        {
+          "seed": 42,
+          "etapa": 1,
+          "epocas_usadas": 45,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 2,
+          "epocas_usadas": 25,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 42,
+          "etapa": 4,
+          "epocas_usadas": 11,
+          "parou_antes": true,
+          "lr_final": 2.270776749443107e-05
+        },
+        {
+          "seed": 123,
+          "etapa": 1,
+          "epocas_usadas": 44,
+          "parou_antes": true,
+          "lr_final": 2.216756895217813e-06
+        },
+        {
+          "seed": 123,
+          "etapa": 2,
+          "epocas_usadas": 21,
+          "parou_antes": true,
+          "lr_final": 3.186148332905604e-05
+        },
+        {
+          "seed": 123,
+          "etapa": 3,
+          "epocas_usadas": 12,
+          "parou_antes": true,
+          "lr_final": 7.575000000000001e-05
+        },
+        {
+          "seed": 123,
+          "etapa": 4,
+          "epocas_usadas": 8,
+          "parou_antes": true,
+          "lr_final": 7.835916707134672e-05
+        },
+        {
+          "seed": 7,
+          "etapa": 1,
+          "epocas_usadas": 41,
+          "parou_antes": true,
+          "lr_final": 2.034978287880982e-05
+        },
+        {
+          "seed": 7,
+          "etapa": 2,
+          "epocas_usadas": 14,
+          "parou_antes": true,
+          "lr_final": 0.0002037483620108617
+        },
+        {
+          "seed": 7,
+          "etapa": 3,
+          "epocas_usadas": 18,
+          "parou_antes": false,
+          "lr_final": 1e-06
+        },
+        {
+          "seed": 7,
+          "etapa": 4,
+          "epocas_usadas": 10,
+          "parou_antes": true,
+          "lr_final": 3.846276471505602e-05
+        },
+        {
+          "seed": 2024,
+          "etapa": 1,
+          "epocas_usadas": 41,
+          "parou_antes": true,
+          "lr_final": 2.034978287880982e-05
+        },
+        {
+          "seed": 2024,
+          "etapa": 2,
+          "epocas_usadas": 17,
+          "parou_antes": true,
+          "lr_final": 0.00011681121465274027
+        },
+        {
+          "seed": 2024,
+          "etapa": 3,
+          "epocas_usadas": 17,
+          "parou_antes": true,
+          "lr_final": 3.2712409246749005e-06
+        },
+        {
+          "seed": 2024,
+          "etapa": 4,
+          "epocas_usadas": 10,
+          "parou_antes": true,
+          "lr_final": 3.846276471505602e-05
+        },
+        {
+          "seed": 31,
+          "etapa": 1,
+          "epocas_usadas": 39,
+          "parou_antes": true,
+          "lr_final": 4.418404390752091e-05
+        },
+        {
+          "seed": 31,
+          "etapa": 2,
+          "epocas_usadas": 16,
+          "parou_antes": true,
+          "lr_final": 0.00014426806675451437
+        },
+        {
+          "seed": 31,
+          "etapa": 3,
+          "epocas_usadas": 15,
+          "parou_antes": true,
+          "lr_final": 2.1029202134226442e-05
+        },
+        {
+          "seed": 31,
+          "etapa": 4,
+          "epocas_usadas": 13,
+          "parou_antes": true,
+          "lr_final": 3.494672737908539e-06
+        }
+      ],
+      "n_etapa_corridas": 20,
+      "n_chegaram_ao_piso_lr": 4,
+      "n_parada_antecipada": 16,
+      "lr_final_max": 0.0002037483620108617,
+      "log": "baseline_mlp.log",
+      "lr_por_etapa_log": [
+        0.001,
+        0.0005,
+        0.0003,
+        0.0002
+      ],
+      "fan_out": [
+        -1
+      ],
+      "n_linhas_fan_out": 5,
+      "lote_log": 6144
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "_proveniencia": {
+    "script": "auditar_tradeoff_suavidade_x1.py",
+    "sha256_script": "44c042b12f5304c6865a68b77c7c4b7e1dee127773d67da516671fc1a8dff825",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-08-30T20:59",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "auditar_tradeoff_suavidade.json",
+      "sha256": "ebae1c77b03d9669160f515c6072f6501ac6e9117a27fecb55790b8c46297f50",
+      "bytes": 20294,
+      "mtime": "2026-08-18 17:58"
+    }
+  ],
+  "derivado_de": {
+    "artefato": "auditar_tradeoff_suavidade.json",
+    "sha256_pontos_do_artefato_mae": "db9ca966748c029e942b32466af42f04fa95ed21426553d30108172e75754310",
+    "contra_auditoria_do_artefato_mae": "v1 re-read on 2026-08-18: numbers confirmed; v2 applies D1-D9"
+  },
+  "regra": "subset to the points with cap == x1 (scope of this paper); no number re-measured; cobertura_testemunha is a declared arithmetic derivation",
+  "limiar_da_leitura_m": 1.0,
+  "nota_limiar": "the readings use > 1 m; at > 10 cm the graph already violates at x1 (see violacoes_acima_10cm_media)",
+  "receita": {
+    "boost_atl08": 4,
+    "lote": "misto (adotado)",
+    "declividade": 0.083
+  },
+  "leituras_declaradas_x1": {
+    "_natureza": "DESCRIPTIONS verified a posteriori, NOT pre-registered tests; they do not decide a verdict and do not license a superiority sentence",
+    "valores": {
+      "x1_gatv2_abaixo_de_1_violacao_por_replica": {
+        "vale": true,
+        "n_pontos_informativos": 3,
+        "n_pontos_triviais_zero": 1
+      },
+      "x1_mlp_abaixo_de_1_violacao_por_replica": {
+        "vale": true,
+        "n_pontos_informativos": 0,
+        "n_pontos_triviais_zero": 4
+      }
+    }
+  },
+  "pontos": [
+    {
+      "familia": "gatv2",
+      "lambda": 0.0,
+      "teto": "x1",
+      "arquivo": "results/ofat_boost_ba4.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.27000306181253136,
+        0.27613719277793475,
+        0.2795305589881236,
+        0.2805703748648643,
+        0.2682020666762233
+      ],
+      "skill_media": 0.27488865102393545,
+      "skill_ic95": [
+        0.26797626327135116,
+        0.28180103877651974
+      ],
+      "skill_media_paridade5": 0.27488865102393545,
+      "skill_ic95_paridade5": [
+        0.26797626327135116,
+        0.28180103877651974
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.0,
+      "violacoes_acima_1m_media_paridade5": 0.0,
+      "violacoes_acima_1m_max": 0,
+      "violacoes_acima_10cm_media": 134.6,
+      "violacao_max_m_pior": 0.7508,
+      "quadrantes_zero_por_testemunha_total": 0,
+      "quadrantes_com_medicao_total": 20,
+      "uso_do_orcamento_media": 0.9716666666666667,
+      "cobertura_testemunha": 1.0,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.25,
+      "teto": "x1",
+      "arquivo": "results/ofat_suavfina_b4s025.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.26603774206924624,
+        0.2679994011943833,
+        0.27151437917982235,
+        0.2722124229391243,
+        0.2591944646359301
+      ],
+      "skill_media": 0.2673916820037013,
+      "skill_ic95": [
+        0.2608912115376871,
+        0.2738921524697155
+      ],
+      "skill_media_paridade5": 0.2673916820037013,
+      "skill_ic95_paridade5": [
+        0.2608912115376871,
+        0.2738921524697155
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.2,
+      "violacoes_acima_1m_media_paridade5": 0.2,
+      "violacoes_acima_1m_max": 1,
+      "violacoes_acima_10cm_media": 358.0,
+      "violacao_max_m_pior": 1.6172,
+      "quadrantes_zero_por_testemunha_total": 0,
+      "quadrantes_com_medicao_total": 20,
+      "uso_do_orcamento_media": 0.9765555555555556,
+      "cobertura_testemunha": 1.0,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.35,
+      "teto": "x1",
+      "arquivo": "results/ofat_suavfina_b4s035.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.2609787275035326,
+        0.26268118981255284,
+        0.2676148191177752,
+        0.26933112694869965,
+        0.2581569082383163
+      ],
+      "skill_media": 0.2637525543241753,
+      "skill_ic95": [
+        0.2579888136350448,
+        0.2695162950133059
+      ],
+      "skill_media_paridade5": 0.2637525543241753,
+      "skill_ic95_paridade5": [
+        0.2579888136350448,
+        0.2695162950133059
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.2,
+      "violacoes_acima_1m_media_paridade5": 0.2,
+      "violacoes_acima_1m_max": 1,
+      "violacoes_acima_10cm_media": 285.8,
+      "violacao_max_m_pior": 1.1887,
+      "quadrantes_zero_por_testemunha_total": 0,
+      "quadrantes_com_medicao_total": 20,
+      "uso_do_orcamento_media": 0.9624444444444444,
+      "cobertura_testemunha": 1.0,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "gatv2",
+      "lambda": 0.5,
+      "teto": "x1",
+      "arquivo": "results/ofat_suavfina_b4s05.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.2555062977864262,
+        0.2585994248068176,
+        0.2585034584638068,
+        0.26325146356969914,
+        0.2538997153091434
+      ],
+      "skill_media": 0.2579520719871786,
+      "skill_ic95": [
+        0.2535093238537058,
+        0.26239482012065146
+      ],
+      "skill_media_paridade5": 0.2579520719871786,
+      "skill_ic95_paridade5": [
+        0.2535093238537058,
+        0.26239482012065146
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.4,
+      "violacoes_acima_1m_media_paridade5": 0.4,
+      "violacoes_acima_1m_max": 2,
+      "violacoes_acima_10cm_media": 313.0,
+      "violacao_max_m_pior": 1.1949,
+      "quadrantes_zero_por_testemunha_total": 0,
+      "quadrantes_com_medicao_total": 20,
+      "uso_do_orcamento_media": 0.9747619047619047,
+      "cobertura_testemunha": 1.0,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.0,
+      "teto": "x1",
+      "arquivo": "results/noite_mlp_boost4_suave0.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.2752755502918447,
+        0.2784089822434166,
+        0.28054386193028813,
+        0.27999003139018813,
+        0.2690477096719137
+      ],
+      "skill_media": 0.27665322710553025,
+      "skill_ic95": [
+        0.2707931561744126,
+        0.28251329803664793
+      ],
+      "skill_media_paridade5": 0.27665322710553025,
+      "skill_ic95_paridade5": [
+        0.2707931561744126,
+        0.28251329803664793
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.0,
+      "violacoes_acima_1m_media_paridade5": 0.0,
+      "violacoes_acima_1m_max": 0,
+      "violacoes_acima_10cm_media": 0.0,
+      "violacao_max_m_pior": 0.0018,
+      "quadrantes_zero_por_testemunha_total": 8,
+      "quadrantes_com_medicao_total": 12,
+      "uso_do_orcamento_media": 0.8996349206349207,
+      "cobertura_testemunha": 0.6,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.25,
+      "teto": "x1",
+      "arquivo": "results/ofat_mlp_sv025.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.2661045094426544,
+        0.2701708294393597,
+        0.26925518025752293,
+        0.2749064884718015,
+        0.26888825106147923
+      ],
+      "skill_media": 0.26986505173456354,
+      "skill_ic95": [
+        0.2658908857300714,
+        0.2738392177390557
+      ],
+      "skill_media_paridade5": 0.26986505173456354,
+      "skill_ic95_paridade5": [
+        0.2658908857300714,
+        0.2738392177390557
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.0,
+      "violacoes_acima_1m_media_paridade5": 0.0,
+      "violacoes_acima_1m_max": 0,
+      "violacoes_acima_10cm_media": 0.0,
+      "violacao_max_m_pior": 0.0,
+      "quadrantes_zero_por_testemunha_total": 4,
+      "quadrantes_com_medicao_total": 16,
+      "uso_do_orcamento_media": 0.8546349206349207,
+      "cobertura_testemunha": 0.8,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.35,
+      "teto": "x1",
+      "arquivo": "results/baseline_mlp_b4s035.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 1,
+      "skill_por_semente": [
+        0.2575476827134316,
+        0.2598845304554347,
+        0.26317750652399713,
+        0.2695571117185512,
+        0.26353598204664547
+      ],
+      "skill_media": 0.262740562691612,
+      "skill_ic95": [
+        0.25710458855860546,
+        0.26837653682461854
+      ],
+      "skill_media_paridade5": 0.262740562691612,
+      "skill_ic95_paridade5": [
+        0.25710458855860546,
+        0.26837653682461854
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.0,
+      "violacoes_acima_1m_media_paridade5": 0.0,
+      "violacoes_acima_1m_max": 0,
+      "violacoes_acima_10cm_media": 0.0,
+      "violacao_max_m_pior": 0.0001,
+      "quadrantes_zero_por_testemunha_total": 14,
+      "quadrantes_com_medicao_total": 6,
+      "uso_do_orcamento_media": 0.8272698412698413,
+      "cobertura_testemunha": 0.3,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    },
+    {
+      "familia": "mlp",
+      "lambda": 0.5,
+      "teto": "x1",
+      "arquivo": "results/ofat_mlp_sv05.json",
+      "sementes": [
+        7,
+        31,
+        42,
+        123,
+        2024
+      ],
+      "n_sementes": 5,
+      "n_invocacoes": 2,
+      "skill_por_semente": [
+        0.24811215539744327,
+        0.24991416798703803,
+        0.25235361174376997,
+        0.2625295589495659,
+        0.25060254678479793
+      ],
+      "skill_media": 0.252702408172523,
+      "skill_ic95": [
+        0.24562523181603693,
+        0.25977958452900907
+      ],
+      "skill_media_paridade5": 0.252702408172523,
+      "skill_ic95_paridade5": [
+        0.24562523181603693,
+        0.25977958452900907
+      ],
+      "n_sementes_paridade": 5,
+      "violacoes_acima_1m_por_semente": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "violacoes_acima_1m_media": 0.0,
+      "violacoes_acima_1m_media_paridade5": 0.0,
+      "violacoes_acima_1m_max": 0,
+      "violacoes_acima_10cm_media": 0.0,
+      "violacao_max_m_pior": 0.0005,
+      "quadrantes_zero_por_testemunha_total": 10,
+      "quadrantes_com_medicao_total": 10,
+      "uso_do_orcamento_media": 0.7960793650793652,
+      "cobertura_testemunha": 0.5,
+      "nota_cobertura": "fracao das 20 celulas (quadrante x semente) com testemunha de admissibilidade efetivamente gravada; violacao 'zero' fora dessa cobertura e ausencia de medicao, nao conformidade fisica (R1)"
+    }
+  ],
+  "sha256_pontos_recorte": "85a1fc4e0198c5d7711d05ed5c382707b26a37d2358f11ad782a9dd6a685d611"
+}

@@ -1,0 +1,218 @@
+{
+  "_proveniencia": {
+    "script": "manifesto_features.py",
+    "sha256_script": "2fc3fdd55ee75122e05cd5397cb637e5ae9c3aa51b9b1f2d24655fc907084620",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-08-19T20:33",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.0.0",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/glo30_amazonia_Q1.npz",
+      "sha256": "1fd3eb1a1ee78c1076f7fba83a3222c38b7bbcf94f68ffb3a614449539f9e0fd",
+      "bytes": 44856830,
+      "mtime": "2026-08-02 20:05"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/s2_amazonia_Q1.npz",
+      "sha256": "389e727029f415f052042b7c8c6e8f1b14ddc2f5a699af5c9203bdb7a0d99355",
+      "bytes": 389382817,
+      "mtime": "2026-08-06 18:22"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/s1_umida_amazonia_Q1.npz",
+      "sha256": "60539740ca9910b8388cf03c551e3809f853f40ac3b7ed6b04ea870979c71046",
+      "bytes": 220991443,
+      "mtime": "2026-08-06 21:11"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/s1_seca_amazonia_Q1.npz",
+      "sha256": "5a781d232d093356cc3e6fac36bfdf257ded07895a65903203bce3fcea61eb45",
+      "bytes": 221353335,
+      "mtime": "2026-08-06 21:12"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/agua_jrc_amazonia_Q1.npz",
+      "sha256": "1a69d0c882e52e87fbdd0e89f90ae12c74f35966945d95e56951f9b95a7f243a",
+      "bytes": 364942,
+      "mtime": "2026-08-18 19:18"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/alos_amazonia_Q1.npz",
+      "sha256": "399a1d219e7be0324208a6cef3bb9ac297f951f05f05561e338f7a7a3db7389e",
+      "bytes": 127117670,
+      "mtime": "2026-08-04 20:35"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/palsar2_amazonia_Q1.npz",
+      "sha256": "972c2ac632dea632baa2d5377599e04f95d2a6fdd1c02844302232872bc5e76f",
+      "bytes": 54045175,
+      "mtime": "2026-08-02 20:07"
+    },
+    {
+      "caminho": "DATA_ROOT/SATELITES/laterais/rotulos_amazonia_Q1.npz",
+      "sha256": "015d0347d445bf9a0a4df08758fb1ea0d10fdb3e3a753d140e90e476f4147cf9",
+      "bytes": 11060217,
+      "mtime": "2026-08-07 13:34"
+    }
+  ],
+  "gerado_em": "2026-08-19 20:33",
+  "fonte": "carregar_v23('amazonia','Q1'), the actual training path; np.load intercepted: fontes_lidas = every file opened",
+  "largura_X": 44,
+  "dimensao_declarada": 44,
+  "consistente": true,
+  "familias": {
+    "topo": {
+      "colunas": [
+        0,
+        8
+      ],
+      "n": 8,
+      "nomes": [
+        "elevation",
+        "slope",
+        "aspect_cos",
+        "aspect_sin",
+        "curvature",
+        "tpi",
+        "amplitude3x3",
+        "roughness"
+      ]
+    },
+    "optico": {
+      "colunas": [
+        8,
+        13
+      ],
+      "n": 5,
+      "nomes": [
+        "ndvi",
+        "ndwi",
+        "bsi",
+        "bright",
+        "shadow"
+      ]
+    },
+    "agua": {
+      "colunas": [
+        13,
+        15
+      ],
+      "n": 2,
+      "nomes": [
+        "agua_ocorrencia",
+        "agua_sazonal"
+      ]
+    },
+    "alos_l": {
+      "colunas": [
+        15,
+        19
+      ],
+      "n": 4,
+      "nomes": [
+        "l_hh_asc",
+        "l_hv_asc",
+        "l_rvi_asc",
+        "l_n_asc"
+      ]
+    },
+    "palsar2": {
+      "colunas": [
+        19,
+        21
+      ],
+      "n": 2,
+      "nomes": [
+        "p2_hh",
+        "p2_hv"
+      ]
+    },
+    "s1_umida": {
+      "colunas": [
+        21,
+        28
+      ],
+      "n": 7,
+      "nomes": [
+        "c_vv_u",
+        "c_vh_u",
+        "c_rvi_u",
+        "c_sdvv_u",
+        "c_sdvh_u",
+        "c_ang_u",
+        "c_nobs_u"
+      ]
+    },
+    "s1_seca": {
+      "colunas": [
+        28,
+        35
+      ],
+      "n": 7,
+      "nomes": [
+        "c_vv_s",
+        "c_vh_s",
+        "c_rvi_s",
+        "c_sdvv_s",
+        "c_sdvh_s",
+        "c_ang_s",
+        "c_nobs_s"
+      ]
+    },
+    "s2_amplitude": {
+      "colunas": [
+        35,
+        40
+      ],
+      "n": 5,
+      "nomes": [
+        "o_ndvi_p10",
+        "o_ndvi_p90",
+        "o_ndwi_p10",
+        "o_ndwi_p90",
+        "o_nobs"
+      ]
+    },
+    "regime": {
+      "colunas": [
+        40,
+        44
+      ],
+      "n": 4,
+      "nomes": [
+        "agua_regime",
+        "solo_exposto",
+        "dossel_denso",
+        "dossel_esparso"
+      ]
+    }
+  },
+  "observacao_b2": {
+    "colunas": [
+      44,
+      46
+    ],
+    "n": 2,
+    "nomes": [
+      "obs_val",
+      "obs_flg"
+    ],
+    "nota": "added by B2 (inductive kriging); scale measured only on the observed training anchors"
+  },
+  "d_in_modelo": 46,
+  "d_in_checkpoint": 46,
+  "confere_checkpoint": true,
+  "versao_anterior": "manifesto_features_46_v1_sem_fontes_2026-08-13.json (kept; _fontes empty)"
+}

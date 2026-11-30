@@ -1,0 +1,199 @@
+{
+  "_proveniencia": {
+    "script": "gerar_fig3_mapa.py",
+    "sha256_script": "aad725bbe868c4d111dcdfaddb05327f242f586fa2ff8dd03519e5b3aa03485f",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-10-10T14:24",
+    "versoes": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.post1",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed7.npz",
+      "sha256": "b2ae95c70caef15322cd99b7815c6163ac671feeb0a9f8d7a30c2976e2e269cc",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed31.npz",
+      "sha256": "47483fbdc83d5127799b7a01182017ece692651b4f797d88efbaae9fa20795e0",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed42.npz",
+      "sha256": "b065964e52c3648e6639176f2efc37100b2bbb2b514e19ff517c61c936eb1998",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed123.npz",
+      "sha256": "e5cae136784d629b10e6d284d865ae2eb7152e1aa3ba2f97bf77d36f2f12d3e3",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed2024.npz",
+      "sha256": "9616720901be153a82cfc87bc0647d1a1065bfd0bd87790e05a98e9782a1cb72",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed7.npz",
+      "sha256": "8f4164aedfdb4ad922cab62f3b4b34436e7c76deffe530c125224c41702bee61",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed31.npz",
+      "sha256": "3766010c9c420b868478a64442049bf6390bf029350d66584fd5ad69fd134327",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed42.npz",
+      "sha256": "ceb0db4cbfc2cc479a6d4135ab5b2fd18d84cf54b88c920b650048c90af523cf",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed123.npz",
+      "sha256": "c7cd87f784980f77650376028e41ce656510e6383259fc4ec777a8dd68ad82d2",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed2024.npz",
+      "sha256": "7a26ea46817c319f1c272e3166e6d681fa4b61e35653d8a1d87034f3f8275e59",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    }
+  ],
+  "figura": "fig3",
+  "fontes": [
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed7.npz",
+      "sha256": "b2ae95c70caef153"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed31.npz",
+      "sha256": "47483fbdc83d5127"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed42.npz",
+      "sha256": "b065964e52c3648e"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed123.npz",
+      "sha256": "e5cae136784d629b"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed2024.npz",
+      "sha256": "9616720901be153a"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed7.npz",
+      "sha256": "8f4164aedfdb4ad9"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed31.npz",
+      "sha256": "3766010c9c420b86"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed42.npz",
+      "sha256": "ceb0db4cbfc2cc47"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed123.npz",
+      "sha256": "c7cd87f784980f77"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed2024.npz",
+      "sha256": "7a26ea46817c319f"
+    }
+  ],
+  "numeros": {
+    "janela": {
+      "quadrante": "Q3",
+      "linha0_local": 2400,
+      "coluna0_local": 1500,
+      "linha0_mosaico": 6000,
+      "coluna0_mosaico": 1500,
+      "lado_celulas": 300,
+      "lado_km_x": 9.257,
+      "lado_km_y": 9.215
+    },
+    "criterio": {
+      "janela": 300,
+      "passo": 100,
+      "pisos": {
+        "dossel_denso": 0.25,
+        "dossel_esparso": 0.1,
+        "solo_exposto": 0.05
+      },
+      "escolha": "highest Shannon entropy of the 4 classes",
+      "n_elegiveis": 19,
+      "entropia": 1.243065993397185,
+      "partes_classes": {
+        "agua_regime": 0.21753333333333333,
+        "solo_exposto": 0.08044444444444444,
+        "dossel_denso": 0.4467888888888889,
+        "dossel_esparso": 0.2552333333333333
+      }
+    },
+    "receita": "lambda = 0.35, nominal cap (x1), mean over seeds [7, 31, 42, 123, 2024]",
+    "escalas": {
+      "delta_grafo_m": [
+        -1.447194676984509e-06,
+        12.47441291809082
+      ],
+      "dif_lim_m": 5.605037212371826,
+      "corte": "percentiles 1 and 99 (panel b) and 99 of |dif| (panel c); values outside saturate (extend)"
+    },
+    "notas_legenda": {
+      "classes": "argmax das pertinencias",
+      "media": "mean of Delta-hat over the 5 seeds, not a trained model",
+      "painel_c": "disagreement between the networks, not accuracy"
+    },
+    "por_classe_na_janela": {
+      "agua_regime": {
+        "frac": 0.21753333333333333,
+        "delta_grafo_mediana_m": -1.0436192496854346e-06,
+        "dif_grafo_menos_pontual_mediana_m": -1.3964503523311578e-05,
+        "dif_abs_mediana_m": 1.396734114678111e-05
+      },
+      "solo_exposto": {
+        "frac": 0.08044444444444444,
+        "delta_grafo_mediana_m": 6.172248845359718e-08,
+        "dif_grafo_menos_pontual_mediana_m": -1.3049675544607453e-05,
+        "dif_abs_mediana_m": 1.3102049706503749e-05
+      },
+      "dossel_denso": {
+        "frac": 0.4467888888888889,
+        "delta_grafo_mediana_m": 2.7357230186462402,
+        "dif_grafo_menos_pontual_mediana_m": 0.5617642998695374,
+        "dif_abs_mediana_m": 0.8361103534698486
+      },
+      "dossel_esparso": {
+        "frac": 0.2552333333333333,
+        "delta_grafo_mediana_m": 0.05411987006664276,
+        "dif_grafo_menos_pontual_mediana_m": 0.00010245190060231835,
+        "dif_abs_mediana_m": 0.05665190890431404
+      }
+    },
+    "_pagina_in": {
+      "largura": 3.5,
+      "altura": 1.637
+    }
+  }
+}

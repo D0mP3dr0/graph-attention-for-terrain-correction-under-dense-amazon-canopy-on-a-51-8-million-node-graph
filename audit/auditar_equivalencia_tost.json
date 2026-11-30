@@ -1,0 +1,180 @@
+{
+  "_proveniencia": {
+    "script": "auditar_equivalencia_tost.py",
+    "sha256_script": "e6f2377bd2f2a3769cbfd81f92aa15d704c805a18b47b2570f38a39bae808356",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-10-10T14:55",
+    "versoes": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.post1",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "auditar_tradeoff_suavidade_x1.json",
+      "sha256": "366a2d5a4e61de98b73692d3622b06ab7725d771b3d96249ec39886ca066801b",
+      "bytes": 14239,
+      "mtime": "2026-08-30 20:59"
+    },
+    {
+      "caminho": "auditar_regime_reserva.json",
+      "sha256": "d496d85e000542f04a414dc69bf24fc260b204bd90f54243437ba34fb08c34bd",
+      "bytes": 25131,
+      "mtime": "2026-09-03 00:07"
+    },
+    {
+      "caminho": "comparar_ofat_suavidade.py",
+      "sha256": "b33d626e6ca23d6afa05877bf6b14e48514d2f2322526e5c594ef0a79dadd43e",
+      "bytes": 5597,
+      "mtime": "2026-08-10 00:10"
+    }
+  ],
+  "pergunta": "Is the graph equivalent to the pointwise control in the adopted recipe, and with what resolution per class?",
+  "metodo": "TOST with Student's t, n-1 = 4 d.f., alpha = 0.05; equivalence at margin delta iff the 90% CI of the paired contrast lies within (-delta, +delta); unit of inference = seed, conditional on the fixed reserves of this region",
+  "confirmatorio_skill": {
+    "contraste": "graph skill - MLP skill, paired by seed, union of the reserves",
+    "configuracao": "lambda = 0.35, cap x1",
+    "sementes": [
+      7,
+      31,
+      42,
+      123,
+      2024
+    ],
+    "diferencas_por_semente": {
+      "7": 0.0034310447901010344,
+      "31": 0.0027966593571181475,
+      "42": 0.004437312593778053,
+      "123": -0.00022598476985152827,
+      "2024": -0.005379073808329193
+    },
+    "n": 5,
+    "media": 0.0010119916325633028,
+    "ep": 0.0017769071978595917,
+    "ic90": [
+      -0.0027761022667943595,
+      0.004800085531920965
+    ],
+    "ic95": [
+      -0.003921493659324687,
+      0.005945476924451293
+    ],
+    "margem_fixada_antes_skill": 0.01,
+    "fonte_da_margem": "comparar_ofat_suavidade.py: TOL_SKILL, skill tolerance of the lambda rule (commit of 09/08/2026)",
+    "tost": {
+      "margem": 0.01,
+      "p_inferior": 0.0017236729908054471,
+      "p_superior": 0.0035947223249759063,
+      "p_tost": 0.0035947223249759063,
+      "equivalente_a_alfa_005": true
+    }
+  },
+  "descritivo_por_classe": {
+    "dossel_denso": {
+      "n_nos_uniao": 151180,
+      "sementes": [
+        "7",
+        "31",
+        "42",
+        "123",
+        "2024"
+      ],
+      "diferencas_por_semente_m": {
+        "7": -0.03846903661994627,
+        "31": -0.031225529340291658,
+        "42": -0.05300407330184598,
+        "123": -0.009726437214648165,
+        "2024": 0.02731362316150765
+      },
+      "n": 5,
+      "media_m": -0.021022290663044885,
+      "ep_m": 0.0139557986427278,
+      "ic90_m": [
+        -0.050773915150165966,
+        0.008729333824076192
+      ],
+      "ic95_m": [
+        -0.059769799493772494,
+        0.017725218167682726
+      ],
+      "limite_superior_ic90_m": 0.008729333824076192,
+      "menor_margem_sustentada_m": 0.050773915150165966,
+      "menor_margem_sustentada_pct_mae_grafo": 0.8476578141187003,
+      "mae_grafo_m": 5.989907047922988,
+      "tost_margens_referencia_m": [
+        {
+          "margem": 0.05,
+          "p_inferior": 0.05322838091295534,
+          "p_superior": 0.003517965629378189,
+          "p_tost": 0.05322838091295534,
+          "equivalente_a_alfa_005": false
+        },
+        {
+          "margem": 0.1,
+          "p_inferior": 0.0024028269681833914,
+          "p_superior": 0.0004865483743137694,
+          "p_tost": 0.0024028269681833914,
+          "equivalente_a_alfa_005": true
+        }
+      ],
+      "natureza": "descriptive: resolution of the 90% CI, not an equivalence criterion"
+    },
+    "dossel_esparso": {
+      "n_nos_uniao": 3866,
+      "sementes": [
+        "7",
+        "31",
+        "42",
+        "123",
+        "2024"
+      ],
+      "diferencas_por_semente_m": {
+        "7": 0.34422892877861955,
+        "31": 0.28937940627136083,
+        "42": 0.4564191020959658,
+        "123": 0.3761959565592381,
+        "2024": 0.5586944420721265
+      },
+      "n": 5,
+      "media_m": 0.40498356715546213,
+      "ep_m": 0.04698766962944647,
+      "ic90_m": [
+        0.30481305465894837,
+        0.5051540796519759
+      ],
+      "ic95_m": [
+        0.2745248818081345,
+        0.5354422525027898
+      ],
+      "limite_superior_ic90_m": 0.5051540796519759,
+      "menor_margem_sustentada_m": 0.5051540796519759,
+      "menor_margem_sustentada_pct_mae_grafo": 10.224547942332288,
+      "mae_grafo_m": 4.940600626072734,
+      "tost_margens_referencia_m": [
+        {
+          "margem": 0.05,
+          "p_inferior": 0.00031827956458940765,
+          "p_superior": 0.9991775196430135,
+          "p_tost": 0.9991775196430135,
+          "equivalente_a_alfa_005": false
+        },
+        {
+          "margem": 0.1,
+          "p_inferior": 0.0002124650270192152,
+          "p_superior": 0.9985473120964372,
+          "p_tost": 0.9985473120964372,
+          "equivalente_a_alfa_005": false
+        }
+      ],
+      "natureza": "descriptive: resolution of the 90% CI, not an equivalence criterion"
+    }
+  }
+}

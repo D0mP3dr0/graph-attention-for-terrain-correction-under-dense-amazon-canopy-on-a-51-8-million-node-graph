@@ -1,0 +1,882 @@
+{
+  "_proveniencia": {
+    "script": "auditar_regime_reserva.py",
+    "sha256_script": "e18d9ae333459bc2ad8b4629b0e1d8412558d0b3f1dc0ccec6d1e9a557f6a7e7",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-09-03T00:07",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035.json",
+      "sha256": "e70c0d3bf5b7eaeb9760fbfe02811de9e7cb8541bb95524dc20879a6faa2ca84",
+      "bytes": 3661844,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "auditar_regime_congelado.json",
+      "sha256": "3c4170a916101c0d5fe7021fe3855c9ef3a77144e2e9c19f3cab2024c0ae1dd9",
+      "bytes": 24386,
+      "mtime": "2026-09-03 00:02"
+    },
+    {
+      "caminho": "auditar_predicao_nula.json",
+      "sha256": "481517e366d770d88cd9754db0b32a3f21b77f42e7f91e73bf13de2859ed8d5f",
+      "bytes": 113729,
+      "mtime": "2026-09-03 00:07"
+    }
+  ],
+  "split": "reserva_final",
+  "sementes": [
+    7,
+    31,
+    42,
+    123,
+    2024
+  ],
+  "agregacao": "MAE of the union = per-quadrant mean weighted by n (rule of reserva_uniao.nota of the source artifact); CI95 t(4 d.f.)=2.7764451051977987",
+  "piso_n_min_aplicado": 30,
+  "quadrantes_excluidos_pelo_piso": {
+    "agua": {
+      "Q1": "absent (class without an entry in II_por_regime)"
+    },
+    "solo_exposto": {
+      "Q1": "absent (class without an entry in II_por_regime)"
+    }
+  },
+  "limiar_degenerado_aplicado": 0.99,
+  "q1_degenerado": true,
+  "nota_q1": "Q1 enters the union and por_quadrante (C3); the degenerado flag marks a dossel_denso fraction > 0.99 in the reserve; the PER-QUADRANT reading of Q1 describes a 99% single-class subset",
+  "guarda_g2_criterio_fisico": {
+    "regra": "a diagnostic class must be NAO_NULA in auditar_predicao_nula.json; NULA/MISTA aborts (C1)",
+    "escopo": {
+      "por_classe": {
+        "agua": {
+          "quadrantes": [
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "runs": [
+            "gatv2_seed123",
+            "gatv2_seed2024",
+            "gatv2_seed31",
+            "gatv2_seed42",
+            "gatv2_seed7",
+            "mlp_seed123",
+            "mlp_seed2024",
+            "mlp_seed31",
+            "mlp_seed42",
+            "mlp_seed7"
+          ],
+          "n_celulas_medidas": 30
+        },
+        "solo_exposto": {
+          "quadrantes": [
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "runs": [
+            "gatv2_seed123",
+            "gatv2_seed2024",
+            "gatv2_seed31",
+            "gatv2_seed42",
+            "gatv2_seed7",
+            "mlp_seed123",
+            "mlp_seed2024",
+            "mlp_seed31",
+            "mlp_seed42",
+            "mlp_seed7"
+          ],
+          "n_celulas_medidas": 30
+        },
+        "dossel_denso": {
+          "quadrantes": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "runs": [
+            "gatv2_seed123",
+            "gatv2_seed2024",
+            "gatv2_seed31",
+            "gatv2_seed42",
+            "gatv2_seed7",
+            "mlp_seed123",
+            "mlp_seed2024",
+            "mlp_seed31",
+            "mlp_seed42",
+            "mlp_seed7"
+          ],
+          "n_celulas_medidas": 40
+        },
+        "dossel_esparso": {
+          "quadrantes": [
+            "Q1",
+            "Q2",
+            "Q3",
+            "Q4"
+          ],
+          "runs": [
+            "gatv2_seed123",
+            "gatv2_seed2024",
+            "gatv2_seed31",
+            "gatv2_seed42",
+            "gatv2_seed7",
+            "mlp_seed123",
+            "mlp_seed2024",
+            "mlp_seed31",
+            "mlp_seed42",
+            "mlp_seed7"
+          ],
+          "n_celulas_medidas": 40
+        }
+      },
+      "uniao_das_classes": {
+        "quadrantes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "runs": [
+          "gatv2_seed123",
+          "gatv2_seed2024",
+          "gatv2_seed31",
+          "gatv2_seed42",
+          "gatv2_seed7",
+          "mlp_seed123",
+          "mlp_seed2024",
+          "mlp_seed31",
+          "mlp_seed42",
+          "mlp_seed7"
+        ],
+        "n_celulas_medidas": 40,
+        "nota": "union over the 4 classes; do NOT use as the scope of a specific class (B-c)"
+      }
+    },
+    "veredito_s6_diagnosticas": {
+      "dossel_denso": "NAO_NULA in the measured scope (Q1+Q2+Q3+Q4/reserva_final/10 runs, 40 cells; fraction of the union population covered: 1.0000)",
+      "dossel_esparso": "NAO_NULA in the measured scope (Q1+Q2+Q3+Q4/reserva_final/10 runs, 40 cells; fraction of the union population covered: 1.0000)"
+    }
+  },
+  "escopo_s6": {
+    "por_classe": {
+      "agua": {
+        "quadrantes": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "runs": [
+          "gatv2_seed123",
+          "gatv2_seed2024",
+          "gatv2_seed31",
+          "gatv2_seed42",
+          "gatv2_seed7",
+          "mlp_seed123",
+          "mlp_seed2024",
+          "mlp_seed31",
+          "mlp_seed42",
+          "mlp_seed7"
+        ],
+        "n_celulas_medidas": 30
+      },
+      "solo_exposto": {
+        "quadrantes": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "runs": [
+          "gatv2_seed123",
+          "gatv2_seed2024",
+          "gatv2_seed31",
+          "gatv2_seed42",
+          "gatv2_seed7",
+          "mlp_seed123",
+          "mlp_seed2024",
+          "mlp_seed31",
+          "mlp_seed42",
+          "mlp_seed7"
+        ],
+        "n_celulas_medidas": 30
+      },
+      "dossel_denso": {
+        "quadrantes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "runs": [
+          "gatv2_seed123",
+          "gatv2_seed2024",
+          "gatv2_seed31",
+          "gatv2_seed42",
+          "gatv2_seed7",
+          "mlp_seed123",
+          "mlp_seed2024",
+          "mlp_seed31",
+          "mlp_seed42",
+          "mlp_seed7"
+        ],
+        "n_celulas_medidas": 40
+      },
+      "dossel_esparso": {
+        "quadrantes": [
+          "Q1",
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "runs": [
+          "gatv2_seed123",
+          "gatv2_seed2024",
+          "gatv2_seed31",
+          "gatv2_seed42",
+          "gatv2_seed7",
+          "mlp_seed123",
+          "mlp_seed2024",
+          "mlp_seed31",
+          "mlp_seed42",
+          "mlp_seed7"
+        ],
+        "n_celulas_medidas": 40
+      }
+    },
+    "uniao_das_classes": {
+      "quadrantes": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "runs": [
+        "gatv2_seed123",
+        "gatv2_seed2024",
+        "gatv2_seed31",
+        "gatv2_seed42",
+        "gatv2_seed7",
+        "mlp_seed123",
+        "mlp_seed2024",
+        "mlp_seed31",
+        "mlp_seed42",
+        "mlp_seed7"
+      ],
+      "n_celulas_medidas": 40,
+      "nota": "union over the 4 classes; do NOT use as the scope of a specific class (B-c)"
+    },
+    "nota": "scope DERIVED from the cells listed in the S6 verdict, PER CLASS (v5/B-c); the fraction below states how much of this artifact's union population the S6 physical criterion actually covered within the class",
+    "fracao_da_uniao_coberta_por_classe": {
+      "agua": 1.0,
+      "solo_exposto": 1.0,
+      "dossel_denso": 1.0,
+      "dossel_esparso": 1.0
+    }
+  },
+  "classes_diagnosticas": {
+    "dossel_denso": {
+      "quadrantes_na_uniao": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "n_nos_uniao": 151180,
+      "mae_uniao_gatv2": {
+        "media": 5.989907047922988,
+        "dp": 0.030290314855368712,
+        "ic95": [
+          5.9522966544728195,
+          6.027517441373156
+        ],
+        "n_sementes": 5,
+        "por_semente": {
+          "7": 6.018165805299125,
+          "31": 6.0007655951881835,
+          "42": 5.963453642668146,
+          "123": 5.952161904699132,
+          "2024": 6.014988291760352
+        }
+      },
+      "mae_uniao_mlp": {
+        "media": 6.010929338586033,
+        "dp": 0.03711116358096335,
+        "ic95": [
+          5.9648497428361,
+          6.057008934335966
+        ],
+        "n_sementes": 5,
+        "por_semente": {
+          "7": 6.056634841919071,
+          "31": 6.031991124528475,
+          "42": 6.016457715969992,
+          "123": 5.96188834191378,
+          "2024": 5.987674668598844
+        }
+      },
+      "contraste_pareado_gatv2_menos_mlp_m": {
+        "media": -0.021022290663044885,
+        "dp": 0.031206114445438665,
+        "ic95": [
+          -0.05976979949377258,
+          0.017725218167682803
+        ],
+        "n_sementes": 5
+      }
+    },
+    "dossel_esparso": {
+      "quadrantes_na_uniao": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "n_nos_uniao": 3866,
+      "mae_uniao_gatv2": {
+        "media": 4.940600626072734,
+        "dp": 0.046141646113218866,
+        "ic95": [
+          4.883308205276092,
+          4.997893046869376
+        ],
+        "n_sementes": 5,
+        "por_semente": {
+          "7": 4.9821087687483,
+          "31": 4.951884906525077,
+          "42": 4.97956816791193,
+          "123": 4.873069659453628,
+          "2024": 4.916371627724732
+        }
+      },
+      "mae_uniao_mlp": {
+        "media": 4.535617058917271,
+        "dp": 0.12234934605332064,
+        "ic95": [
+          4.383700280719089,
+          4.687533837115454
+        ],
+        "n_sementes": 5,
+        "por_semente": {
+          "7": 4.63787983996968,
+          "31": 4.662505500253716,
+          "42": 4.523149065815964,
+          "123": 4.49687370289439,
+          "2024": 4.357677185652605
+        }
+      },
+      "contraste_pareado_gatv2_menos_mlp_m": {
+        "media": 0.40498356715546213,
+        "dp": 0.10506762339574467,
+        "ic95": [
+          0.2745248818081342,
+          0.53544225250279
+        ],
+        "n_sementes": 5
+      }
+    }
+  },
+  "leitura": {
+    "_natureza": "DESCRIPTION verified a posteriori over 5 seeds; NOT a pre-registered test, does NOT license a superiority sentence and is NOT a headline number (the floor for a headline is >=10 seeds). Contrast = MAE(gatv2) - MAE(mlp) on the union, paired by seed: positive means a LARGER error for the GATv2.",
+    "dossel_denso": {
+      "contraste_m": -0.021022290663044885,
+      "ic95": [
+        -0.05976979949377258,
+        0.017725218167682803
+      ],
+      "frase": "contrast undecided: the CI95 of the paired contrast crosses zero (see _natureza)"
+    },
+    "dossel_esparso": {
+      "contraste_m": 0.40498356715546213,
+      "ic95": [
+        0.2745248818081342,
+        0.53544225250279
+      ],
+      "frase": "positive contrast with the whole CI95 above zero: the MLP has a lower MAE in this class in this a posteriori description (see _natureza; not a pre-registered claim)"
+    }
+  },
+  "classes_nao_diagnosticas": {
+    "quais": [
+      "agua",
+      "solo_exposto"
+    ],
+    "fonte_citavel": "auditar_predicao_nula.json (S6, pre-registered physical criterion; scope PER CLASS, see escopo_s6): agua: NULA in the measured scope (Q2+Q3+Q4/reserva_final/10 runs, 30 cells); solo_exposto: MISTA in the measured scope (Q2+Q3+Q4/reserva_final/10 runs, 30 cells) (discordant cells: ['Q3/gatv2_seed7', 'Q4/gatv2_seed123', 'Q4/gatv2_seed2024', 'Q4/gatv2_seed31', 'Q4/gatv2_seed42', 'Q4/gatv2_seed7'])",
+    "por_que_s2_diagnostico": {
+      "texto_literal_criterio_SUPRIMIDO_post_hoc": "razao_resposta_vs_dossel_denso < 0.01 in every pair -> correction effectively cancelled in the class. THRESHOLD DEFINED AFTER THE FIRST RUN (30/08), with the data on screen; descriptive, NOT pre-registered. The citable sentence comes from auditar_predicao_nula (S6), not from here.",
+      "nota": "S2 is an invariance diagnosis; its NAO-DIAGNOSTICA label rests on the post hoc tier and is NOT the citable source; the citable source is S6 above. Values below are reported for transparency only, NOT citable as model error."
+    },
+    "veredito_s2": {
+      "agua": {
+        "veredito": "NAO-DIAGNOSTICA_POR_TIER_POST_HOC",
+        "tier_acionador": "SUPRIMIDO_POST_HOC",
+        "por_quadrante": {
+          "Q2": {
+            "tiers": [
+              "H2",
+              "SUPRIMIDO_POST_HOC"
+            ],
+            "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+          },
+          "Q3": {
+            "tiers": [
+              "H2",
+              "SUPRIMIDO_POST_HOC"
+            ],
+            "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+          }
+        },
+        "unanime": true
+      },
+      "solo_exposto": {
+        "veredito": "VER_POR_QUADRANTE",
+        "tier_acionador": null,
+        "por_quadrante": {
+          "Q2": {
+            "tiers": [
+              "H2",
+              "SUPRIMIDO_POST_HOC"
+            ],
+            "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair; SUPRIMIDO (post hoc): response to the model <1% of that of dossel_denso in every pair"
+          },
+          "Q3": {
+            "tiers": [
+              "H2"
+            ],
+            "texto": "H2: p not identical but the aggregate MAE coincides between runs (rel dif < 0.001) in every pair"
+          }
+        },
+        "unanime": false
+      }
+    },
+    "valores": {
+      "agua": {
+        "quadrantes_na_uniao": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "n_nos_uniao": 2156,
+        "mae_uniao_gatv2": {
+          "media": 5.528299263899313,
+          "dp": 4.101195904323682e-06,
+          "ic95": [
+            5.528294171592009,
+            5.5283043562066165
+          ],
+          "n_sementes": 5,
+          "por_semente": {
+            "7": 5.528296717465034,
+            "31": 5.528297977235189,
+            "42": 5.528306547918656,
+            "123": 5.528297791454478,
+            "2024": 5.528297285423208
+          }
+        },
+        "mae_uniao_mlp": {
+          "media": 5.52829913756843,
+          "dp": 2.3866949968896688e-06,
+          "ic95": [
+            5.5282961740951775,
+            5.528302101041683
+          ],
+          "n_sementes": 5,
+          "por_semente": {
+            "7": 5.528298439917626,
+            "31": 5.528298692933261,
+            "42": 5.528298439917626,
+            "123": 5.528303213597229,
+            "2024": 5.528296901476406
+          }
+        },
+        "contraste_pareado_gatv2_menos_mlp_m": {
+          "media": 1.2633088335434196e-07,
+          "dp": 4.967041298819519e-06,
+          "ic95": [
+            -6.041065474981131e-06,
+            6.293727241689816e-06
+          ],
+          "n_sementes": 5
+        }
+      },
+      "solo_exposto": {
+        "quadrantes_na_uniao": [
+          "Q2",
+          "Q3",
+          "Q4"
+        ],
+        "n_nos_uniao": 632,
+        "mae_uniao_gatv2": {
+          "media": 5.803160548361041,
+          "dp": 0.0018104097087642958,
+          "ic95": [
+            5.80091262780367,
+            5.8054084689184124
+          ],
+          "n_sementes": 5,
+          "por_semente": {
+            "7": 5.80600113053865,
+            "31": 5.801945060868807,
+            "42": 5.803073421309266,
+            "123": 5.803481003151664,
+            "2024": 5.8013021259368225
+          }
+        },
+        "mae_uniao_mlp": {
+          "media": 5.799617254432244,
+          "dp": 5.3949976300887895e-06,
+          "ic95": [
+            5.7996105556579165,
+            5.799623953206571
+          ],
+          "n_sementes": 5,
+          "por_semente": {
+            "7": 5.799615677398972,
+            "31": 5.799616597875764,
+            "42": 5.799615832823742,
+            "123": 5.7996263209777545,
+            "2024": 5.799611843084987
+          }
+        },
+        "contraste_pareado_gatv2_menos_mlp_m": {
+          "media": 0.0035432939287980856,
+          "dp": 0.001809118659458862,
+          "ic95": [
+            0.0012969764208693568,
+            0.0057896114367268145
+          ],
+          "n_sementes": 5
+        }
+      }
+    }
+  },
+  "por_quadrante": {
+    "gatv2": {
+      "Q1": {
+        "degenerado": true,
+        "dossel_denso": {
+          "media": 6.504277324676513,
+          "dp": 0.011814693719633385,
+          "ic95": [
+            6.48960744483504,
+            6.518947204517986
+          ],
+          "n_sementes": 5,
+          "n_nos": 22836
+        },
+        "dossel_esparso": {
+          "media": 5.087894630432129,
+          "dp": 0.1758954007569929,
+          "ic95": [
+            4.869491643862547,
+            5.306297617001711
+          ],
+          "n_sementes": 5,
+          "n_nos": 177
+        }
+      },
+      "Q2": {
+        "degenerado": false,
+        "agua": {
+          "media": 4.6328202247619625,
+          "dp": 8.529922399520072e-07,
+          "ic95": [
+            4.632819165632207,
+            4.632821283891718
+          ],
+          "n_sementes": 5,
+          "n_nos": 904
+        },
+        "solo_exposto": {
+          "media": 4.519445705413818,
+          "dp": 0.00014843413033864395,
+          "ic95": [
+            4.519261400098072,
+            4.519630010729564
+          ],
+          "n_sementes": 5,
+          "n_nos": 202
+        },
+        "dossel_denso": {
+          "media": 7.006771278381348,
+          "dp": 0.05664256952861593,
+          "ic95": [
+            6.936440239031912,
+            7.077102317730784
+          ],
+          "n_sementes": 5,
+          "n_nos": 36585
+        },
+        "dossel_esparso": {
+          "media": 4.696470832824707,
+          "dp": 0.031206880160686616,
+          "ic95": [
+            4.6577223732329225,
+            4.735219292416491
+          ],
+          "n_sementes": 5,
+          "n_nos": 338
+        }
+      },
+      "Q3": {
+        "degenerado": false,
+        "agua": {
+          "media": 8.03696346282959,
+          "dp": 1.2470909910795232e-05,
+          "ic95": [
+            8.036947978149728,
+            8.036978947509452
+          ],
+          "n_sementes": 5,
+          "n_nos": 608
+        },
+        "solo_exposto": {
+          "media": 7.168634700775146,
+          "dp": 0.0027789737518450004,
+          "ic95": [
+            7.165184149115527,
+            7.172085252434766
+          ],
+          "n_sementes": 5,
+          "n_nos": 305
+        },
+        "dossel_denso": {
+          "media": 4.891210842132568,
+          "dp": 0.05173736732904382,
+          "ic95": [
+            4.826970415758251,
+            4.955451268506885
+          ],
+          "n_sementes": 5,
+          "n_nos": 43466
+        },
+        "dossel_esparso": {
+          "media": 4.9890875816345215,
+          "dp": 0.06593777119779391,
+          "ic95": [
+            4.9072150250164235,
+            5.0709601382526195
+          ],
+          "n_sementes": 5,
+          "n_nos": 2517
+        }
+      },
+      "Q4": {
+        "degenerado": false,
+        "agua": {
+          "media": 4.416878795623779,
+          "dp": 3.205821287912676e-06,
+          "ic95": [
+            4.416874815070901,
+            4.4168827761766565
+          ],
+          "n_sementes": 5,
+          "n_nos": 644
+        },
+        "solo_exposto": {
+          "media": 4.54588680267334,
+          "dp": 0.0037090586337324284,
+          "ic95": [
+            4.541281398100607,
+            4.550492207246072
+          ],
+          "n_sementes": 5,
+          "n_nos": 125
+        },
+        "dossel_denso": {
+          "media": 5.9652200698852536,
+          "dp": 0.03789505684296117,
+          "ic95": [
+            5.918167142093464,
+            6.0122729976770435
+          ],
+          "n_sementes": 5,
+          "n_nos": 48293
+        },
+        "dossel_esparso": {
+          "media": 4.861947345733642,
+          "dp": 0.06703063402074047,
+          "ic95": [
+            4.778717820693316,
+            4.9451768707739685
+          ],
+          "n_sementes": 5,
+          "n_nos": 834
+        }
+      }
+    },
+    "mlp": {
+      "Q1": {
+        "degenerado": true,
+        "dossel_denso": {
+          "media": 6.651449966430664,
+          "dp": 0.027293189092432245,
+          "ic95": [
+            6.617560996138423,
+            6.685338936722904
+          ],
+          "n_sementes": 5,
+          "n_nos": 22836
+        },
+        "dossel_esparso": {
+          "media": 5.604183578491211,
+          "dp": 0.0988670951696009,
+          "ic95": [
+            5.481423865812133,
+            5.72694329117029
+          ],
+          "n_sementes": 5,
+          "n_nos": 177
+        }
+      },
+      "Q2": {
+        "degenerado": false,
+        "agua": {
+          "media": 4.632821464538575,
+          "dp": 1.4463187110999203e-06,
+          "ic95": [
+            4.632819668696701,
+            4.632823260380448
+          ],
+          "n_sementes": 5,
+          "n_nos": 904
+        },
+        "solo_exposto": {
+          "media": 4.5193336486816404,
+          "dp": 5.43678009557313e-07,
+          "ic95": [
+            4.51933297361623,
+            4.519334323747051
+          ],
+          "n_sementes": 5,
+          "n_nos": 202
+        },
+        "dossel_denso": {
+          "media": 7.036069297790528,
+          "dp": 0.03172666936319527,
+          "ic95": [
+            6.996675434659334,
+            7.075463160921721
+          ],
+          "n_sementes": 5,
+          "n_nos": 36585
+        },
+        "dossel_esparso": {
+          "media": 4.5332481384277346,
+          "dp": 0.03651237491622761,
+          "ic95": [
+            4.487912037005336,
+            4.578584239850133
+          ],
+          "n_sementes": 5,
+          "n_nos": 338
+        }
+      },
+      "Q3": {
+        "degenerado": false,
+        "agua": {
+          "media": 8.03696804046631,
+          "dp": 1.2514590989932442e-05,
+          "ic95": [
+            8.036952501549225,
+            8.036983579383394
+          ],
+          "n_sementes": 5,
+          "n_nos": 608
+        },
+        "solo_exposto": {
+          "media": 7.166065311431884,
+          "dp": 1.1010705869576724e-05,
+          "ic95": [
+            7.166051639834811,
+            7.1660789830289575
+          ],
+          "n_sementes": 5,
+          "n_nos": 305
+        },
+        "dossel_denso": {
+          "media": 4.6740906715393065,
+          "dp": 0.13015578746309928,
+          "ic95": [
+            4.512480916088515,
+            4.835700426990098
+          ],
+          "n_sementes": 5,
+          "n_nos": 43466
+        },
+        "dossel_esparso": {
+          "media": 4.467009162902832,
+          "dp": 0.18845502248794443,
+          "ic95": [
+            4.23301134619887,
+            4.7010069796067935
+          ],
+          "n_sementes": 5,
+          "n_nos": 2517
+        }
+      },
+      "Q4": {
+        "degenerado": false,
+        "agua": {
+          "media": 4.416872310638428,
+          "dp": 5.855591366961956e-06,
+          "ic95": [
+            4.416865039961439,
+            4.416879581315416
+          ],
+          "n_sementes": 5,
+          "n_nos": 644
+        },
+        "solo_exposto": {
+          "media": 4.534422302246094,
+          "dp": 2.132480599880018e-07,
+          "ic95": [
+            4.5344220374636555,
+            4.534422567028533
+          ],
+          "n_sementes": 5,
+          "n_nos": 125
+        },
+        "dossel_denso": {
+          "media": 6.134660625457764,
+          "dp": 0.03998478425795589,
+          "ic95": [
+            6.085012958368716,
+            6.184308292546812
+          ],
+          "n_sementes": 5,
+          "n_nos": 48293
+        },
+        "dossel_esparso": {
+          "media": 4.51685266494751,
+          "dp": 0.08311343497476399,
+          "ic95": [
+            4.413653704972296,
+            4.6200516249227235
+          ],
+          "n_sementes": 5,
+          "n_nos": 834
+        }
+      }
+    }
+  }
+}

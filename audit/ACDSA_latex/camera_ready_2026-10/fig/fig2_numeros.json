@@ -1,0 +1,72 @@
+{
+  "figura": "fig2",
+  "fontes": [
+    {
+      "caminho": "manifesto_features_46.json",
+      "sha256": "b4e33cff9d6dfc4d"
+    },
+    {
+      "caminho": "contagem_arestas.json",
+      "sha256": "701a483db07f9c73"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29e"
+    },
+    {
+      "caminho": "auditar_paridade_capacidade.json",
+      "sha256": "448bedb643f8dd13"
+    },
+    {
+      "caminho": "folha_de_fatos_acdsa.json",
+      "sha256": "cd4fabdd3c43239e"
+    }
+  ],
+  "numeros": {
+    "canais": {
+      "topo": 8,
+      "optico": 10,
+      "sar": 20,
+      "agua": 30,
+      "regime": 4,
+      "observacao": 2,
+      "d_in": 46
+    },
+    "reticulado": {
+      "grau_medio": 7.996666975308642,
+      "arestas_uniao": 414547216,
+      "nos_uniao": 51840000,
+      "descricao": "3600x3600 8-connected, 4 quadrants, no edge between quadrants (G5)"
+    },
+    "paridade": {
+      "params_gatv2": 156929,
+      "params_mlp": 209665,
+      "razao_mlp_gatv2": 1.3360500608555461,
+      "fonte": "auditar_paridade_capacidade.json"
+    },
+    "protocolo": {
+      "buffer_celulas": 67,
+      "tetos_x1": [
+        45,
+        25,
+        18,
+        14
+      ],
+      "n_etapas": 4,
+      "n_reserva_uniao": 157847,
+      "n_seeds": 5,
+      "n_fatos_folha": 207
+    },
+    "perda": {
+      "lambda_adotado": 0.35,
+      "boost_atl08": 4,
+      "declividade": 0.083,
+      "penalidades_por_classe": "ACTIVE in the adopted recipe: the config null resolves to the measured targets (b2_transferencia.py ~3273-3282); runs record fisica.ativa=true, peso_solo 0.28, peso_agua 0.38 (ofat_suavfina_b4s035.json); mechanisms: canopy relu(-p) hinge, water |dz| on edges, bare soil |p|"
+    },
+    "nota": "schematic; columns stacked by cursor, common baseline, the anchor replaces the node, anti-overlap guard run before saving",
+    "_pagina_in": {
+      "largura": 7.16,
+      "altura": 4.513
+    }
+  }
+}

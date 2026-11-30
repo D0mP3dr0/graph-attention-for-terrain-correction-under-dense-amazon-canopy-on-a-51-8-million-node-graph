@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: >-
+  If you use the code or the records in this repository, please cite them using
+  the metadata below.
+title: >-
+  Graph Attention for Terrain Correction Under Dense Amazon Canopy on a
+  51.8-Million-Node Graph: code and records
+abstract: >-
+  Code and stamped JSON records that produce every number of the ACDSA 2027
+  paper "Graph Attention for Terrain Correction Under Dense Amazon Canopy on a
+  51.8-Million-Node Graph". Every number quoted in the paper has a line in the
+  fact sheet pointing to a stamped record and field.
+type: software
+authors:
+  - given-names: Luis Felipe Comodo
+    family-names: Seelig
+    email: seelig.felipe@eb.mil.br
+    affiliation: >-
+      Postgraduate Program in Defense Engineering (PGED), Military Institute of
+      Engineering (IME), Rio de Janeiro, Brazil
+  - given-names: Ronaldo Moreira
+    family-names: Salles
+    email: salles@ime.eb.br
+    affiliation: >-
+      Military Institute of Engineering (IME), Brazil; CIICESI, ESTG,
+      Technical University of Porto (UTP), Felgueiras, Portugal
+version: 1.0.0
+repository-code: 'https://github.com/D0mP3dr0/graph-attention-for-terrain-correction-under-dense-amazon-canopy-on-a-51-8-million-node-graph'
+url: 'https://github.com/D0mP3dr0/graph-attention-for-terrain-correction-under-dense-amazon-canopy-on-a-51-8-million-node-graph'
+license: MIT
+keywords:
+  - graph neural network
+  - digital elevation model
+  - terrain correction
+  - spaceborne lidar
+  - reproducibility
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Graph Attention for Terrain Correction Under Dense Amazon Canopy on a
+    51.8-Million-Node Graph
+  authors:
+    - given-names: Luis Felipe Comodo
+      family-names: Seelig
+    - given-names: Ronaldo Moreira
+      family-names: Salles
+  conference:
+    name: >-
+      International Conference on Artificial Intelligence, Computer, Data
+      Sciences and Applications (ACDSA 2027)
+  year: 2027

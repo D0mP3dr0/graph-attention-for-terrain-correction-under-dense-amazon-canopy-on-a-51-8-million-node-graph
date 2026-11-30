@@ -1,0 +1,35 @@
+{
+  "_proveniencia": {
+    "script": "contar_arestas.py",
+    "commit": "82c77a1",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-08-16T12:20",
+    "versoes": {
+      "python": "3.11.9",
+      "numpy": "2.4.6",
+      "pandas": "3.0.0",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.dev20260214",
+      "xgboost": "3.2.0"
+    },
+    "retroativo": true,
+    "nota": "retroactive stamp: the artifact was written before proveniencia.py existed; the sha256 of the sources is from the time of stamping, not of the original reading",
+    "carimbo_anterior": {
+      "script": "contar_arestas.py",
+      "commit": "2f4130c",
+      "em": "2026-08-14T17:47"
+    }
+  },
+  "_fontes": [],
+  "gerado_em": "2026-08-13 19:48",
+  "reticulado": "3600x3600 8-connected, 4 quadrants, no edge between quadrants (G5)",
+  "arestas_por_quadrante_formula": 103636804,
+  "arestas_por_quadrante_gerador": 103636804,
+  "formula_confere_gerador": true,
+  "arestas_uniao": 414547216,
+  "nos_uniao": 51840000,
+  "grau_medio": 7.996666975308642
+}

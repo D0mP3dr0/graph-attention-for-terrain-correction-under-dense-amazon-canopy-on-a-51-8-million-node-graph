@@ -1,0 +1,566 @@
+{
+  "_proveniencia": {
+    "script": "auditar_ponto_adotado_10s.py",
+    "sha256_script": "e9bf9bbdb61bf69adba1a240c060b64645d17fdd23c7389cc9f0655811e60086",
+    "commit": "d35f050",
+    "tag": "v23-baseline",
+    "arvore_suja": true,
+    "host": "workstation",
+    "em": "2026-10-10T14:55",
+    "versoes": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "scipy": "1.17.0",
+      "torch": "2.10.0+cu128",
+      "torch_geometric": "2.8.0.post1",
+      "xgboost": "3.2.0"
+    }
+  },
+  "_fontes": [
+    {
+      "caminho": "auditar_tradeoff_suavidade_x1.json",
+      "sha256": "366a2d5a4e61de98b73692d3622b06ab7725d771b3d96249ec39886ca066801b",
+      "bytes": 14239,
+      "mtime": "2026-08-30 20:59"
+    },
+    {
+      "caminho": "auditar_regime_reserva.json",
+      "sha256": "d496d85e000542f04a414dc69bf24fc260b204bd90f54243437ba34fb08c34bd",
+      "bytes": 25131,
+      "mtime": "2026-09-03 00:07"
+    },
+    {
+      "caminho": "auditar_admissibilidade_exata.json",
+      "sha256": "7ae55630f738ec9e78f589229b7cd0ee77a7877bfbdb20c2829f98171012dde1",
+      "bytes": 93810,
+      "mtime": "2026-10-10 14:05"
+    },
+    {
+      "caminho": "comparar_ofat_suavidade.py",
+      "sha256": "b33d626e6ca23d6afa05877bf6b14e48514d2f2322526e5c594ef0a79dadd43e",
+      "bytes": 5597,
+      "mtime": "2026-08-10 00:10"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035.json",
+      "sha256": "345f448bdf52a29ed2f43706724746131cf370b845ad5811b7f83e67938b0bc8",
+      "bytes": 3705040,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/ofat_suavfina_b4s035_ms2.json",
+      "sha256": "5e69d3bf9515f56b68f0c62c665bcf043a3d921a6811a63f387c33e3617c6015",
+      "bytes": 3690215,
+      "mtime": "2026-08-10 11:01"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035.json",
+      "sha256": "e70c0d3bf5b7eaeb9760fbfe02811de9e7cb8541bb95524dc20879a6faa2ca84",
+      "bytes": 3661844,
+      "mtime": "2026-09-02 23:56"
+    },
+    {
+      "caminho": "results/baseline_mlp_b4s035_ms2.json",
+      "sha256": "d5306b34384d7f44f01743821b7017f1c08e99dd73ad999c1cde10cdd5a17a77",
+      "bytes": 3643609,
+      "mtime": "2026-08-12 12:03"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed7.npz",
+      "sha256": "b2ae95c70caef15322cd99b7815c6163ac671feeb0a9f8d7a30c2976e2e269cc",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed31.npz",
+      "sha256": "47483fbdc83d5127799b7a01182017ece692651b4f797d88efbaae9fa20795e0",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed42.npz",
+      "sha256": "b065964e52c3648e6639176f2efc37100b2bbb2b514e19ff517c61c936eb1998",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed123.npz",
+      "sha256": "e5cae136784d629b10e6d284d865ae2eb7152e1aa3ba2f97bf77d36f2f12d3e3",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed2024.npz",
+      "sha256": "9616720901be153a82cfc87bc0647d1a1065bfd0bd87790e05a98e9782a1cb72",
+      "bytes": 207360966,
+      "mtime": "2026-08-10 10:01"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed100.npz",
+      "sha256": "4074cec2e6d0ffb15e7e2f602cb7bd3303fbe41b82a38a552e47f4ab21acbc04",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 18:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed200.npz",
+      "sha256": "79282413a9e6e1593afdaef75c2ffafea9f6ca3296bbdbfeae14f59857ba7a53",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 18:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed300.npz",
+      "sha256": "905101017a34ba31c60fa9860f0b2cf8c24c70afaa8ab47c56aee9260e969e08",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 18:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed400.npz",
+      "sha256": "365ef41a71335de5df2637affad4fcd4e88a5e5a1733cda1fee7601447a9e971",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 18:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_seed500.npz",
+      "sha256": "9b3185a10a2ab52dc87a5d315a34b00fea4b5bb35ee682f3ed6b9e99699372ef",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 18:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed7.npz",
+      "sha256": "8f4164aedfdb4ad922cab62f3b4b34436e7c76deffe530c125224c41702bee61",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed31.npz",
+      "sha256": "3766010c9c420b868478a64442049bf6390bf029350d66584fd5ad69fd134327",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed42.npz",
+      "sha256": "ceb0db4cbfc2cc479a6d4135ab5b2fd18d84cf54b88c920b650048c90af523cf",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed123.npz",
+      "sha256": "c7cd87f784980f77650376028e41ce656510e6383259fc4ec777a8dd68ad82d2",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed2024.npz",
+      "sha256": "7a26ea46817c319f1c272e3166e6d681fa4b61e35653d8a1d87034f3f8275e59",
+      "bytes": 207360966,
+      "mtime": "2026-08-11 23:37"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed100.npz",
+      "sha256": "fb92c2339b4797ca0c67d5e0c8411407abae8348381685c22a8cb47a529d3e93",
+      "bytes": 161081339,
+      "mtime": "2026-10-10 13:40"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed200.npz",
+      "sha256": "1840238958e9b61080efffa6448e0e7a48236500b7e25899617f5d7136571ecd",
+      "bytes": 155484485,
+      "mtime": "2026-10-10 13:42"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed300.npz",
+      "sha256": "cc3245e19b5661b8542c00ccddfb4b3c2cb58d714b03b8c655022b0cea93372e",
+      "bytes": 160471155,
+      "mtime": "2026-10-10 13:44"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed400.npz",
+      "sha256": "536fb0b0b8e2e766e95872fb472cd7df87b667146d38ca3b6b8a2671f8d0ee2d",
+      "bytes": 157379050,
+      "mtime": "2026-10-10 13:47"
+    },
+    {
+      "caminho": "superficies/delta_amazonia_ampliacao_b4s035_mlp_semobs_seed500.npz",
+      "sha256": "60b5e0bcf79cbcc1009ea16a64e54ff34cf3d59fb96790777cb03e2db3eb6b6f",
+      "bytes": 182664990,
+      "mtime": "2026-10-10 13:49"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed100_mlp_semobs_v23_ampliacao_b4s035_ateQ4.pt",
+      "sha256": "bdbaf5a2b0b5715e9628cba4ad29153c00182c5b69a383f33dfefcff034b0ac0",
+      "bytes": 844021,
+      "mtime": "2026-08-12 11:27"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed200_mlp_semobs_v23_ampliacao_b4s035_ateQ4.pt",
+      "sha256": "65e4ad869cd76bb5c74735a35e1087031d6c6fe5fc4ca692773a3ba85d9f198d",
+      "bytes": 844021,
+      "mtime": "2026-08-12 11:36"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed300_mlp_semobs_v23_ampliacao_b4s035_ateQ4.pt",
+      "sha256": "80bb7de99acd84e06c1fe7e2f13b0194c615b61c89dec02ab7382e1ff3283cb0",
+      "bytes": 844021,
+      "mtime": "2026-08-12 11:44"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed400_mlp_semobs_v23_ampliacao_b4s035_ateQ4.pt",
+      "sha256": "e71bc596279f5a08e994428d850ae633572c20a315586ec59055437d12bb1880",
+      "bytes": 844021,
+      "mtime": "2026-08-12 11:52"
+    },
+    {
+      "caminho": "checkpoints_b2/amazonia_seed500_mlp_semobs_v23_ampliacao_b4s035_ateQ4.pt",
+      "sha256": "a2bf2db13272d2e66e9f613e9bbcc0b1a606b723b4b3fd1f2fa31426c26cba3b",
+      "bytes": 844021,
+      "mtime": "2026-08-12 11:59"
+    }
+  ],
+  "pergunta": "With 10 paired seeds at the adopted point, do the tie, the per-class contrast and the admissibility hold?",
+  "configuracao": "lambda = 0.35, nominal cap x1, adopted recipe; seeds [7, 31, 42, 123, 2024, 100, 200, 300, 400, 500]",
+  "INTERNAL_seed_release": "2026-10-10: seeds 100-500 released for this contrast",
+  "confirmatorio_skill": {
+    "contraste": "graph skill - MLP skill, paired by seed, union of the reserves",
+    "sementes": [
+      7,
+      31,
+      42,
+      123,
+      2024,
+      100,
+      200,
+      300,
+      400,
+      500
+    ],
+    "diferencas": {
+      "7": 0.0034310447901010344,
+      "31": 0.0027966593571181475,
+      "42": 0.004437312593778053,
+      "123": -0.00022598476985152827,
+      "2024": -0.005379073808329193,
+      "100": -0.0015828276198633362,
+      "200": 0.00831489136996244,
+      "300": -0.004851810552525648,
+      "400": 0.011538691682469182,
+      "500": -0.0025923873945972176
+    },
+    "n": 10,
+    "media": 0.0015886515648261934,
+    "dp": 0.005558528849400666,
+    "ic95": [
+      -0.002387680434629746,
+      0.005564983564282133
+    ],
+    "ic90": [
+      -0.0016335231507984321,
+      0.004810826280450819
+    ],
+    "tost": {
+      "margem": 0.01,
+      "p_tost": 0.0004969723394407723,
+      "equivalente_a_alfa_005": true
+    },
+    "skill_gatv2": {
+      "n": 10,
+      "media": 0.2633374581863423,
+      "dp": 0.005095156119974672,
+      "ic95": [
+        0.2596926030689197,
+        0.2669823133037649
+      ],
+      "ic90": [
+        0.2603838919340573,
+        0.2662910244386273
+      ]
+    },
+    "skill_mlp": {
+      "n": 10,
+      "media": 0.2617488066215161,
+      "dp": 0.004156339853351853,
+      "ic95": [
+        0.2587755402038598,
+        0.26472207303917245
+      ],
+      "ic90": [
+        0.25933945451633506,
+        0.2641581587266972
+      ]
+    },
+    "fonte_da_margem": "comparar_ofat_suavidade.py: TOL_SKILL, skill tolerance of the lambda rule (commit of 09/08/2026)"
+  },
+  "classes": {
+    "dossel_denso": {
+      "n_nos_uniao": 151180,
+      "quadrantes": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "mae_gatv2": {
+        "n": 10,
+        "media": 5.9950426640105565,
+        "dp": 0.04204549601292812,
+        "ic95": [
+          5.9649651280727465,
+          6.025120199948367
+        ],
+        "ic90": [
+          5.970669680109724,
+          6.019415647911389
+        ],
+        "por_semente": {
+          "7": 6.018165805299125,
+          "31": 6.0007655951881835,
+          "42": 5.963453642668146,
+          "123": 5.952161904699132,
+          "2024": 6.014988291760352,
+          "100": 6.016216194735332,
+          "200": 5.951533520819413,
+          "300": 6.030042813644,
+          "400": 5.936520682073236,
+          "500": 6.066578189218655
+        }
+      },
+      "mae_mlp": {
+        "n": 10,
+        "media": 6.019267864656568,
+        "dp": 0.02995281492604515,
+        "ic95": [
+          5.997840911645961,
+          6.040694817667175
+        ],
+        "ic90": [
+          6.001904780730703,
+          6.036630948582433
+        ],
+        "por_semente": {
+          "7": 6.056634841919071,
+          "31": 6.031991124528475,
+          "42": 6.016457715969992,
+          "123": 5.96188834191378,
+          "2024": 5.987674668598844,
+          "100": 6.01526964442852,
+          "200": 6.024830331794798,
+          "300": 6.000618792813454,
+          "400": 6.041734820406404,
+          "500": 6.0555783641923435
+        }
+      },
+      "contraste_gatv2_menos_mlp_m": {
+        "n": 10,
+        "media": -0.02422520064601095,
+        "dp": 0.04430508986263031,
+        "ic95": [
+          -0.05591915264889443,
+          0.007468751356872534
+        ],
+        "ic90": [
+          -0.049908028638211956,
+          0.0014576273461900588
+        ],
+        "por_semente": {
+          "7": -0.03846903661994627,
+          "31": -0.031225529340291658,
+          "42": -0.05300407330184598,
+          "123": -0.009726437214648165,
+          "2024": 0.02731362316150765,
+          "100": 0.0009465503068115666,
+          "200": -0.07329681097538554,
+          "300": 0.02942402083054585,
+          "400": -0.10521413833316817,
+          "500": 0.01099982502631125
+        },
+        "n_sementes_grafo_melhor": 6
+      }
+    },
+    "dossel_esparso": {
+      "n_nos_uniao": 3866,
+      "quadrantes": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4"
+      ],
+      "mae_gatv2": {
+        "n": 10,
+        "media": 4.939883558699583,
+        "dp": 0.06676917347460748,
+        "ic95": [
+          4.892119769348569,
+          4.987647348050596
+        ],
+        "ic90": [
+          4.901178723592676,
+          4.978588393806489
+        ],
+        "por_semente": {
+          "7": 4.9821087687483,
+          "31": 4.951884906525077,
+          "42": 4.97956816791193,
+          "123": 4.873069659453628,
+          "2024": 4.916371627724732,
+          "100": 4.948833543897847,
+          "200": 4.880455191617671,
+          "300": 5.04567497145371,
+          "400": 4.8236410546290465,
+          "500": 4.997227695033887
+        }
+      },
+      "mae_mlp": {
+        "n": 10,
+        "media": 4.581937982946002,
+        "dp": 0.12207303383090454,
+        "ic95": [
+          4.494612195162274,
+          4.66926377072973
+        ],
+        "ic90": [
+          4.511174539285555,
+          4.652701426606448
+        ],
+        "por_semente": {
+          "7": 4.63787983996968,
+          "31": 4.662505500253716,
+          "42": 4.523149065815964,
+          "123": 4.49687370289439,
+          "2024": 4.357677185652605,
+          "100": 4.4545964860447445,
+          "200": 4.774259948755137,
+          "300": 4.615722962506251,
+          "400": 4.661447591505332,
+          "500": 4.635267546062203
+        }
+      },
+      "contraste_gatv2_menos_mlp_m": {
+        "n": 10,
+        "media": 0.3579455757535805,
+        "dp": 0.14169341556953907,
+        "ic95": [
+          0.2565842123953394,
+          0.4593069391118216
+        ],
+        "ic90": [
+          0.27580856551428146,
+          0.4400825859928795
+        ],
+        "por_semente": {
+          "7": 0.34422892877861955,
+          "31": 0.28937940627136083,
+          "42": 0.4564191020959658,
+          "123": 0.3761959565592381,
+          "2024": 0.5586944420721265,
+          "100": 0.4942370578531028,
+          "200": 0.10619524286253323,
+          "300": 0.4299520089474598,
+          "400": 0.16219346312371474,
+          "500": 0.3619601489716837
+        },
+        "n_sementes_grafo_melhor": 0
+      }
+    }
+  },
+  "admissibilidade": {
+    "gatv2": {
+      "por_semente": {
+        "1m": {
+          "7": 0,
+          "31": 0,
+          "42": 1,
+          "123": 0,
+          "2024": 0,
+          "100": 0,
+          "200": 0,
+          "300": 0,
+          "400": 0,
+          "500": 3
+        },
+        "10cm": {
+          "7": 458,
+          "31": 98,
+          "42": 129,
+          "123": 89,
+          "2024": 656,
+          "100": 56,
+          "200": 513,
+          "300": 756,
+          "400": 2066,
+          "500": 554
+        }
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.4,
+        "10cm": 537.5
+      },
+      "faixa_por_semente_dominio": {
+        "1m": [
+          0,
+          3
+        ],
+        "10cm": [
+          56,
+          2066
+        ]
+      },
+      "n_sementes_com_zero": {
+        "1m": 8,
+        "10cm": 0
+      },
+      "pior_violacao_m": 1.5492318868637085
+    },
+    "mlp": {
+      "por_semente": {
+        "1m": {
+          "7": 0,
+          "31": 0,
+          "42": 0,
+          "123": 0,
+          "2024": 0,
+          "100": 0,
+          "200": 0,
+          "300": 0,
+          "400": 0,
+          "500": 0
+        },
+        "10cm": {
+          "7": 0,
+          "31": 0,
+          "42": 0,
+          "123": 0,
+          "2024": 0,
+          "100": 0,
+          "200": 0,
+          "300": 0,
+          "400": 0,
+          "500": 0
+        }
+      },
+      "media_por_semente_dominio": {
+        "1m": 0.0,
+        "10cm": 0.0
+      },
+      "faixa_por_semente_dominio": {
+        "1m": [
+          0,
+          0
+        ],
+        "10cm": [
+          0,
+          0
+        ]
+      },
+      "n_sementes_com_zero": {
+        "1m": 10,
+        "10cm": 10
+      },
+      "pior_violacao_m": 0.00012727071589324623
+    }
+  },
+  "conferencia_contra_o_treino": {
+    "celulas": 80,
+    "iguais": 58,
+    "desvios": []
+  }
+}
