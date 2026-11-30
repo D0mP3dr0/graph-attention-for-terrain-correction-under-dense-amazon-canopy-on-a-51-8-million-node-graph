@@ -52,7 +52,7 @@ column below gives those.
 | file | sha256 of the original | sha256 published here | check |
 |---|---|---|---|
 | `.gitattributes` | n/a (written for this package) | `228a562cf32d161f89df10a08b31e61a33671aedf942ad36dd0f27a3153ea989` | new file |
-| `CITATION.cff` | n/a (written for this package) | `4561d59a0e922b6eb0b44731e4a3199eb6081061d8ae196152d11cacdf22884d` | new file |
+| `CITATION.cff` | n/a (written for this package) | `08666182cb4a82b98b5398dc1352370d8ceb19759821834fa297fb2f7854ba92` | new file |
 | `LICENSE` | n/a (written for this package) | `01c48ede86b2049553698a5d8d945654451833ded27587f79d6b849e9b304b3b` | new file |
 | `README.md` | n/a (written for this package) | `4e29d4c8e7a05ddca77114b2e118307c5950f700cf535a089c5c5e7eafb24b48` | new file |
 | `audit/ACDSA_latex/camera_ready_2026-10/fig/estilo_acdsa.py` | `245d8431dd97f4dd5acbc117e58ab5d1e93a75074e6ea7adf3aa8d16b92f4ac3` | `17f8451e87cfe26bc35cc2b5765eaaa7c7804d2b0a921c4ffb2a376ecc235b0b` | code digest `219707ca20a491f00fdc56746e0586d384fe8665b4cb2dea6bc34801dd7ecb7f` |
